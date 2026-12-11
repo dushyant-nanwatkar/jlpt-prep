@@ -9,6 +9,7 @@ import {
   Settings,
   X,
   Sparkles,
+  PanelLeftClose,
 } from 'lucide-react';
 import { useData } from '../../context/DataContext';
 
@@ -26,6 +27,8 @@ export default function Sidebar({ activeRoute, onNavigate }) {
   const {
     sandwichDrawerOpen,
     setSandwichDrawerOpen,
+    sidebarCollapsed,
+    setSidebarCollapsed,
     learnedVocabCount,
     vocabList,
     dueVocabCount,
@@ -53,7 +56,7 @@ export default function Sidebar({ activeRoute, onNavigate }) {
       <aside className={`
         fixed top-0 bottom-0 left-0 z-50 w-[280px] flex flex-col
         transition-transform duration-300 ease-in-out
-        lg:translate-x-0
+        ${sidebarCollapsed ? 'lg:-translate-x-full' : 'lg:translate-x-0'}
         ${sandwichDrawerOpen ? 'translate-x-0' : '-translate-x-full'}
       `} style={{ background: '#050810', borderRight: '1px solid rgba(255,255,255,0.07)' }}>
 
@@ -79,8 +82,17 @@ export default function Sidebar({ activeRoute, onNavigate }) {
           <button
             onClick={() => setSandwichDrawerOpen(false)}
             className="icon-btn text-white/30 hover:text-white lg:hidden"
+            aria-label="Close sidebar"
           >
             <X size={17} />
+          </button>
+          <button
+            onClick={() => setSidebarCollapsed(true)}
+            className="hidden lg:flex icon-btn text-white/40 hover:text-white"
+            title="Hide sidebar"
+            aria-label="Hide sidebar"
+          >
+            <PanelLeftClose size={17} />
           </button>
         </div>
 

@@ -317,21 +317,19 @@ export default function StudyScreen({ onNavigate }) {
         return;
       }
 
-      // 2. Rating buttons (when flipped)
-      if (flipped) {
-        if (matchesKey(e.key, e.code, keymap.again)) {
-          e.preventDefault();
-          rateCard('AGAIN');
-        } else if (matchesKey(e.key, e.code, keymap.hard)) {
-          e.preventDefault();
-          rateCard('HARD');
-        } else if (matchesKey(e.key, e.code, keymap.good)) {
-          e.preventDefault();
-          rateCard('GOOD');
-        } else if (matchesKey(e.key, e.code, keymap.easy)) {
-          e.preventDefault();
-          rateCard('EASY');
-        }
+      // 2. Rating buttons (active in both unflipped and flipped states)
+      if (matchesKey(e.key, e.code, keymap.again)) {
+        e.preventDefault();
+        rateCard('AGAIN');
+      } else if (matchesKey(e.key, e.code, keymap.hard)) {
+        e.preventDefault();
+        rateCard('HARD');
+      } else if (matchesKey(e.key, e.code, keymap.good)) {
+        e.preventDefault();
+        rateCard('GOOD');
+      } else if (matchesKey(e.key, e.code, keymap.easy)) {
+        e.preventDefault();
+        rateCard('EASY');
       }
     };
 
@@ -606,57 +604,63 @@ export default function StudyScreen({ onNavigate }) {
           </div>
 
           {/* ── RIGHT: DEDICATED CONTROL / RATING BUTTONS PANEL ── */}
-          <div className="w-full md:w-56 lg:w-64 xl:w-72 flex-shrink-0 flex flex-col justify-between gap-3 h-full">
-            {flipped ? (
-              /* Stacks the 4 rating buttons vertically on the right side */
-              <div className="flex-1 flex flex-col gap-2.5 h-full">
-                {RATING_CONFIG.map(({ key, id, label, kanji, className, sub }) => (
-                  <button
-                    key={key}
-                    onClick={() => rateCard(key)}
-                    className={`${className} relative flex-1 w-full rounded-2xl py-3 px-3 flex flex-col items-center justify-center text-center transition-transform hover:scale-[1.02] active:scale-[0.98] shadow-lg`}
-                  >
-                    {/* Keyboard shortcut badge */}
-                    <span className="absolute top-2 right-2.5 px-2 py-0.5 rounded bg-black/60 text-white font-mono text-[11px] border border-white/20">
-                      {formatKeyDisplay(keymap[id])}
-                    </span>
-                    <span className="jp text-2xl font-black mb-0.5 text-center">{kanji}</span>
-                    <span className="text-sm font-bold text-center">{label}</span>
-                    <span className="text-[10px] opacity-65 text-center">{sub}</span>
-                  </button>
-                ))}
-              </div>
-            ) : (
-              /* When unflipped: Large prominent vertical Reveal Button */
-              <div className="flex-1 flex flex-col gap-3 h-full">
-                <button
-                  onClick={handleFlip}
-                  className="btn btn-filled flex-1 w-full rounded-3xl p-6 flex flex-col items-center justify-center text-center gap-3 shadow-2xl group hover:scale-[1.01] transition-transform"
-                >
-                  <RotateCcw size={28} className="group-hover:rotate-180 transition-transform duration-500 text-[#002B4C]" />
-                  <span className="text-lg font-black text-[#002B4C]">Reveal Answer</span>
-                  <div className="flex items-center gap-1.5 px-3 py-1 rounded-full bg-black/25 text-[#002B4C] font-mono text-xs font-bold border border-black/20">
-                    <span>Press</span>
-                    <kbd className="px-1.5 py-0.2 rounded bg-black/30 text-white">{formatKeyDisplay(keymap.flip)}</kbd>
-                  </div>
-                </button>
+          <div className="w-full md:w-56 lg:w-64 xl:w-72 flex-shrink-0 flex flex-col justify-between gap-2.5 h-full">
+            {/* Flip / Reveal button (always at top so rating buttons stay steady) */}
+            <button
+              onClick={handleFlip}
+              className={`btn flex-shrink-0 w-full rounded-2xl py-2.5 px-3 flex items-center justify-between gap-2 text-xs font-bold group ${
+                !flipped
+                  ? 'btn-filled text-[#002B4C] shadow-lg'
+                  : 'btn-ghost border border-white/10 text-white/75 hover:text-white'
+              }`}
+            >
+              <span className="flex items-center gap-2">
+                <RotateCcw size={15} className="group-hover:rotate-180 transition-transform duration-500" />
+                <span>{!flipped ? 'Reveal Answer' : 'Show Front'}</span>
+              </span>
+              <kbd
+                className={`px-2 py-0.5 rounded font-mono text-[11px] border ${
+                  !flipped
+                    ? 'bg-black/25 text-white border-black/20'
+                    : 'bg-white/10 text-white/80 border-white/15'
+                }`}
+              >
+                {formatKeyDisplay(keymap.flip)}
+              </kbd>
+            </button>
 
+            {/* Stacks the 4 rating buttons vertically in both unflipped & flipped states */}
+            <div className="flex-1 flex flex-col gap-2 min-h-0">
+              {RATING_CONFIG.map(({ key, id, label, kanji, className, sub }) => (
                 <button
-                  onClick={restart}
-                  className="btn btn-ghost py-3 text-xs w-full rounded-2xl flex items-center justify-center gap-2 border border-white/10 text-white/50 hover:text-white"
-                  title="Restart session"
+                  key={key}
+                  onClick={() => rateCard(key)}
+                  className={`${className} relative flex-1 w-full rounded-2xl py-2 px-3 flex flex-col items-center justify-center text-center transition-transform hover:scale-[1.02] active:scale-[0.98] shadow-lg`}
                 >
-                  <RefreshCw size={14} /> Restart Deck
+                  {/* Keyboard shortcut badge */}
+                  <span className="absolute top-2 right-2.5 px-2 py-0.5 rounded bg-black/60 text-white font-mono text-[11px] border border-white/20">
+                    {formatKeyDisplay(keymap[id])}
+                  </span>
+                  <span className="jp text-2xl font-black mb-0.5 text-center">{kanji}</span>
+                  <span className="text-sm font-bold text-center">{label}</span>
+                  <span className="text-[10px] opacity-65 text-center">{sub}</span>
                 </button>
-              </div>
-            )}
+              ))}
+            </div>
 
-            {/* Session Stats Mini Card */}
-            <div className="p-3 rounded-2xl bg-white/[0.04] border border-white/10 flex items-center justify-between text-xs text-white/40 flex-shrink-0">
+            {/* Session Stats & Restart */}
+            <div className="p-3 rounded-2xl bg-white/[0.04] border border-white/10 flex items-center justify-between text-xs text-white/40 flex-shrink-0 gap-2">
               <div>
                 <span className="block font-bold text-white text-sm">{sessionStats.reviewed}</span>
                 <span className="text-[10px]">Reviewed</span>
               </div>
+              <button
+                onClick={restart}
+                className="btn btn-ghost px-2.5 py-1.5 text-[11px] rounded-xl flex items-center gap-1.5 text-white/60 hover:text-white"
+                title="Restart session"
+              >
+                <RefreshCw size={12} /> Restart
+              </button>
               <div className="text-right">
                 <span className="block font-bold text-success text-sm">{sessionStats.correct}</span>
                 <span className="text-[10px]">Passed</span>

@@ -1,5 +1,8 @@
 import React from 'react';
-import { Menu, SlidersHorizontal, Zap } from 'lucide-react';
+import {
+  Menu, SlidersHorizontal, PanelLeftClose, PanelLeftOpen,
+  Home, GraduationCap, BookOpen, Layers, CheckSquare
+} from 'lucide-react';
 import { useData } from '../../context/DataContext';
 
 const PAGE_TITLES = {
@@ -12,15 +15,33 @@ const PAGE_TITLES = {
   settings: { title: 'Settings', sub: 'Preferences & data management' },
 };
 
+const TOP_NAV_ITEMS = [
+  { id: 'home',       label: 'Home',    icon: Home },
+  { id: 'study',      label: 'Study',   icon: GraduationCap, badge: 'due' },
+  { id: 'vocabulary', label: 'Vocab',   icon: BookOpen },
+  { id: 'grammar',    label: 'Grammar', icon: Layers },
+  { id: 'tests',      label: 'Tests',   icon: CheckSquare },
+];
+
 export default function Navbar({ activeRoute, onNavigate }) {
   const {
     rightShelfOpen,
     setRightShelfOpen,
     sandwichDrawerOpen,
     setSandwichDrawerOpen,
+    sidebarCollapsed,
+    setSidebarCollapsed,
     dueVocabCount,
     stats,
   } = useData();
+
+  const handleToggleSidebar = () => {
+    if (window.innerWidth >= 1024) {
+      setSidebarCollapsed(prev => !prev);
+    } else {
+      setSandwichDrawerOpen(!sandwichDrawerOpen);
+    }
+  };
 
   const page = PAGE_TITLES[activeRoute] || PAGE_TITLES.home;
 
@@ -30,23 +51,57 @@ export default function Navbar({ activeRoute, onNavigate }) {
       <div className="flex items-center gap-3 min-w-0">
         <button
           id="btn-sandwich-menu"
-          onClick={() => setSandwichDrawerOpen(!sandwichDrawerOpen)}
+          onClick={handleToggleSidebar}
           className="icon-btn text-white/70 hover:text-primary flex-shrink-0"
-          aria-label="Open menu"
+          aria-label="Toggle sidebar"
+          title="Toggle sidebar"
         >
-          <Menu size={21} />
+          <Menu size={21} className="lg:hidden" />
+          {sidebarCollapsed ? (
+            <PanelLeftOpen size={20} className="hidden lg:block" />
+          ) : (
+            <PanelLeftClose size={20} className="hidden lg:block" />
+          )}
         </button>
 
-        <div className="min-w-0 hidden sm:block">
+        <div className="min-w-0 hidden xl:block">
           <h1 className="text-base font-bold text-white leading-tight tracking-tight truncate">
             {page.title}
           </h1>
           <p className="text-[11px] text-white/40 leading-tight truncate">{page.sub}</p>
         </div>
-        <div className="min-w-0 sm:hidden">
-          <span className="text-sm font-bold text-white">{page.title}</span>
-        </div>
       </div>
+
+      {/* Center: Top Navigation Bar */}
+      <nav className="flex items-center gap-1 overflow-x-auto no-scrollbar py-1" aria-label="Primary navigation">
+        {TOP_NAV_ITEMS.map(({ id, label, icon: Icon, badge }) => {
+          const isActive = activeRoute === id;
+          const badgeVal = badge === 'due' && dueVocabCount > 0 ? dueVocabCount : null;
+          return (
+            <button
+              key={id}
+              onClick={() => onNavigate(id)}
+              className={`relative flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl text-xs font-semibold transition-all flex-shrink-0 ${
+                isActive
+                  ? 'bg-primary/15 text-primary border border-primary/30 shadow-[0_0_14px_rgba(158,202,254,0.15)]'
+                  : 'text-white/55 hover:text-white hover:bg-white/[0.06] border border-transparent'
+              }`}
+              title={label}
+            >
+              <Icon size={15} />
+              <span className="hidden sm:inline">{label}</span>
+              {badgeVal && (
+                <span
+                  className="text-[9px] px-1.5 py-0.2 rounded-full font-black mono"
+                  style={{ background: '#FFD180', color: '#000' }}
+                >
+                  {badgeVal > 99 ? '99+' : badgeVal}
+                </span>
+              )}
+            </button>
+          );
+        })}
+      </nav>
 
       {/* Right: Chips + Shelf */}
       <div className="flex items-center gap-2 flex-shrink-0">
@@ -54,7 +109,7 @@ export default function Navbar({ activeRoute, onNavigate }) {
         {dueVocabCount > 0 && (
           <button
             onClick={() => onNavigate('study')}
-            className="glow-chip hidden sm:flex"
+            className="glow-chip hidden xl:flex"
           >
             <span className="w-1.5 h-1.5 rounded-full bg-warning animate-pulse" />
             <span>{dueVocabCount} due</span>

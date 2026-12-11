@@ -44,6 +44,21 @@ export function DataProvider({ children }) {
   // UI Drawer & Shelf state
   const [rightShelfOpen, setRightShelfOpen] = useState(false);
   const [sandwichDrawerOpen, setSandwichDrawerOpen] = useState(false);
+  const [sidebarCollapsed, setSidebarCollapsed] = useState(() => {
+    try {
+      return localStorage.getItem('nihongo_sidebar_collapsed') === 'true';
+    } catch {
+      return false;
+    }
+  });
+
+  useEffect(() => {
+    try {
+      localStorage.setItem('nihongo_sidebar_collapsed', String(sidebarCollapsed));
+    } catch {
+      // ignore storage errors
+    }
+  }, [sidebarCollapsed]);
 
   // Load JSON datasets on boot
   useEffect(() => {
@@ -370,6 +385,8 @@ export function DataProvider({ children }) {
         setRightShelfOpen,
         sandwichDrawerOpen,
         setSandwichDrawerOpen,
+        sidebarCollapsed,
+        setSidebarCollapsed,
         // Supabase Cloud Sync
         cloudSyncStatus,
         cloudSyncError,

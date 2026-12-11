@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import { DataProvider, useData } from './context/DataContext';
 import Navbar from './components/layout/Navbar';
 import Sidebar from './components/layout/Sidebar';
-import BottomBar from './components/layout/BottomBar';
 import RightShelf from './components/layout/RightShelf';
 
 import HomeScreen from './components/screens/HomeScreen';
@@ -15,7 +14,7 @@ import SettingsScreen from './components/screens/SettingsScreen';
 
 function MainAppContent() {
   const [activeRoute, setActiveRoute] = useState('home');
-  const { loading, error } = useData();
+  const { loading, error, sidebarCollapsed } = useData();
 
   const handleNavigate = (route) => {
     setActiveRoute(route);
@@ -61,13 +60,19 @@ function MainAppContent() {
       {/* Desktop & Mobile Navigation Sidebar */}
       <Sidebar activeRoute={activeRoute} onNavigate={handleNavigate} />
 
-      {/* Main Content Area (offset by sidebar on desktop) */}
-      <div className="flex-1 flex flex-col lg:pl-[280px] min-h-screen">
+      {/* Main Content Area (offset by sidebar on desktop when visible) */}
+      <div className={`flex-1 flex flex-col min-h-screen transition-[padding] duration-300 ease-in-out ${sidebarCollapsed ? 'lg:pl-0' : 'lg:pl-[280px]'}`}>
         {/* Top App Bar */}
         <Navbar activeRoute={activeRoute} onNavigate={handleNavigate} />
 
         {/* Page Container */}
-        <main className={`flex-1 w-full px-4 sm:px-6 lg:px-8 ${activeRoute === 'study' ? 'pt-2 pb-2 lg:pb-3' : 'pt-6 pb-24 lg:pb-12'}`}>
+        <main className={`flex-1 w-full ${
+          activeRoute === 'study'
+            ? 'px-3 sm:px-5 lg:px-6 pt-2 pb-2 lg:pb-3'
+            : activeRoute === 'grammar'
+            ? 'px-4 sm:px-6 lg:px-8 pt-3 pb-12'
+            : 'px-4 sm:px-6 lg:px-8 pt-6 pb-12'
+        }`}>
           {activeRoute === 'home' && <HomeScreen onNavigate={handleNavigate} />}
           {activeRoute === 'study' && <StudyScreen onNavigate={handleNavigate} />}
           {activeRoute === 'vocabulary' && <VocabularyScreen onNavigate={handleNavigate} />}
@@ -80,9 +85,6 @@ function MainAppContent() {
 
       {/* Right Shelf Slide-Over Panel */}
       <RightShelf onNavigate={handleNavigate} />
-
-      {/* Mobile Bottom Navigation Bar (Hidden during study sessions to free vertical estate) */}
-      {activeRoute !== 'study' && <BottomBar activeRoute={activeRoute} onNavigate={handleNavigate} />}
     </div>
   );
 }
