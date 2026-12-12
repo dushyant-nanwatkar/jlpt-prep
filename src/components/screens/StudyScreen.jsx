@@ -7,6 +7,7 @@ import {
 import { useData } from '../../context/DataContext';
 import { buildStudyDeck } from '../../utils/srsEngine';
 import { speakJapanese } from '../../utils/tts';
+import {WordForms,WordExamples,categoryOf,categories,categoryNames} from './VocabDetails';
 
 const STORAGE_KEY_SHORTCUTS = 'nihongo_anki_keymap_v1';
 
@@ -207,6 +208,7 @@ export default function StudyScreen({ onNavigate }) {
     }
   });
 
+  const [studyCategory,setStudyCategory]=useState('All');
   const [deck, setDeck] = useState([]);
   const [cardIndex, setCardIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
@@ -234,9 +236,7 @@ export default function StudyScreen({ onNavigate }) {
   // Build deck on mount or when level / settings change
   useEffect(() => {
     if (vocabList.length) {
-      const pool = selectedLevel === 'All'
-        ? vocabList
-        : vocabList.filter(item => item.level === selectedLevel);
+      const pool = vocabList.filter(item => (selectedLevel==='All'||item.level===selectedLevel)&&(studyCategory==='All'||categoryOf(item)===studyCategory));
       const d = buildStudyDeck({
         items: pool,
         srsMap: vocabSrsMap,
@@ -249,7 +249,7 @@ export default function StudyScreen({ onNavigate }) {
       setSessionStats({ reviewed: 0, correct: 0 });
       setFinished(false);
     }
-  }, [vocabList, selectedLevel, settings?.dailyNewLimit]);
+  }, [vocabList, selectedLevel, studyCategory, settings?.dailyNewLimit]);
 
   const card = deck[cardIndex];
   const progressPct = deck.length > 0 ? Math.round((cardIndex / deck.length) * 100) : 0;
@@ -288,7 +288,7 @@ export default function StudyScreen({ onNavigate }) {
   // Keyboard shortcut listener
   useEffect(() => {
     const handleKeyDown = (e) => {
-      if (['INPUT', 'TEXTAREA'].includes(document.activeElement?.tagName)) return;
+      if (['INPUT', 'TEXTAREA','SELECT'].includes(document.activeElement?.tagName)) return;
       if (listeningAction) {
         e.preventDefault();
         const newKey = e.key === ' ' ? 'Space' : e.key;
@@ -338,9 +338,7 @@ export default function StudyScreen({ onNavigate }) {
   }, [flipped, keymap, listeningAction, handleFlip, rateCard]);
 
   const restart = () => {
-    const pool = selectedLevel === 'All'
-      ? vocabList
-      : vocabList.filter(item => item.level === selectedLevel);
+    const pool = vocabList.filter(item => (selectedLevel==='All'||item.level===selectedLevel)&&(studyCategory==='All'||categoryOf(item)===studyCategory));
     const d = buildStudyDeck({
       items: pool,
       srsMap: vocabSrsMap,
@@ -354,6 +352,7 @@ export default function StudyScreen({ onNavigate }) {
     setFinished(false);
   };
 
+  if (!deck.length&&studyCategory!=='All') return <div className='p-6'><p>No cards match this category and level.</p><button className='btn btn-tonal mt-3' onClick={()=>setStudyCategory('All')}>Show all categories</button></div>;
   if (!deck.length) return <EmptyState onNavigate={onNavigate} selectedLevel={selectedLevel} onSelectLevel={handleLevelChange} />;
   if (finished) return <FinishScreen stats={sessionStats} deck={deck} selectedLevel={selectedLevel} onRestart={restart} onSelectLevel={handleLevelChange} onNavigate={onNavigate} />;
   if (!card) return null;
@@ -383,6 +382,7 @@ export default function StudyScreen({ onNavigate }) {
                 <ArrowLeft size={19} />
               </button>
 
+              <select aria-label="Study word category" className="bg-[#111827] rounded-lg border border-white/10 text-sm p-2" value={studyCategory} onChange={e=>setStudyCategory(e.target.value)}><option value="All">All word types</option>{categories.map(c=><option key={c} value={c}>{categoryNames[c]}</option>)}</select>
               {/* JLPT Level Filter Selector */}
               <div className="flex items-center gap-1 p-1 rounded-2xl bg-white/[0.05] border border-white/10 shadow-inner">
                 {['All', 'N5', 'N4', 'N3'].map((lvl) => {
@@ -503,7 +503,7 @@ export default function StudyScreen({ onNavigate }) {
               </div>
             ) : (
               /* BACK: 2-COLUMN HORIZONTAL SPLIT (NO SCROLLING) */
-              <div className="flex-1 w-full grid grid-cols-1 lg:grid-cols-12 gap-5 items-center my-auto overflow-hidden">
+              <div className="flex-1 w-full grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch my-auto min-h-0 overflow-hidden">
                 {/* Left Column (5 of 12 cols): Kanji, Reading, Meaning */}
                 <div className="lg:col-span-5 flex flex-col items-center justify-center text-center p-3 lg:border-r border-white/10 h-full">
                   <div
@@ -523,7 +523,9 @@ export default function StudyScreen({ onNavigate }) {
                 </div>
 
                 {/* Right Column (7 of 12 cols): Radicals, Mnemonic, Compounds */}
-                <div className="lg:col-span-7 flex flex-col justify-center space-y-2.5 h-full overflow-hidden">
+                <div className="lg:col-span-7 flex flex-col space-y-2.5 h-full min-h-0 overflow-y-auto overscroll-contain pr-2" onClick={e=>e.stopPropagation()} onKeyDown={e=>{if(e.key==='Enter'||e.key===' ')e.stopPropagation()}} data-detail="true">
+                  <div className="rounded-xl border border-white/10 p-3"><div className="section-label mb-2">Usage examples</div><WordExamples word={card} rate={settings?.speechRate}/></div>
+                  {card.conjugation&&<div className="rounded-xl border border-white/10 p-3"><WordForms word={card} rate={settings?.speechRate}/></div>}
                   {/* 1. Radical Breakdown */}
                   {radicals.length > 0 && (
                     <div className="p-3 rounded-2xl bg-white/[0.04] border border-white/10">
@@ -557,7 +559,7 @@ export default function StudyScreen({ onNavigate }) {
                     <div className="p-3 rounded-2xl bg-white/[0.03] border border-white/10">
                       <div className="section-label mb-1.5 text-white/50">Related Compound Words</div>
                       <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
-                        {relatedWords.slice(0, 6).map((rw, i) => (
+                        {relatedWords.map((rw, i) => (
                           <div
                             key={i}
                             className="p-2 rounded-xl bg-white/[0.03] border border-white/5 text-center sm:text-left"

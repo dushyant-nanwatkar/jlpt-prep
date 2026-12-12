@@ -1,15 +1,16 @@
 import React from 'react';
 import {
   Menu, SlidersHorizontal, PanelLeftClose, PanelLeftOpen,
-  Home, GraduationCap, BookOpen, Layers, CheckSquare
+  Home, GraduationCap, BookOpen, Layers, CheckSquare, Maximize2
 } from 'lucide-react';
 import { useData } from '../../context/DataContext';
 
 const PAGE_TITLES = {
-  home: { title: 'Dashboard', sub: 'Your learning overview' },
+  home: { title: 'Today', sub: 'Your focused study plan' },
+  curriculum: { title: 'Learning Path', sub: 'Beginner to N3 guided course' },
   study: { title: 'Anki Studio', sub: 'Spaced repetition flashcards' },
   vocabulary: { title: 'Vocabulary', sub: '3,521 words with radical breakdown' },
-  grammar: { title: 'Grammar', sub: '831 patterns with natural examples' },
+  grammar: { title: 'Grammar', sub: 'Grammar patterns and natural examples' },
   tests: { title: 'Practice Tests', sub: 'JLPT multiple-choice quizzes' },
   results: { title: 'Analytics', sub: 'Test history & performance' },
   settings: { title: 'Settings', sub: 'Preferences & data management' },
@@ -17,13 +18,14 @@ const PAGE_TITLES = {
 
 const TOP_NAV_ITEMS = [
   { id: 'home',       label: 'Home',    icon: Home },
+  { id: 'curriculum', label: 'Learn',   icon: GraduationCap },
   { id: 'study',      label: 'Study',   icon: GraduationCap, badge: 'due' },
   { id: 'vocabulary', label: 'Vocab',   icon: BookOpen },
   { id: 'grammar',    label: 'Grammar', icon: Layers },
   { id: 'tests',      label: 'Tests',   icon: CheckSquare },
 ];
 
-export default function Navbar({ activeRoute, onNavigate }) {
+export default function Navbar({ activeRoute, onNavigate, onFocus }) {
   const {
     rightShelfOpen,
     setRightShelfOpen,
@@ -73,7 +75,7 @@ export default function Navbar({ activeRoute, onNavigate }) {
       </div>
 
       {/* Center: Top Navigation Bar */}
-      <nav className="flex items-center gap-1 overflow-x-auto no-scrollbar py-1" aria-label="Primary navigation">
+      <nav className={`${sidebarCollapsed?'flex':'flex lg:hidden'} items-center gap-1 overflow-x-auto no-scrollbar py-1`} aria-label="Primary navigation">
         {TOP_NAV_ITEMS.map(({ id, label, icon: Icon, badge }) => {
           const isActive = activeRoute === id;
           const badgeVal = badge === 'due' && dueVocabCount > 0 ? dueVocabCount : null;
@@ -105,6 +107,7 @@ export default function Navbar({ activeRoute, onNavigate }) {
 
       {/* Right: Chips + Shelf */}
       <div className="flex items-center gap-2 flex-shrink-0">
+        <button type="button" className="focus-entry-button" onClick={onFocus} title="Focus mode (F8)" aria-label="Enter focus mode"><Maximize2 size={16}/><span>Focus</span><kbd>F8</kbd></button>
         {/* Due cards chip */}
         {dueVocabCount > 0 && (
           <button

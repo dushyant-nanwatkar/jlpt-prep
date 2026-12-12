@@ -65,10 +65,11 @@ export function DataProvider({ children }) {
     async function loadAllData() {
       try {
         setLoading(true);
-        const [metaRes, vocabRes, grammarRes] = await Promise.all([
+        const [metaRes, vocabRes, grammarRes, exampleRes] = await Promise.all([
           fetch('/data/metadata.json'),
           fetch('/data/vocabulary.json'),
-          fetch('/data/grammar.json')
+          fetch('/data/grammar.json'),
+          fetch('/data/vocab-examples.json').catch(()=>null)
         ]);
 
         if (!vocabRes.ok || !grammarRes.ok) {
@@ -78,6 +79,7 @@ export function DataProvider({ children }) {
         const metaData = metaRes.ok ? await metaRes.json() : null;
         const vocabs = await vocabRes.json();
         const grammars = await grammarRes.json();
+        const usageExamples = exampleRes?.ok ? await exampleRes.json() : {};
 
         const normalizedVocabs = (Array.isArray(vocabs) ? vocabs : []).map(v => ({
           ...v,
@@ -89,7 +91,8 @@ export function DataProvider({ children }) {
           radicals: v.subKanjis || v.radicals || [],
           subKanjis: v.subKanjis || v.radicals || [],
           collectiveMeaning: v.collectiveMeaning || null,
-          relatedWords: v.relatedWords || []
+          relatedWords: v.relatedWords || [],
+          usageExamples: usageExamples[v.sourceKey] || []
         }));
 
         const normalizedGrammars = (Array.isArray(grammars) ? grammars : []).map((g, idx) => ({
@@ -331,6 +334,7 @@ export function DataProvider({ children }) {
 
   // Debounced auto-push to Supabase on state change (every 5 seconds of stillness)
   useEffect(() => {
+    if (import.meta.env.DEV) return;
     if (autoSyncTimerRef.current) clearTimeout(autoSyncTimerRef.current);
     autoSyncTimerRef.current = setTimeout(() => {
       const hasReviews = Object.values(vocabSrsMap).some(s => s && s.timesSeen > 0);

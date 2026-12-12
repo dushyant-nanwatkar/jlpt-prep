@@ -1,0 +1,182 @@
+1|Vます-stem + 上げる; complete a product or work|一晩でレポートを書き上げました。|I completed writing the report in one night.
+2|Nの / clause + あまり; result of extreme feeling or state|嬉しさのあまり涙が出た。|I was so happy that I cried.
+3|あまりにも + adjective/adverb; excessive degree|あまりにも寒くて、外に出られなかった。|It was so cold that I couldn't go outside.
+4|Vます-stem + 合う; reciprocal action|友達と意見を話し合った。|I exchanged opinions with my friends.
+5|Vば + いい; advice or sufficient condition|分からなければ先生に聞けばいい。|If you don't understand, you can ask the teacher.
+6|Vば + よかった; regret|もっと早く予約すればよかった。|I should have booked earlier.
+7|Conditional + same predicate + ほど; proportional change|読めば読むほど面白くなる。|The more I read, the more interesting it becomes.
+8|Vば + result + のに; unrealized wish|もっと早く出れば間に合ったのに。|If only I had left earlier, I would have made it.
+9|N + ばかりで; only, with negative evaluation|会議では説明ばかりで、質問する時間がなかった。|The meeting was all explanation, with no time for questions.
+10|N/plain clause + ばかりでなく + も|彼は英語ばかりでなく、日本語も話せる。|He speaks not only English but also Japanese.
+11|V dictionary + べきだ; normative advice; する→すべき also possible|約束は守るべきだ。|You should keep your promises.
+12|V dictionary + べきではない|人を見た目だけで判断するべきではない。|You shouldn't judge people only by appearance.
+13|別に + negative; not particularly|別に怒っていないよ。|I'm not particularly angry.
+14|Period + ぶりに; first occurrence after interval|三年ぶりに高校の友達に会った。|I met my high school friend for the first time in three years.
+15|N + 中 (ちゅう/じゅう); ongoing activity or whole span|ただいま会議中です。|A meeting is currently in progress.
+16|Potential/desired extent + だけ; as much as possible|好きなだけ食べてください。|Please eat as much as you like.
+17|N/plain clause + だけでなく + も|この店は安いだけでなく、味もいい。|This shop is not only cheap but also tasty.
+18|S1。だけど、S2; colloquial contrast|行きたい。だけど、時間がない。|I want to go, but I have no time.
+19|N + だらけ; covered with or full of undesirable things|床はほこりだらけだった。|The floor was covered with dust.
+20|どんなに + て-form + も; concessive degree|どんなに忙しくても、家族に連絡する。|No matter how busy I am, I contact my family.
+21|どうしても + wish/negative; strong necessity or inability|どうしても名前が思い出せない。|I just cannot remember the name.
+22|Plain clause + ふりをする; feign a state/action|彼は聞こえないふりをした。|He pretended not to hear.
+23|ふと + spontaneous mental/action event|ふと昔のことを思い出した。|I suddenly remembered the past.
+24|N/Vます-stem + がち; frequent undesirable tendency|最近は運動不足になりがちだ。|Lately I tend not to get enough exercise.
+25|Vます-stem + がたい; psychologically or practically hard|その話は信じがたい。|That story is hard to believe.
+26|N/Vます-stem + 気味; slight condition|今日は少し疲れ気味です。|I feel a little tired today.
+27|N/period + ごとに; each unit|ページごとに番号が付いています。|Each page has a number.
+28|Clause/N + ほど; extent or degree|声が出ないほど驚いた。|I was so surprised that I couldn't speak.
+29|A は B ほど + negative predicate|今日は昨日ほど寒くない。|Today isn't as cold as yesterday.
+30|一度に + V; all at once|一度にたくさんのことを覚えるのは難しい。|It is hard to remember many things at once.
+31|いくら + て-form + も; whatever the degree|いくら考えても答えが分からない。|No matter how much I think, I cannot find the answer.
+32|V dictionary + 一方だ; continuing one-direction change|物価は上がる一方だ。|Prices keep rising.
+33|一体 + question word; emphatic question|一体何が起こったのですか。|What on earth happened?
+34|Plain clause + じゃない; colloquial recognition/suggestion with intonation|ほら、言った通りじゃない。|See, isn't it just as I said?
+35|N + か何か; or something of that kind|お茶か何か飲みませんか。|Would you like tea or something?
+36|Vます-stem + かける/かけの; incomplete action|読みかけの本を机に置いた。|I left the half-read book on the desk.
+37|A から B にかけて; approximate range|今夜から明日の朝にかけて雨が降る。|It will rain from tonight through tomorrow morning.
+38|Nの / clause + 代わりに; substitution or trade-off|私の代わりに会議に出てください。|Please attend the meeting in my place.
+39|Vた / Nの + 結果; resulting outcome|何度も実験した結果、原因が分かった。|After repeated experiments, we found the cause.
+40|結局 + final outcome|いろいろ迷ったが、結局買わなかった。|I hesitated a lot, but in the end I didn't buy it.
+41|決して + negative; emphatic never|この経験を決して忘れない。|I will never forget this experience.
+42|Vます-stem + 切れない; impossible to finish fully|この量は一人では食べ切れない。|I cannot eat all this by myself.
+43|Vた + きり; since, without subsequent change|彼は出かけたきり帰ってこない。|He went out and hasn't come back.
+44|Vます-stem + 切る; complete fully|難しい本を最後まで読み切った。|I read the difficult book all the way through.
+45|Plain sentence + っけ; recalling/confirming forgotten information|明日の集合は何時だっけ。|What time are we meeting tomorrow again?
+46|Vます-stem + 込む; inward movement or intensive state|電車に急いで飛び込んだ。|I hurriedly jumped into the train.
+47|N + こそ; emphatic focus|今年こそ合格したい。|This year in particular, I want to pass.
+48|V dictionary/ない + こと; written instructions|試験中は携帯電話を使わないこと。|Do not use a mobile phone during the exam.
+49|Plain clause + ことから; inference from fact|形が星に似ていることから、その名前が付いた。|It got that name because its shape resembles a star.
+50|V dictionary/ない + ことになっている; standing rule|ここでは靴を脱ぐことになっている。|The rule here is to take off your shoes.
+51|V dictionary + ことはない; no need to|そんなに急ぐことはないよ。|You don't need to hurry so much.
+52|Repeated predicate: AことはAが; qualified concession|読めることは読めるが、意味はよく分からない。|I can read it, but I don't really understand the meaning.
+53|Quantity/degree + くらい/ぐらい|駅まで十分ぐらいかかります。|It takes about ten minutes to the station.
+54|Plain clause + くせに; Nの/な-adjな; critical contrast|知っているくせに、教えてくれなかった。|Even though he knew, he wouldn't tell me.
+55|まるで + Nのようだ / clause ようだ; vivid resemblance|まるで夢を見ているようだ。|It is as if I were dreaming.
+56|まさか + disbelief or surprising outcome|まさか彼が来るとは思わなかった。|I never expected him to come.
+57|めったに + negative; rarely|彼はめったに遅刻しない。|He rarely arrives late.
+58|Nも Vば Nも V; parallel properties|この町には山もあれば海もある。|This town has both mountains and the sea.
+59|もしかしたら + かもしれない etc.; possibility|もしかしたら明日は休みかもしれません。|Perhaps tomorrow will be a day off.
+60|もしも + conditional たら; hypothetical|もしも時間が戻せたら、何をしますか。|If you could turn back time, what would you do?
+61|N + 向け; made or targeted for|初心者向けの本を買った。|I bought a book intended for beginners.
+62|N + 向き; suitable for|この料理は子供向きだ。|This dish is suitable for children.
+63|むしろ + alternative judgment|遠い店に行くより、むしろ家で作りたい。|Rather than go to a distant shop, I'd rather cook at home.
+64|Vます-stem / N etc. + ながらも; concessive|不安を感じながらも、挑戦した。|Although I felt anxious, I tried.
+65|Vない + ことはない; not impossible (qualified)|食べられないことはないが、辛すぎる。|It is not that I cannot eat it, but it's too spicy.
+66|Vない + と; if not, consequence (often omitted)|もう寝ないと。|I have to go to bed now.
+67|なかなか + positive adjective; quite, considerably|この問題はなかなか難しい。|This problem is quite difficult.
+68|N + なんか/なんて; example, modesty or disparagement|私なんかまだまだです。|Someone like me still has a long way to go.
+69|Vます-stem + 直す; redo|間違えたので、書き直しました。|I made a mistake, so I rewrote it.
+70|なるべく + achievable action; as far as possible|なるべく早く返事をします。|I'll reply as soon as I can.
+71|Conclusion。なぜなら reason からだ|この店が好きだ。なぜなら料理がおいしいからだ。|I like this shop because the food is delicious.
+72|Plain clause + んだって; colloquial hearsay|田中さん、来週引っ越すんだって。|I heard Tanaka is moving next week.
+73|Plain clause + に違いない; strong inference|鍵がない。どこかに落としたに違いない。|My key is missing. I must have dropped it somewhere.
+74|N + に反して; contrary to expectation/standard|予想に反して、試験は簡単だった。|Contrary to expectations, the exam was easy.
+75|N + にかけては; regarding a field of ability|料理にかけては、彼にかなう人はいない。|When it comes to cooking, no one can match him.
+76|N + に関する + N; related to|環境に関する本を読んだ。|I read a book about the environment.
+77|N + にかわって; act in place of|部長にかわって私が説明します。|I will explain on behalf of the manager.
+78|N + に比べて; compared with|去年に比べて、今年は寒い。|This year is cold compared with last year.
+79|N/V dictionary + の + に慣れる; get accustomed to|日本の生活に慣れてきました。|I've become accustomed to life in Japan.
+80|N + において; formal setting/place|会議は東京において開催される。|The conference will be held in Tokyo.
+81|N/V dictionary + にしたがって; in accordance with/as change occurs|説明書にしたがって組み立ててください。|Please assemble it according to the instructions.
+82|Plain clause/N + にしても; even if/considering|忙しいにしても、連絡ぐらいできるでしょう。|Even if you're busy, surely you can at least contact me.
+83|N / clause + にしては; unexpected for a standard|初めてにしては、よくできていますね。|You've done well considering it's your first time.
+84|N + に対して; target/contrast|質問に対して丁寧に答えた。|I answered the question politely.
+85|N + にとって; standpoint|私にとって家族が一番大切だ。|For me, family is most important.
+86|N + について; topic|日本の文化について調べている。|I'm researching Japanese culture.
+87|N/V dictionary + につれて; parallel change|気温が上がるにつれて、雪が溶けていく。|As the temperature rises, the snow melts.
+88|V dictionary + には; condition/requirement for goal|留学するには、お金と準備が必要だ。|Studying abroad requires money and preparation.
+89|Source + によると/によれば; reported information|天気予報によると、明日は雨だそうです。|According to the forecast, it will rain tomorrow.
+90|N + によって/による; cause, means, variation or passive agent|国によって習慣が違います。|Customs differ from country to country.
+91|Plain clause + のでしょうか; N/な-adj + なのでしょうか; polite inquiry|なぜこの方法が必要なのでしょうか。|Why is this method necessary?
+92|N + を中心に; focus around|駅を中心に店が集まっています。|Shops are concentrated around the station.
+93|N + をはじめ; representative leading example|東京をはじめ、多くの都市でイベントが開かれる。|The event is held in many cities, including Tokyo.
+94|Feeling + を込めて; put emotion into action|感謝の気持ちを込めて手紙を書いた。|I wrote a letter filled with gratitude.
+95|N + を通じて/を通して; via medium or throughout period|友達を通じて彼と知り合った。|I met him through a friend.
+96|Nの/plain clause + おかげで; favorable cause|先生のおかげで合格できた。|Thanks to my teacher, I passed.
+97|Vます-stem + っぱなし; leave an action/state unchanged|水を出しっぱなしにしないで。|Don't leave the water running.
+98|N / Vます-stem + っぽい; resemblance or tendency|この服は少し子供っぽい。|These clothes look a little childish.
+99|N + さえ; even|忙しくて昼ご飯さえ食べられなかった。|I was so busy I couldn't even eat lunch.
+100|Nさえ + conditional; minimal sufficient condition|時間さえあれば、旅行できる。|As long as I have time, I can travel.
+101|Nの / V dictionary/た + 際に; formal occasion|お申し込みの際に身分証明書が必要です。|Identification is needed when applying.
+102|Vている / Nの + 最中に; in midst of action|会議の最中に電話が鳴った。|The phone rang in the middle of the meeting.
+103|さらに + addition/increase|雨がやみ、さらに風も弱くなった。|The rain stopped, and the wind weakened as well.
+104|さて、S; transition to next topic or action|さて、次の問題に移りましょう。|Now then, let's move on to the next question.
+105|Nの/plain clause + せいで; unfavorable cause|寝不足のせいで集中できない。|I can't concentrate because of lack of sleep.
+106|せいぜい + quantity; at most|一時間でせいぜい十ページしか読めない。|I can read at most ten pages in an hour.
+107|しばらく + predicate; for a while|しばらくここで待ってください。|Please wait here for a while.
+108|V dictionary + しかない; only option|終電がないので、歩くしかない。|There's no last train, so I have no choice but to walk.
+109|S1。そのために/S2; for that purpose or as result|留学したい。そのために毎日勉強している。|I want to study abroad, and for that purpose I study daily.
+110|Question A。それとも B; alternative question|コーヒーにしますか。それとも紅茶にしますか。|Would you like coffee or tea?
+111|Vます-stem + そうもない; unlikely/no sign|雨はまだやみそうもない。|The rain shows no sign of stopping.
+112|すでに + completed state/action|チケットはすでに売り切れていた。|The tickets had already sold out.
+113|S1。すなわち、S2; formal restatement|参加は任意だ。すなわち、参加しなくてもよい。|Participation is optional; that is, you need not participate.
+114|Quantity + は; minimum|毎日二時間は勉強したい。|I want to study at least two hours daily.
+115|Vた + ものだ; nostalgic habitual past|子供の頃はよく川で遊んだものだ。|As a child, I used to play in the river.
+116|Vた + とたん(に); unexpected immediate event|家を出たとたん、雨が降り出した。|The moment I left home, it started raining.
+117|Nの / V dictionary + たびに; every occasion|この曲を聞くたびに故郷を思い出す。|Every time I hear this song, I remember my hometown.
+118|V dictionary / Nの + ために; purpose/benefit|健康のために毎朝歩いています。|I walk every morning for my health.
+119|確かに + admission/confirmation|確かに便利だが、値段が高い。|It is certainly convenient, but expensive.
+120|Vます-stem + たて; freshly completed|焼きたてのパンはおいしい。|Freshly baked bread is delicious.
+121|たとえ + て-form + も; hypothetical concession|たとえ失敗しても、もう一度挑戦する。|Even if I fail, I'll try again.
+122|例えば + illustrative example|例えば、毎朝十分だけ復習してみよう。|For example, let's try reviewing for just ten minutes every morning.
+123|Vた + って / i-adj くたって; colloquial even if|今から走ったって間に合わないよ。|Even if you run now, you won't make it.
+124|Vて + ばかりいる; repeatedly do only one thing|弟はゲームをしてばかりいる。|My younger brother does nothing but play games.
+125|Vて + ごらん; gentle directive downward|自分でやってごらん。|Try doing it yourself.
+126|Vて + はじめて; only after an event|日本に住んではじめて、その習慣を理解した。|Only after living in Japan did I understand that custom.
+127|Vてからでないと + negative; prerequisite|予約してからでないと入れません。|You cannot enter unless you make a reservation first.
+128|Vて/i-adj くて/na-adj で + しょうがない; uncontrollably intense|結果が気になってしょうがない。|I can't help worrying about the result.
+129|Vて / Nで + 済む; sufficient resolution|電話で済むなら、行く必要はない。|If a phone call will suffice, there is no need to go.
+130|Vてはいけないから; because an undesirable action must be avoided|遅れてはいけないから、早めに出よう。|Let's leave early because we must not be late.
+131|Vている + 場合じゃない; no time for current action|今は遊んでいる場合じゃない。|Now is no time to be playing.
+132|N + 的 + な/に; adjectival/adverbial quality|具体的な例を挙げてください。|Please give a specific example.
+133|Vても + 始まらない; futile action|心配しても始まらない。|Worrying won't get us anywhere.
+134|Vても + かまわない; permission/indifference|少し遅れてもかまいません。|It doesn't matter if you're a little late.
+135|Vても + しょうがない; futile action|今さら後悔してもしょうがない。|There is no point regretting it now.
+136|N/subject + と言えば; topic association|京都と言えば、お寺を思い出す。|Speaking of Kyoto, temples come to mind.
+137|V dictionary + といい / Vた + らいい; hope or advice|明日は晴れるといいですね。|I hope it will be sunny tomorrow.
+138|Plain clause + といっても; qualify preceding statement|料理ができるといっても、簡単なものだけだ。|Although I say I can cook, I only make simple dishes.
+139|Plain clause + ということだ; report or interpretation|来週は休講だということです。|I hear classes are canceled next week.
+140|N/phrase + というのは; define or explain|締め切りというのは、提出の最後の日のことです。|A deadline means the last day to submit.
+141|N + と言うと; association or clarification|夏と言うと、海を思い浮かべます。|When you say summer, I picture the sea.
+142|A というより B; more accurately B|彼は静かというより、無口だ。|Rather than quiet, he is taciturn.
+143|Plain clause + とみえて; inference from evidence|疲れていたとみえて、すぐ寝てしまった。|Apparently tired, he fell asleep immediately.
+144|Plain clause + とすれば; assuming hypothetical premise|雨が降るとすれば、計画を変えよう。|Assuming it rains, let's change the plan.
+145|N/V dictionary + と共に; together or parallel change|季節の変化と共に景色も変わる。|The scenery changes along with the seasons.
+146|Nの / V dictionary + 途中で; midway/on the way|帰る途中で友達に会った。|I met a friend on the way home.
+147|ところで、S; change topic|ところで、明日の予定は決まりましたか。|By the way, have you decided tomorrow's plan?
+148|S1。ところが、S2; unexpected contrast|晴れると思った。ところが、雨が降った。|I expected sunshine. However, it rained.
+149|Nの / Vた/dictionary + とおりに; according to|説明書のとおりに組み立てた。|I assembled it exactly as instructed.
+150|Vます-stem + 通す; sustain action throughout|最後まで自分の考えを貫き通した。|I stuck to my own ideas until the end.
+151|N + として; role/capacity|留学生として日本に来ました。|I came to Japan as an international student.
+152|とても + potential negative; cannot possibly|この量は一人ではとても食べられない。|I couldn't possibly eat this much by myself.
+153|Plain clause + とは限らない; not necessarily|有名な店がおいしいとは限らない。|Famous restaurants are not necessarily delicious.
+154|つい + unintentional action|つい余計なことを言ってしまった。|I accidentally said something unnecessary.
+155|ついに + eventual outcome|長い研究がついに完成した。|The long research project was finally completed.
+156|V dictionary/た / Nの + ついでに; extra task on same occasion|買い物のついでに郵便局に寄った。|While shopping, I stopped by the post office.
+157|S1。つまり、S2; summary/clarification|明日は休日です。つまり、授業はありません。|Tomorrow is a holiday. In other words, there is no class.
+158|Vた/dictionary + つもりだった; intended or believed|説明したつもりだったが、伝わっていなかった。|I thought I had explained it, but it hadn't gotten across.
+159|Vた/dictionary / Nの + つもりで; acting as if/with intention|本番のつもりで練習しよう。|Let's practice as if it were the real thing.
+160|Plain clause / Nの + うちに; before state changes|忘れないうちにメモしてください。|Please write it down before you forget.
+161|Vた + 上で; after doing; V dictionary + 上で means in doing|資料を読んだ上で判断します。|I will decide after reading the materials.
+162|Plain clause + 上に; additional quality; Nの/na-adjな|この部屋は広い上に、家賃も安い。|This room is spacious, and the rent is low as well.
+163|N + は別として; setting aside|値段は別として、品質はどうですか。|Setting the price aside, how is the quality?
+164|N + はもちろん + も; X of course, also Y|日本語はもちろん、英語も話せます。|I can speak Japanese, and English too.
+165|N は feature で有名; known for|この町は温泉で有名です。|This town is famous for its hot springs.
+166|Plain clause + わけだ; logical explanation/no wonder|十年住んでいるのか。日本語が上手なわけだ。|You've lived here ten years? No wonder your Japanese is good.
+167|Plain clause + わけではない; partial denial|日本語が嫌いなわけではない。|It isn't that I dislike Japanese.
+168|Plain clause + わけがない; impossibility|一日で全部覚えられるわけがない。|There is no way I can learn everything in one day.
+169|V dictionary + わけにはいかない; social/moral constraint|約束したので、行かないわけにはいかない。|I promised, so I cannot simply not go.
+170|Nの/plain clause + 割に; unexpected relative to standard|値段の割に品質がいい。|The quality is good for the price.
+171|わざと + deliberate action|彼はわざと間違えた。|He made a mistake deliberately.
+172|わざわざ + action involving extra effort|わざわざ来てくれてありがとう。|Thank you for going out of your way to come.
+173|N + よりも; emphatic comparison|速さよりも正確さが大切だ。|Accuracy is more important than speed.
+174|Vます-stem + ようがない; no means|住所が分からないので送りようがない。|I don't know the address, so there is no way to send it.
+175|Plain clause + ような気がする; tentative impression|以前ここに来たような気がする。|I feel like I've been here before.
+176|V dictionary/potential/ない + ように; desired outcome|忘れないようにメモする。|I take notes so that I won't forget.
+177|Nの / plain clause + ように見える; appearance|遠くから見ると、島のように見える。|From far away, it looks like an island.
+178|Volitional + としない; unwilling to attempt|彼は自分の間違いを認めようとしない。|He refuses to acknowledge his mistake.
+179|Volitional + とする; attempt or about to|電車に乗ろうとした時、ドアが閉まった。|Just as I tried to board the train, the doors shut.
+180|Vない minus ない + ずに; する→せずに|何も言わずに帰った。|He went home without saying anything.
+181|Vない minus ない + ずにはいられない; する→せず|その話を聞いて笑わずにはいられなかった。|When I heard the story, I couldn't help laughing.
+182|Quantity + ずつ; each or gradual increment|毎日漢字を五つずつ覚えます。|I learn five kanji every day.

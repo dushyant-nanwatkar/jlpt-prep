@@ -183,7 +183,7 @@ export default function GrammarScreen() {
   };
 
   return (
-    <div className="relative w-full min-h-[calc(100vh-88px)] flex flex-col pb-14">
+    <div className="grammar-workspace relative w-full min-h-[calc(100vh-88px)] flex flex-col pb-14">
       <div className="ambient-bg" aria-hidden>
         <div className="ambient-orb" style={{ width: 600, height: 600, top: -120, left: -120, background: levelColor }} />
         <div className="ambient-orb" style={{ width: 550, height: 550, bottom: -150, right: -120, background: '#9ECAFE' }} />
@@ -283,7 +283,7 @@ export default function GrammarScreen() {
             key={currentKey}
             onTouchStart={handleTouchStart}
             onTouchEnd={handleTouchEnd}
-            className="animate-in flex-1 w-full grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start"
+            className="grammar-split animate-in flex-1 w-full grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start"
           >
             {/* ── LEFT COLUMN: ENTITY HERO, NOTES & RELATED PATTERNS ── */}
             <div className="lg:col-span-5 xl:col-span-4 flex flex-col gap-5 lg:border-r lg:border-white/[0.08] lg:pr-7">
@@ -549,3 +549,4 @@ export default function GrammarScreen() {
     </div>
   );
 }
+

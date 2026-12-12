@@ -14,8 +14,9 @@ import {
 import { useData } from '../../context/DataContext';
 
 const NAV_ITEMS = [
-  { id: 'home',       title: 'Home',           icon: Home,          badge: null },
-  { id: 'study',      title: 'Anki Studio',    icon: GraduationCap, badge: 'due' },
+  { id: 'home',       title: 'Today',          icon: Home,          badge: null },
+  { id: 'curriculum', title: 'Learning Path',  icon: GraduationCap, badge: null },
+  { id: 'study',      title: 'Flashcard Review', icon: GraduationCap, badge: 'due' },
   { id: 'vocabulary', title: 'Vocabulary Hub', icon: BookOpen,      badge: null },
   { id: 'grammar',    title: 'Grammar Guide',  icon: Layers,        badge: null },
   { id: 'tests',      title: 'Practice Tests', icon: CheckSquare,   badge: null },
@@ -156,9 +157,9 @@ export default function Sidebar({ activeRoute, onNavigate }) {
           <div className="flex items-center justify-between px-2">
             <div className="flex items-center gap-2">
               <div className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-              <span className="text-[11px] text-white/40">AMOLED True Black</span>
+              <span className="text-[11px] text-white/50">Nihongo Study Studio</span>
             </div>
-            <span className="text-[10px] text-white/20 mono">v2.0</span>
+            <span className="text-[10px] text-white/40 mono">v3.0</span>
           </div>
         </div>
       </aside>

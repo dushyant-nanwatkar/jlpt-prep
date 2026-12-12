@@ -1,0 +1,709 @@
+{
+  "total": 4400,
+  "lessons": [
+    {
+      "lessonId": "n5-writing",
+      "level": "N5",
+      "title": "Japanese writing systems",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n5-sounds",
+      "level": "N5",
+      "title": "Mora, long vowels and small kana",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n5-order",
+      "level": "N5",
+      "title": "Sentence order and omission",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n5-copula",
+      "level": "N5",
+      "title": "Nouns and the copula",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n5-demonstratives",
+      "level": "N5",
+      "title": "こ・そ・あ・ど words",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n5-questions",
+      "level": "N5",
+      "title": "Questions, answers and question words",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n5-kanji",
+      "level": "N5",
+      "title": "Kanji readings, radicals and stroke order",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n5-punctuation",
+      "level": "N5",
+      "title": "Japanese punctuation and text layout",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n5-koso",
+      "level": "N5",
+      "title": "Demonstratives beyond これ・それ",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n5-wa-ga",
+      "level": "N5",
+      "title": "は versus が",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n5-wo",
+      "level": "N5",
+      "title": "を: objects and paths",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n5-ni-de",
+      "level": "N5",
+      "title": "に, へ and で",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n5-particles",
+      "level": "N5",
+      "title": "の, と, も, から, まで, や",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n5-disjunction",
+      "level": "N5",
+      "title": "Choice, inclusion and alternatives",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n5-verbs",
+      "level": "N5",
+      "title": "Godan, ichidan and irregular verbs",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n5-te",
+      "level": "N5",
+      "title": "The て-form",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n5-adjectives",
+      "level": "N5",
+      "title": "い and な adjectives",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n5-tense",
+      "level": "N5",
+      "title": "Past and nonpast in context",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n5-progressive",
+      "level": "N5",
+      "title": "ている: ongoing action and resulting state",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n5-ellipsis",
+      "level": "N5",
+      "title": "Ellipsis and possession with の",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n5-numbers",
+      "level": "N5",
+      "title": "Numbers, time and calendar",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n5-shopping",
+      "level": "N5",
+      "title": "Shopping, ordering and money",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n5-social",
+      "level": "N5",
+      "title": "Greetings, introductions and manners",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n5-counting",
+      "level": "N5",
+      "title": "Counters, quantity placement and ordinals",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n5-navigation",
+      "level": "N5",
+      "title": "Directions, locations and transport",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n5-time-order",
+      "level": "N5",
+      "title": "Dates, durations and schedules",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n5-existence",
+      "level": "N5",
+      "title": "ある and いる",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n5-requests",
+      "level": "N5",
+      "title": "Requests, prohibitions and permission",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n5-invite",
+      "level": "N5",
+      "title": "Invitations and wishes",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n5-compare",
+      "level": "N5",
+      "title": "Comparison and superlatives",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n5-frequency",
+      "level": "N5",
+      "title": "Frequency, quantity and adverbs",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n5-reasons",
+      "level": "N5",
+      "title": "Reasons and simple conjunctions",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n5-advice",
+      "level": "N5",
+      "title": "Advice, plans and asking for help",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n4-ability",
+      "level": "N4",
+      "title": "Potential verbs and ことができる",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n4-volitional",
+      "level": "N4",
+      "title": "Volitional, plans and intentions",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n4-change",
+      "level": "N4",
+      "title": "なる, する and change of habit",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n4-passive",
+      "level": "N4",
+      "title": "Passive verbs",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n4-causative",
+      "level": "N4",
+      "title": "Causative and causative-passive",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n4-transitivity",
+      "level": "N4",
+      "title": "Transitive and intransitive verb pairs",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n4-auxiliary",
+      "level": "N4",
+      "title": "て-form auxiliaries",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n4-conditional-form",
+      "level": "N4",
+      "title": "Conditional forms and adjective linking",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n4-plain",
+      "level": "N4",
+      "title": "Plain and polite speech registers",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n4-relative",
+      "level": "N4",
+      "title": "Relative clauses and noun modification",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n4-nominal",
+      "level": "N4",
+      "title": "Nominalization with の and こと",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n4-conditionals",
+      "level": "N4",
+      "title": "Conditionals: と, ば, たら, なら",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n4-experience",
+      "level": "N4",
+      "title": "Experience, sequence and alternatives",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n4-purpose",
+      "level": "N4",
+      "title": "Purpose: ために, ように and に行く",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n4-evidence",
+      "level": "N4",
+      "title": "Appearance, hearsay and inference",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n4-contrast",
+      "level": "N4",
+      "title": "ながら, のに, し and ので",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n4-negation",
+      "level": "N4",
+      "title": "Negative linking and scope",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n4-indefinites",
+      "level": "N4",
+      "title": "Indefinite, universal and interrogative expressions",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n4-adverbials",
+      "level": "N4",
+      "title": "Adjective linking and adverbial modification",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n4-nodesu",
+      "level": "N4",
+      "title": "Explanation, background and んです",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n4-limitation",
+      "level": "N4",
+      "title": "Only, too much, ease and difficulty",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n4-adj-noun",
+      "level": "N4",
+      "title": "Adjective nominalizers and observed emotions",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n4-giving",
+      "level": "N4",
+      "title": "Giving and receiving: あげる・くれる・もらう",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n4-obligation",
+      "level": "N4",
+      "title": "Necessity and lack of obligation",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n4-dialogue",
+      "level": "N4",
+      "title": "Health, appointments and explaining problems",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n4-report",
+      "level": "N4",
+      "title": "Reported speech and opinions",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n4-register",
+      "level": "N4",
+      "title": "Polite requests and respectful basics",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n4-imperative",
+      "level": "N4",
+      "title": "Imperative, prohibition and instructions",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n3-compounds",
+      "level": "N3",
+      "title": "Compound verbs and suffixes",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n3-intent",
+      "level": "N3",
+      "title": "Attempt, risk and impossibility",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n3-reason",
+      "level": "N3",
+      "title": "Causes and consequences: おかげで, せいで, ため",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n3-concession",
+      "level": "N3",
+      "title": "Concession: ても, たとえ, にもかかわらず",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n3-contrast",
+      "level": "N3",
+      "title": "Contrast and comparison: 一方, 反面, に対して",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n3-time",
+      "level": "N3",
+      "title": "Time relationships: 間, 間に, うちに, ところ",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n3-expectation",
+      "level": "N3",
+      "title": "Expectations: はず, わけ, べき",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n3-degree",
+      "level": "N3",
+      "title": "Degree and limitation: ほど, くらい, だけ, しか, ばかり",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n3-abstract",
+      "level": "N3",
+      "title": "Abstract relations: について, に関して, によって",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n3-change",
+      "level": "N3",
+      "title": "Change over time: につれて, にしたがって, とともに",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n3-tendency",
+      "level": "N3",
+      "title": "Tendencies and impressions",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n3-emphasis",
+      "level": "N3",
+      "title": "Focus and emphasis: こそ, さえ, まで, も",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n3-restrict",
+      "level": "N3",
+      "title": "Qualifications and exceptions: 限り, 限らない, 次第",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n3-nounlink",
+      "level": "N3",
+      "title": "Formal noun-linking constructions",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n3-abstract-questions",
+      "level": "N3",
+      "title": "Embedded questions and uncertainty",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n3-decision",
+      "level": "N3",
+      "title": "Decision, rules and arrangements",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n3-output",
+      "level": "N3",
+      "title": "Speaking, writing and practical communication",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n3-writing",
+      "level": "N3",
+      "title": "Email, opinion paragraphs and formal notices",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n3-workplace",
+      "level": "N3",
+      "title": "Workplace instructions and clarification",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n3-keigo",
+      "level": "N3",
+      "title": "Respectful, humble and polite speech",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n3-formal",
+      "level": "N3",
+      "title": "Formal written and spoken registers",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n3-speech-markers",
+      "level": "N3",
+      "title": "Conversation markers and sentence-final nuance",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n3-onomatopoeia",
+      "level": "N3",
+      "title": "Onomatopoeia and mimetic expressions",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n3-wordformation",
+      "level": "N3",
+      "title": "Affixes, synonyms and word families",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n3-reading",
+      "level": "N3",
+      "title": "Reading comprehension and discourse",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n3-listening",
+      "level": "N3",
+      "title": "Listening: task, detail, intention and response",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    },
+    {
+      "lessonId": "n3-reasoning",
+      "level": "N3",
+      "title": "Paraphrase, implied meaning and sentence assembly",
+      "count": 50,
+      "mcq": 25,
+      "fill": 25
+    }
+  ]
+}

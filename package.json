@@ -7,7 +7,11 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "build-data": "node scripts/build_data.cjs"
+    "build-data": "node scripts/build_data.cjs",
+    "build-curriculum": "node scripts/curriculum.cjs",
+    "validate-curriculum": "node scripts/validate_curriculum.cjs",
+    "build-checkpoints": "node scripts/build-checkpoints.cjs",
+    "build-vocab-examples": "node scripts/build-vocab-examples.cjs"
   },
   "repository": {
     "type": "git",

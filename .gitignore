@@ -50,6 +50,7 @@ Thumbs.db
 # Project-specific ignored folders & datasets
 exported_csv_data/
 jlpt_learning_app/
+/jlpt-prep/
 
 # Android build artifacts (if nested)
 .gradle/

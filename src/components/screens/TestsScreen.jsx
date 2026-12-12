@@ -98,11 +98,11 @@ export default function TestsScreen() {
   // Config screen
   if (phase === 'config') {
     return (
-      <div className="relative min-h-screen pb-24 lg:pb-8">
+      <div className="test-workspace relative min-h-screen pb-24 lg:pb-8">
         <div className="ambient-bg" aria-hidden>
           <div className="ambient-orb" style={{ width: 600, height: 600, top: -200, right: -200, background: '#FFD180' }} />
         </div>
-        <div className="relative z-10 max-w-lg mx-auto px-4 py-12">
+        <div className="relative z-10 max-w-4xl mx-auto px-4 py-12">
           <div className="text-center mb-10">
             <div className="w-20 h-20 mx-auto mb-5 rounded-3xl flex items-center justify-center"
               style={{ background: 'rgba(255,209,128,0.1)', border: '1px solid rgba(255,209,128,0.25)', boxShadow: '0 0 40px rgba(255,209,128,0.15)' }}>
@@ -164,8 +164,8 @@ export default function TestsScreen() {
     const fmt = `${Math.floor(elapsed / 60).toString().padStart(2, '0')}:${(elapsed % 60).toString().padStart(2, '0')}`;
 
     return (
-      <div className="relative min-h-screen pb-24 lg:pb-8">
-        <div className="relative z-10 max-w-lg mx-auto px-4 py-6">
+      <div className="test-workspace relative min-h-screen pb-24 lg:pb-8">
+        <div className="relative z-10 max-w-4xl mx-auto px-4 py-6">
           {/* Top meta */}
           <div className="flex items-center justify-between mb-4">
             <span className="section-label">{currentQ + 1} / {questions.length}</span>
@@ -245,11 +245,11 @@ export default function TestsScreen() {
   const fmt = `${Math.floor(elapsed / 60).toString().padStart(2, '0')}:${(elapsed % 60).toString().padStart(2, '0')}`;
 
   return (
-    <div className="relative min-h-screen pb-24 lg:pb-8">
+    <div className="test-workspace relative min-h-screen pb-24 lg:pb-8">
       <div className="ambient-bg" aria-hidden>
         <div className="ambient-orb" style={{ width: 600, height: 600, top: -100, right: -100, background: resultColor }} />
       </div>
-      <div className="relative z-10 max-w-lg mx-auto px-4 py-8">
+      <div className="relative z-10 max-w-4xl mx-auto px-4 py-8">
         {/* Result hero */}
         <div className="text-center mb-8">
           <div className="w-20 h-20 mx-auto mb-4 rounded-3xl flex items-center justify-center"
@@ -311,3 +311,4 @@ export default function TestsScreen() {
     </div>
   );
 }
+
