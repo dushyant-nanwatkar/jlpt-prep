@@ -1,0 +1,27 @@
+Website TODO
+
+1. [Done] Fix the JLPT starred sentence-order questions
+
+   - Review the N4 Official Practice Workbook and both N3 Shin Kanzen Master
+     mock tests. Identify any questions that reveal the fragments in their
+     correct positions before the learner answers.
+   - Show all four slots empty, with a star above the target slot. Display the
+     four fragments separately as answer choices and keep the completed sentence
+     hidden until answer review. Check each item against the source answer key.
+
+2. [Done] Add a Reading section
+
+   - Add a Reading entry to the website navigation. Extract reading passages and
+     conversations from the supplied study materials. Use OCR for scans and
+     proofread against the source. Preserve the Japanese wording, paragraphs,
+     and speaker turns.
+   - Bundle the extracted text with the website and retain source references.
+     Keep the deployed section independent of the local JLPT folder and PDFs.
+   - Make words in the passage clickable. Use the existing vocabulary database
+     to show the selected word's available details in a side panel. Match
+     inflected words to their vocabulary entries where possible.
+   - Support drag-selection of an entire sentence and show its translation in
+     the side panel. Where feasible, create and store a sentence-aligned
+     translation alongside each passage or conversation.
+
+   Initial library: 12 proofread readings across N5, N4, and N3.

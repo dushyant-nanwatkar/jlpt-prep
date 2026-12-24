@@ -1,0 +1,4871 @@
+[
+  {
+    "sourceId": "official-n4",
+    "source": "JLPT N4 Official Practice Workbook (2012)",
+    "level": "N4",
+    "id": "vocabulary",
+    "title": "Vocabulary and kanji",
+    "description": "Digitized workbook questions · unclear look-alike characters standardized",
+    "supplied": 34,
+    "questions": [
+      {
+        "category": "kanji",
+        "prompt": "Choose the reading of the marked word.",
+        "context": "くつに【石】が入っていました。",
+        "options": [
+          "いし",
+          "すな",
+          "くさ",
+          "えだ"
+        ],
+        "answer": "いし",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 7"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the reading of the marked word.",
+        "context": "にほんでいろいろな【経験】をしました。",
+        "options": [
+          "けいけん",
+          "けいげん",
+          "けけん",
+          "けげん"
+        ],
+        "answer": "けいけん",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 7"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the reading of the marked word.",
+        "context": "【店員】にトイレがどこにあるか聞きました。",
+        "options": [
+          "てにん",
+          "てんにん",
+          "ていん",
+          "てんいん"
+        ],
+        "answer": "てんいん",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 7"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the reading of the marked word.",
+        "context": "きょうは【食堂】がこんでいました。",
+        "options": [
+          "しゅくど",
+          "しょくどう",
+          "しょくど",
+          "しゅくどう"
+        ],
+        "answer": "しょくどう",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 7"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the reading of the marked word.",
+        "context": "このまどから【港】が見えます。",
+        "options": [
+          "うみ",
+          "みなと",
+          "みずうみ",
+          "いけ"
+        ],
+        "answer": "みなと",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 7"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the reading of the marked word.",
+        "context": "この【小説】はおもしろかったです。",
+        "options": [
+          "しょせつ",
+          "しょぜつ",
+          "しょうせつ",
+          "しょうぜつ"
+        ],
+        "answer": "しょうせつ",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 7"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the reading of the marked word.",
+        "context": "まいばん【日記】を書いています。",
+        "options": [
+          "にっき",
+          "にちき",
+          "にっきい",
+          "にちきい"
+        ],
+        "answer": "にっき",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 7"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the reading of the marked word.",
+        "context": "【夕方】、雨がふりました。",
+        "options": [
+          "ゆうほう",
+          "ゆうがた",
+          "ゆほう",
+          "ゆがた"
+        ],
+        "answer": "ゆうがた",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 7"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the reading of the marked word.",
+        "context": "もうすぐ【秋】ですね。",
+        "options": [
+          "ふゆ",
+          "なつ",
+          "はる",
+          "あき"
+        ],
+        "answer": "あき",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 8"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the written form of the marked word.",
+        "context": "すずきさんは【あおい】シャツをきています。",
+        "options": [
+          "青い",
+          "黒い",
+          "赤い",
+          "白い"
+        ],
+        "answer": "青い",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 9"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the written form of the marked word.",
+        "context": "かいぎの【ばしょ】をおしえてください。",
+        "options": [
+          "揚祈",
+          "場祈",
+          "揚所",
+          "場所"
+        ],
+        "answer": "場所",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 9"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the written form of the marked word.",
+        "context": "わたしのいえはえきから【あるいて】5分です。",
+        "options": [
+          "止いて",
+          "走いて",
+          "歩いて",
+          "渉いて"
+        ],
+        "answer": "歩いて",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 9"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the written form of the marked word.",
+        "context": "ちかてつができて【べんり】になりました。",
+        "options": [
+          "復利",
+          "便理",
+          "復理",
+          "便利"
+        ],
+        "answer": "便利",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 9"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the written form of the marked word.",
+        "context": "とても【ねむかった】ので、コーヒーを飲みました。",
+        "options": [
+          "眼むかった",
+          "眼かった",
+          "眠むかった",
+          "眠かった"
+        ],
+        "answer": "眠かった",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 9"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the written form of the marked word.",
+        "context": "きょうは【ゆき】がふっています。",
+        "options": [
+          "雪",
+          "電",
+          "雷",
+          "雲"
+        ],
+        "answer": "雪",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 9"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the word that fits the sentence.",
+        "context": "けさせんたくしたふくがまだ（　）いません。",
+        "options": [
+          "ひえて",
+          "なおって",
+          "ぬれて",
+          "かわいて"
+        ],
+        "answer": "かわいて",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 10"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the word that fits the sentence.",
+        "context": "スミスさんはいつも（　）べんきょうしています。",
+        "options": [
+          "だいじに",
+          "たいせつに",
+          "ねっしんに",
+          "まっすぐに"
+        ],
+        "answer": "ねっしんに",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 10"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the word that fits the sentence.",
+        "context": "わたしはにほんのまんがに（　）があります。",
+        "options": [
+          "きぶん",
+          "きょうみ",
+          "こころ",
+          "しゅみ"
+        ],
+        "answer": "きょうみ",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 10"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the word that fits the sentence.",
+        "context": "わたしはテニスの（　）をよくしりません。",
+        "options": [
+          "アイディア",
+          "ルール",
+          "あんない",
+          "せつめい"
+        ],
+        "answer": "ルール",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 10"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the word that fits the sentence.",
+        "context": "りょこうのにもつはもう（　）できましたか。",
+        "options": [
+          "やくそく",
+          "りよう",
+          "せわ",
+          "ようい"
+        ],
+        "answer": "ようい",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 10"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the word that fits the sentence.",
+        "context": "おとうとと（　）して母にあげるプレゼントをえらびました。",
+        "options": [
+          "さんせい",
+          "あいさつ",
+          "そうだん",
+          "へんじ"
+        ],
+        "answer": "そうだん",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 10"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the word that fits the sentence.",
+        "context": "このにもつをあそこに（　）ください。",
+        "options": [
+          "はこんで",
+          "つたえて",
+          "ひろって",
+          "むかえて"
+        ],
+        "answer": "はこんで",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 10"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the word that fits the sentence.",
+        "context": "このきかいはつかいかたをまちがえるととても（　）です。",
+        "options": [
+          "けっこう",
+          "きけん",
+          "じゆう",
+          "あんぜん"
+        ],
+        "answer": "きけん",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 11"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the word that fits the sentence.",
+        "context": "入口の前には車を（　）ください。",
+        "options": [
+          "やめないで",
+          "しめないで",
+          "とめないで",
+          "きめないで"
+        ],
+        "answer": "とめないで",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 11"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the sentence with the closest meaning.",
+        "context": "バスがしゅっぱつしました。",
+        "options": [
+          "バスがとまりました。",
+          "バスがつきました。",
+          "バスがでました。",
+          "バスがまがりました。"
+        ],
+        "answer": "バスがでました。",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 12"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the sentence with the closest meaning.",
+        "context": "もっとていねいにかいてください。",
+        "options": [
+          "もっとおおきくかいてください。",
+          "もっときれいにかいてください。",
+          "もっとふとくかいてください。",
+          "もっとかんたんにかいてください。"
+        ],
+        "answer": "もっときれいにかいてください。",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 12"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the sentence with the closest meaning.",
+        "context": "あにはえがうまいです。",
+        "options": [
+          "あにはえがじょうずです。",
+          "あにはえがきらいです。",
+          "あにはえがへたです。",
+          "あにはえがすきです。"
+        ],
+        "answer": "あにはえがじょうずです。",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 12"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the sentence with the closest meaning.",
+        "context": "きのうはねぼうしました。",
+        "options": [
+          "きのうはねるのがおそくなってしまいました。",
+          "きのうははやくねてしまいました。",
+          "きのうはおきるのがおそくなってしまいました。",
+          "きのうははやくおきてしまいました。"
+        ],
+        "answer": "きのうはおきるのがおそくなってしまいました。",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 13"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the sentence with the closest meaning.",
+        "context": "たなかさんは先生にほめられました。",
+        "options": [
+          "先生はたなかさんに「気をつけてね」と言いました。",
+          "先生はたなかさんに「とてもよかったですよ」と言いました。",
+          "先生はたなかさんに「ちょっと休みましょう」と言いました。",
+          "先生はたなかさんに「たいへんですね」と言いました。"
+        ],
+        "answer": "先生はたなかさんに「とてもよかったですよ」と言いました。",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 13"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the sentence that uses this word correctly.",
+        "context": "るす",
+        "options": [
+          "さいきんいそがしくて、しごとがるすになりません。",
+          "あのデパートはきょうはるすです。",
+          "このひこうきにはるすのせきがありません。",
+          "ともだちのいえに行ったらるすでした。"
+        ],
+        "answer": "ともだちのいえに行ったらるすでした。",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 14"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the sentence that uses this word correctly.",
+        "context": "しんせつ",
+        "options": [
+          "このりょうりはからだにとてもしんせつですよ。",
+          "コンビニは何でも買えるのでとてもしんせつです。",
+          "このびょういんのおいしゃさんはとてもしんせつですよ。",
+          "わたしの母はにわの花にとてもしんせつです。"
+        ],
+        "answer": "このびょういんのおいしゃさんはとてもしんせつですよ。",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 14"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the sentence that uses this word correctly.",
+        "context": "にがい",
+        "options": [
+          "かぜをひいたので、こえがにがいです。",
+          "くらいみちを一人であるくのはにがいです。",
+          "にもつがおもかったので、うでがにがいです。",
+          "このくすりはとてもにがいです。"
+        ],
+        "answer": "このくすりはとてもにがいです。",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 14"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the sentence that uses this word correctly.",
+        "context": "わる",
+        "options": [
+          "おさらをおとして、わってしまいました。",
+          "しんぶんをわって、かばんに入れました。",
+          "ようふくをわって、母におこられました。",
+          "このジャムを三本のびんにわってください。"
+        ],
+        "answer": "おさらをおとして、わってしまいました。",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 15"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the sentence that uses this word correctly.",
+        "context": "ちこく",
+        "options": [
+          "あのとけいはちょっとちこくしています。",
+          "じゅぎょうにちこくしてすみません。",
+          "10時のでんしゃにちこくしてしまいました。",
+          "れんらくがちこくしてすみません。"
+        ],
+        "answer": "じゅぎょうにちこくしてすみません。",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 15"
+      }
+    ]
+  },
+  {
+    "sourceId": "official-n4",
+    "source": "JLPT N4 Official Practice Workbook (2012)",
+    "level": "N4",
+    "id": "grammar-reading",
+    "title": "Grammar and reading",
+    "description": "Digitized workbook questions, including passages and the sports notice in text",
+    "supplied": 35,
+    "questions": [
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "わたしの父は中国語も英語（　）話せます。",
+        "options": [
+          "を",
+          "で",
+          "も",
+          "が"
+        ],
+        "answer": "も",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 17"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "これはわたしが米（　）作ったパンです。",
+        "options": [
+          "に",
+          "の",
+          "や",
+          "で"
+        ],
+        "answer": "で",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 17"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "男の子の顔は父親より母親（　）にるという話を聞いた。",
+        "options": [
+          "に",
+          "へ",
+          "も",
+          "を"
+        ],
+        "answer": "に",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 17"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "妹はおしゃべりだ。静かなのは、食事のとき（　）だ。",
+        "options": [
+          "しか",
+          "だけ",
+          "は",
+          "の"
+        ],
+        "answer": "だけ",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 17"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "A「誕生日に田中さんから何をもらったんですか。」\nB「田中さん（　）腕時計をもらいました。」",
+        "options": [
+          "からが",
+          "からに",
+          "からで",
+          "からは"
+        ],
+        "answer": "からは",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 17"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "A「すみません、山田さんはどこですか。」\nB「山田さんは会議中ですが、会議は11時半（　）終わると思いますよ。」",
+        "options": [
+          "までは",
+          "までには",
+          "までも",
+          "までにも"
+        ],
+        "answer": "までには",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 17"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "学生「先生、この言葉は（　）意味ですか。」\n先生「『やさしい』という意味です。」",
+        "options": [
+          "どうやって",
+          "どのぐらい",
+          "どういう",
+          "どう"
+        ],
+        "answer": "どういう",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 18"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "チャン「古川さん、このじゅぎょうのレポート、終わりましたか。」\n古川「はい、一週間かかりましたが、きのうの夜、（　）終わりました。」",
+        "options": [
+          "やっと",
+          "ずっと",
+          "もっと",
+          "きっと"
+        ],
+        "answer": "やっと",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 18"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "A「あしたいっしょにドライブに行きませんか。」\nB「（　）、ごめんなさい、あしたはアルバイトがあるんです。」",
+        "options": [
+          "行きたいから",
+          "行きたいけれど",
+          "行きたいし",
+          "行きたくて"
+        ],
+        "answer": "行きたいけれど",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 18"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "子ども「ねえ、ゲームをしてもいい？」\n母親「しゅくだいを（　）あとでね。」",
+        "options": [
+          "していた",
+          "している",
+          "する",
+          "した"
+        ],
+        "answer": "した",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 18"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "このすいかは（　）すぎて、れいぞうこに入らない。",
+        "options": [
+          "大き",
+          "大きい",
+          "大きく",
+          "大きくて"
+        ],
+        "answer": "大き",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 18"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "A「誕生日おめでとうございます。これ、プレゼントです。どうぞ。」\nB「ありがとうございます。大切に（　）。」",
+        "options": [
+          "します",
+          "います",
+          "なります",
+          "あります"
+        ],
+        "answer": "します",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 18"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "A「きのうはひっこしを（　）、どうもありがとうございました。」\nB「いいえ、どういたしまして。」",
+        "options": [
+          "手伝って",
+          "手伝ったので",
+          "手伝ってくれて",
+          "手伝ったから"
+        ],
+        "answer": "手伝ってくれて",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 18"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "今日、わたしはえんぴつと消しゴムを忘れたので、となりの人に貸して（　）。",
+        "options": [
+          "やりました",
+          "あげました",
+          "くれました",
+          "もらいました"
+        ],
+        "answer": "もらいました",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 19"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "わたしの本だなには（　）読んでいないまんががたくさんあります。",
+        "options": [
+          "買うあいだ",
+          "買ったまま",
+          "買いそうで",
+          "買っている"
+        ],
+        "answer": "買ったまま",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 19"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Put the four parts in order. Which part belongs at ★?",
+        "context": "A「コンサートにはもう間に合わないですね。」\nB「今すぐ {slots} 行こう。」",
+        "options": [
+          "タクシーに",
+          "タクシーで",
+          "間に合うかもしれないから",
+          "乗れば"
+        ],
+        "answer": "間に合うかもしれないから",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 20",
+        "sentenceOrder": {
+          "starIndex": 2,
+          "order": [
+            0,
+            3,
+            2,
+            1
+          ]
+        }
+      },
+      {
+        "category": "grammar",
+        "prompt": "Put the four parts in order. Which part belongs at ★?",
+        "context": "山田「田中さん、これから食事でもどうですか。」\n田中「すみません。ちょうど {slots} です。」",
+        "options": [
+          "なん",
+          "ところ",
+          "食べた",
+          "今"
+        ],
+        "answer": "ところ",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 20",
+        "sentenceOrder": {
+          "starIndex": 2,
+          "order": [
+            3,
+            2,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "category": "grammar",
+        "prompt": "Put the four parts in order. Which part belongs at ★?",
+        "context": "A「あしたは大事なおきゃくさまに会うから、{slots} いけませんよ。」\nB「わかりました。あしたは新しいくつをはいて来ます。」",
+        "options": [
+          "くつ",
+          "は",
+          "そんな",
+          "で"
+        ],
+        "answer": "で",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 21",
+        "sentenceOrder": {
+          "starIndex": 2,
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      },
+      {
+        "category": "grammar",
+        "prompt": "Put the four parts in order. Which part belongs at ★?",
+        "context": "今日は、風が {slots} 出かけたくない。",
+        "options": [
+          "し",
+          "だから",
+          "寒そう",
+          "強い"
+        ],
+        "answer": "寒そう",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 21",
+        "sentenceOrder": {
+          "starIndex": 2,
+          "order": [
+            3,
+            0,
+            2,
+            1
+          ]
+        }
+      },
+      {
+        "category": "grammar",
+        "prompt": "Put the four parts in order. Which part belongs at ★?",
+        "context": "田中「山田さん。東京の大学に行くことを、もうご両親に話しましたか。」\n山田「いいえ。でも、もし両親に {slots} つもりです。」",
+        "options": [
+          "反対",
+          "する",
+          "東京で勉強",
+          "されても"
+        ],
+        "answer": "東京で勉強",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 21",
+        "sentenceOrder": {
+          "starIndex": 2,
+          "order": [
+            0,
+            3,
+            2,
+            1
+          ]
+        }
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the answer for blank 【21】.",
+        "context": "",
+        "passage": "「ポチ」\nわたしの家には「ポチ」という名前の犬がいます。一か月前に父がもらってきました。わたしたちはポチを家の中で【21】。ポチが好きなところはテレビの前のソファーです。ポチはとてもかわいいのですが、何でもかむので少しこまっています。先週は本当にこまりました。ポチが父のけいたいでんわを【22】からです。\nわたしは兄弟がいないので、ずっとさびしかったです。しかし、ポチをかってからは、【23】。わたしたちはいつもいっしょです。ポチはわたしが家を出るとき、いつもげんかんまで出てきます。【24】、元気がないときは、そばに来てくれます。ポチ【25】わたしたちの大切な家族の一員です。",
+        "options": [
+          "かうでしょう",
+          "かっています",
+          "かっていますか",
+          "かっていました"
+        ],
+        "answer": "かっています",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 22–23"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the answer for blank 【22】.",
+        "context": "",
+        "passage": "「ポチ」\nわたしの家には「ポチ」という名前の犬がいます。一か月前に父がもらってきました。わたしたちはポチを家の中で【21】。ポチが好きなところはテレビの前のソファーです。ポチはとてもかわいいのですが、何でもかむので少しこまっています。先週は本当にこまりました。ポチが父のけいたいでんわを【22】からです。\nわたしは兄弟がいないので、ずっとさびしかったです。しかし、ポチをかってからは、【23】。わたしたちはいつもいっしょです。ポチはわたしが家を出るとき、いつもげんかんまで出てきます。【24】、元気がないときは、そばに来てくれます。ポチ【25】わたしたちの大切な家族の一員です。",
+        "options": [
+          "こわしたところだ",
+          "こわされている",
+          "こわしてしまった",
+          "こわされた"
+        ],
+        "answer": "こわしてしまった",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 22–23"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the answer for blank 【23】.",
+        "context": "",
+        "passage": "「ポチ」\nわたしの家には「ポチ」という名前の犬がいます。一か月前に父がもらってきました。わたしたちはポチを家の中で【21】。ポチが好きなところはテレビの前のソファーです。ポチはとてもかわいいのですが、何でもかむので少しこまっています。先週は本当にこまりました。ポチが父のけいたいでんわを【22】からです。\nわたしは兄弟がいないので、ずっとさびしかったです。しかし、ポチをかってからは、【23】。わたしたちはいつもいっしょです。ポチはわたしが家を出るとき、いつもげんかんまで出てきます。【24】、元気がないときは、そばに来てくれます。ポチ【25】わたしたちの大切な家族の一員です。",
+        "options": [
+          "さびしくなります",
+          "さびしくなくなりました",
+          "さびしくなるかもしれません",
+          "さびしくなくなったそうです"
+        ],
+        "answer": "さびしくなくなりました",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 22–23"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the answer for blank 【24】.",
+        "context": "",
+        "passage": "「ポチ」\nわたしの家には「ポチ」という名前の犬がいます。一か月前に父がもらってきました。わたしたちはポチを家の中で【21】。ポチが好きなところはテレビの前のソファーです。ポチはとてもかわいいのですが、何でもかむので少しこまっています。先週は本当にこまりました。ポチが父のけいたいでんわを【22】からです。\nわたしは兄弟がいないので、ずっとさびしかったです。しかし、ポチをかってからは、【23】。わたしたちはいつもいっしょです。ポチはわたしが家を出るとき、いつもげんかんまで出てきます。【24】、元気がないときは、そばに来てくれます。ポチ【25】わたしたちの大切な家族の一員です。",
+        "options": [
+          "それに",
+          "たとえば",
+          "だから",
+          "それなら"
+        ],
+        "answer": "それに",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 22–23"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the answer for blank 【25】.",
+        "context": "",
+        "passage": "「ポチ」\nわたしの家には「ポチ」という名前の犬がいます。一か月前に父がもらってきました。わたしたちはポチを家の中で【21】。ポチが好きなところはテレビの前のソファーです。ポチはとてもかわいいのですが、何でもかむので少しこまっています。先週は本当にこまりました。ポチが父のけいたいでんわを【22】からです。\nわたしは兄弟がいないので、ずっとさびしかったです。しかし、ポチをかってからは、【23】。わたしたちはいつもいっしょです。ポチはわたしが家を出るとき、いつもげんかんまで出てきます。【24】、元気がないときは、そばに来てくれます。ポチ【25】わたしたちの大切な家族の一員です。",
+        "options": [
+          "が",
+          "で",
+          "と",
+          "は"
+        ],
+        "answer": "は",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 22–23"
+      },
+      {
+        "category": "reading",
+        "prompt": "石川さんは、来週、何をすると言っていますか。",
+        "context": "",
+        "passage": "アリさんの机の上に、このメモと本が置いてあります。\nアリさんから借りた本を置いておきます。ありがとうございました。アリさんが借りたいと言っていた本も、一緒に置きます。重いので、今日は2冊しか持ってきませんでした。来週、ほかの3冊を持ってきます。\n石川",
+        "options": [
+          "アリさんに本を2冊返します。",
+          "アリさんに本を3冊返します。",
+          "アリさんに本を2冊貸します。",
+          "アリさんに本を3冊貸します。"
+        ],
+        "answer": "アリさんに本を3冊貸します。",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 24"
+      },
+      {
+        "category": "reading",
+        "prompt": "このお知らせから、公園についてわかることは何ですか。",
+        "context": "",
+        "passage": "公園で遊ぶときの注意\n公園が開いている時間は、午前6時から午後9時です。これ以外の時間は入れません。\n自転車やオートバイは、公園の入り口にとめてください。中に入れてはいけません。\n公園の中で、ボールを使って遊ぶことと、たばこを吸うことをしてはいけません。",
+        "options": [
+          "午後10時に公園に入ってもいいです。",
+          "入り口にオートバイをとめてはいけません。",
+          "サッカーの練習をしてはいけません。",
+          "たばこを吸ってもいいです。"
+        ],
+        "answer": "サッカーの練習をしてはいけません。",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 25"
+      },
+      {
+        "category": "reading",
+        "prompt": "トムさんは、山田先生に何を知らせなければなりませんか。",
+        "context": "",
+        "passage": "トムさん\n明日（30日）の約束ですが、会議に出なければならなくなりました。それで、すみませんが、約束を31日の午後3時に変えられませんか。トムさんの都合がよければ、オフィスで待っています。このメールを読んだら、返事をください。\n山田",
+        "options": [
+          "約束を明日に変えられるかどうか",
+          "約束をあさってに変えられるかどうか",
+          "トムさんの明日の午後の都合",
+          "トムさんのあさっての午前の都合"
+        ],
+        "answer": "約束をあさってに変えられるかどうか",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 26"
+      },
+      {
+        "category": "reading",
+        "prompt": "石田さんの仕事ではないものはどれですか。",
+        "context": "",
+        "passage": "石田さんは、川下図書館で働いています。本についての相談を受けたり、どこにどの本を置くのがいいか考えたりします。それから、図書館の新聞によい本の紹介文を書いたり、小さな子どもたちに絵本を読んだりします。",
+        "options": [
+          "相談に来た人に本について紹介します。",
+          "本を置く場所はどこがいいか、考えます。",
+          "新聞にのっている、よい本の紹介文をさがします。",
+          "小さな子どもたちに、いろいろな絵本を読みます。"
+        ],
+        "answer": "新聞にのっている、よい本の紹介文をさがします。",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 27"
+      },
+      {
+        "category": "reading",
+        "prompt": "どんなホテルに泊まりましたか。",
+        "context": "",
+        "passage": "今年の夏、わたしは家族で山の中にあるホテルに泊まりました。\n駅からホテルの近くのバス停まで、バスで2時間以上かかりました。バス停からホテルまでは、細い道を30分近く歩きました。ホテルは小さくて古かったですが、中はとてもきれいでした。ホテルに着くと、息子は「テレビが見たい。」「ゲームがしたい。」と言いました。しかし、このホテルにはどちらもありません。それから、冷蔵庫もエアコンもありません。このホテルは便利ではありませんでしたが、山や湖でいろいろなことができました。\n部屋に荷物を置いて窓を開けると、湖から涼しい風が入ってきました。少し休んでから、まだ明るかったので、散歩に出かけました。空気がおいしくて、景色も美しかったです。夜は、星がとてもきれいでした。ホテルにいる間は毎日、みんなで散歩をしたり、湖で泳いだり、虫をとったり、昼寝をしたりしました。\nホテルには1週間いました。わたしたちは「楽しかったね。こんな生活もたまにはいいね。」と話しながら、家に帰りました。",
+        "options": [
+          "山の中の大きなホテル",
+          "古いが、中はきれいなホテル",
+          "テレビやゲームが楽しめるホテル",
+          "いろいろなものがあって、便利なホテル"
+        ],
+        "answer": "古いが、中はきれいなホテル",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 28"
+      },
+      {
+        "category": "reading",
+        "prompt": "駅からホテルまでどうやって行きましたか。",
+        "context": "",
+        "passage": "今年の夏、わたしは家族で山の中にあるホテルに泊まりました。\n駅からホテルの近くのバス停まで、バスで2時間以上かかりました。バス停からホテルまでは、細い道を30分近く歩きました。ホテルは小さくて古かったですが、中はとてもきれいでした。ホテルに着くと、息子は「テレビが見たい。」「ゲームがしたい。」と言いました。しかし、このホテルにはどちらもありません。それから、冷蔵庫もエアコンもありません。このホテルは便利ではありませんでしたが、山や湖でいろいろなことができました。\n部屋に荷物を置いて窓を開けると、湖から涼しい風が入ってきました。少し休んでから、まだ明るかったので、散歩に出かけました。空気がおいしくて、景色も美しかったです。夜は、星がとてもきれいでした。ホテルにいる間は毎日、みんなで散歩をしたり、湖で泳いだり、虫をとったり、昼寝をしたりしました。\nホテルには1週間いました。わたしたちは「楽しかったね。こんな生活もたまにはいいね。」と話しながら、家に帰りました。",
+        "options": [
+          "駅から30分バスに乗って、バス停から2時間以上歩きました。",
+          "駅から30分バス停まで歩いて、バスに2時間以上乗りました。",
+          "駅から2時間近くバスに乗って、バス停から30分以上歩きました。",
+          "駅から2時間以上バスに乗って、バス停から30分近く歩きました。"
+        ],
+        "answer": "駅から2時間以上バスに乗って、バス停から30分近く歩きました。",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 28"
+      },
+      {
+        "category": "reading",
+        "prompt": "ホテルに着いてから、何をしましたか。",
+        "context": "",
+        "passage": "今年の夏、わたしは家族で山の中にあるホテルに泊まりました。\n駅からホテルの近くのバス停まで、バスで2時間以上かかりました。バス停からホテルまでは、細い道を30分近く歩きました。ホテルは小さくて古かったですが、中はとてもきれいでした。ホテルに着くと、息子は「テレビが見たい。」「ゲームがしたい。」と言いました。しかし、このホテルにはどちらもありません。それから、冷蔵庫もエアコンもありません。このホテルは便利ではありませんでしたが、山や湖でいろいろなことができました。\n部屋に荷物を置いて窓を開けると、湖から涼しい風が入ってきました。少し休んでから、まだ明るかったので、散歩に出かけました。空気がおいしくて、景色も美しかったです。夜は、星がとてもきれいでした。ホテルにいる間は毎日、みんなで散歩をしたり、湖で泳いだり、虫をとったり、昼寝をしたりしました。\nホテルには1週間いました。わたしたちは「楽しかったね。こんな生活もたまにはいいね。」と話しながら、家に帰りました。",
+        "options": [
+          "部屋に行かないで、すぐに湖に行きました。",
+          "部屋に行って、夜までずっと休みました。",
+          "部屋でテレビを見てから、星を見に外へ出ました。",
+          "部屋で少し休んでから、散歩に行きました。"
+        ],
+        "answer": "部屋で少し休んでから、散歩に行きました。",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 29"
+      },
+      {
+        "category": "reading",
+        "prompt": "「こんな生活」とありますが、どんな生活ですか。",
+        "context": "",
+        "passage": "今年の夏、わたしは家族で山の中にあるホテルに泊まりました。\n駅からホテルの近くのバス停まで、バスで2時間以上かかりました。バス停からホテルまでは、細い道を30分近く歩きました。ホテルは小さくて古かったですが、中はとてもきれいでした。ホテルに着くと、息子は「テレビが見たい。」「ゲームがしたい。」と言いました。しかし、このホテルにはどちらもありません。それから、冷蔵庫もエアコンもありません。このホテルは便利ではありませんでしたが、山や湖でいろいろなことができました。\n部屋に荷物を置いて窓を開けると、湖から涼しい風が入ってきました。少し休んでから、まだ明るかったので、散歩に出かけました。空気がおいしくて、景色も美しかったです。夜は、星がとてもきれいでした。ホテルにいる間は毎日、みんなで散歩をしたり、湖で泳いだり、虫をとったり、昼寝をしたりしました。\nホテルには1週間いました。わたしたちは「楽しかったね。こんな生活もたまにはいいね。」と話しながら、家に帰りました。",
+        "options": [
+          "山で遊んだり、昼寝をしたりする生活",
+          "ゲームをしたり、虫をとったりする生活",
+          "散歩をしたり、テレビを見たりする生活",
+          "おいしいものを食べて、何もしない生活"
+        ],
+        "answer": "山で遊んだり、昼寝をしたりする生活",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 29"
+      },
+      {
+        "category": "reading",
+        "prompt": "自転車を借りて乗りたい人は、いくら払わなければなりませんか。",
+        "context": "",
+        "passage": "あおぞら一日スポーツ教室\n5月29日（日）10:00～17:00　場所：あおぞら運動場\nジョギング　10:00～12:00／第1運動場／無料\n自転車　13:30～17:00／第1運動場／無料（自転車を借りる人は200円）\n水泳　10:00～17:00／プール／300円\nサッカー　10:00～17:00／第2運動場／100円\nバスケットボール　10:00～17:00／体育館／100円\nジョギング、自転車、水泳は好きな時間に始められます。サッカーとバスケットボールは、午前に先生がルールややり方を教えます。サッカーは第2運動場、バスケットボールは体育館に10:00までに来てください。午後はグループで試合をします。受付に13:00までに来てください。",
+        "options": [
+          "ただ",
+          "100円",
+          "200円",
+          "300円"
+        ],
+        "answer": "200円",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 30–31"
+      },
+      {
+        "category": "reading",
+        "prompt": "バスケットボールのルールや、やり方を習ってから試合に出たい人は、まずどうしなければなりませんか。",
+        "context": "",
+        "passage": "あおぞら一日スポーツ教室\n5月29日（日）10:00～17:00　場所：あおぞら運動場\nジョギング　10:00～12:00／第1運動場／無料\n自転車　13:30～17:00／第1運動場／無料（自転車を借りる人は200円）\n水泳　10:00～17:00／プール／300円\nサッカー　10:00～17:00／第2運動場／100円\nバスケットボール　10:00～17:00／体育館／100円\nジョギング、自転車、水泳は好きな時間に始められます。サッカーとバスケットボールは、午前に先生がルールややり方を教えます。サッカーは第2運動場、バスケットボールは体育館に10:00までに来てください。午後はグループで試合をします。受付に13:00までに来てください。",
+        "options": [
+          "10:00までに受付に行きます。",
+          "10:00までに体育館に行きます。",
+          "13:00までに受付に行きます。",
+          "13:00までに体育館に行きます。"
+        ],
+        "answer": "10:00までに体育館に行きます。",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 30–31"
+      }
+    ]
+  },
+  {
+    "sourceId": "official-n4",
+    "source": "JLPT N4 Official Practice Workbook (2012)",
+    "level": "N4",
+    "id": "listening",
+    "title": "Listening from the workbook scripts",
+    "description": "Script-based listening · browser narration, with response options in text",
+    "supplied": 12,
+    "questions": [
+      {
+        "category": "listening",
+        "prompt": "音声を聞いて、場面に合う表現を選んでください。",
+        "context": "お土産を買いました。先輩にあげます。何と言いますか。",
+        "options": [
+          "これ、お土産です。どうぞ。",
+          "お土産、いただきます。",
+          "お土産を買っておきます。"
+        ],
+        "answer": "これ、お土産です。どうぞ。",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 60"
+      },
+      {
+        "category": "listening",
+        "prompt": "音声を聞いて、場面に合う表現を選んでください。",
+        "context": "明日、二人で映画に行きたいです。何と言いますか。",
+        "options": [
+          "明日、映画に誘いましょう。",
+          "明日、映画を見に行きませんか。",
+          "明日、映画に行きたいそうですよ。"
+        ],
+        "answer": "明日、映画を見に行きませんか。",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 60–61"
+      },
+      {
+        "category": "listening",
+        "prompt": "音声を聞いて、場面に合う表現を選んでください。",
+        "context": "黒板の字が小さくて、読めません。先生に何と言いますか。",
+        "options": [
+          "すいません、よく見えません。",
+          "すいません、読んでもいいですか。",
+          "すいません、書きましょうか。"
+        ],
+        "answer": "すいません、よく見えません。",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 61"
+      },
+      {
+        "category": "listening",
+        "prompt": "音声を聞いて、場面に合う表現を選んでください。",
+        "context": "先生に今、相談したいです。何と言いますか。",
+        "options": [
+          "あのう、いつでしょうか。",
+          "ちょっとよろしいでしょうか。",
+          "相談してくださいませんか。"
+        ],
+        "answer": "ちょっとよろしいでしょうか。",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 61"
+      },
+      {
+        "category": "listening",
+        "prompt": "音声を聞いて、場面に合う表現を選んでください。",
+        "context": "友達のペンを借りたいです。何と言いますか。",
+        "options": [
+          "ペン、貸してもらえる？",
+          "ペン、取ってあげる。",
+          "ペン、使ってくれる？"
+        ],
+        "answer": "ペン、貸してもらえる？",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 61"
+      },
+      {
+        "category": "listening",
+        "prompt": "音声を聞いて、自然な返事を選んでください。",
+        "context": "どこに行くんですか。",
+        "options": [
+          "いってらっしゃい。",
+          "ちょっと食事に行ってきます。",
+          "気をつけてください。"
+        ],
+        "answer": "ちょっと食事に行ってきます。",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 62"
+      },
+      {
+        "category": "listening",
+        "prompt": "音声を聞いて、自然な返事を選んでください。",
+        "context": "ねえ、京都、行ったことある？",
+        "options": [
+          "行かなかったよ。",
+          "そう、行ったんだ。",
+          "うん、1回あるよ。"
+        ],
+        "answer": "うん、1回あるよ。",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 62"
+      },
+      {
+        "category": "listening",
+        "prompt": "音声を聞いて、自然な返事を選んでください。",
+        "context": "どうして昨日、授業を休んだんですか。",
+        "options": [
+          "休むかもしれません。",
+          "風邪をひいてしまいました。",
+          "ゆっくり休んでください。"
+        ],
+        "answer": "風邪をひいてしまいました。",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 62"
+      },
+      {
+        "category": "listening",
+        "prompt": "音声を聞いて、自然な返事を選んでください。",
+        "context": "夏休みに国へ帰ったら、何をしますか。",
+        "options": [
+          "友達に会うつもりです。",
+          "母に会いました。",
+          "来月にします。"
+        ],
+        "answer": "友達に会うつもりです。",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 62"
+      },
+      {
+        "category": "listening",
+        "prompt": "音声を聞いて、自然な返事を選んでください。",
+        "context": "学校を休むときは電話してください。",
+        "options": [
+          "いつ休むんですか。",
+          "はい、連絡します。",
+          "電話を待っています。"
+        ],
+        "answer": "はい、連絡します。",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 62"
+      },
+      {
+        "category": "listening",
+        "prompt": "音声を聞いて、自然な返事を選んでください。",
+        "context": "あの、その本を取ってくれませんか。",
+        "options": [
+          "ありがとう。",
+          "もらいましたよ。",
+          "え、どれですか。"
+        ],
+        "answer": "え、どれですか。",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 63"
+      },
+      {
+        "category": "listening",
+        "prompt": "音声を聞いて、自然な返事を選んでください。",
+        "context": "日本語が話せますか。",
+        "options": [
+          "勉強してください。",
+          "分かりました。",
+          "少しならできます。"
+        ],
+        "answer": "少しならできます。",
+        "source": "JLPT N4 Official Practice Workbook (2012) · PDF p. 63"
+      }
+    ]
+  },
+  {
+    "sourceId": "yosou-n3",
+    "source": "Yosō Mondaishū N3",
+    "level": "N3",
+    "id": "vocabulary",
+    "title": "Kanji and vocabulary",
+    "description": "Digitized workbook questions from the first four vocabulary sections",
+    "supplied": 65,
+    "questions": [
+      {
+        "category": "kanji",
+        "prompt": "Choose the reading of the marked word.",
+        "context": "ここが大事な【場面】だ。",
+        "options": [
+          "じょうめん",
+          "じょめん",
+          "ばめん",
+          "ばあめん"
+        ],
+        "answer": "ばめん",
+        "source": "Yosō Mondaishū N3 · PDF p. 2"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the reading of the marked word.",
+        "context": "彼の【姉夫婦】は、カナダに住んでいる。",
+        "options": [
+          "あにふさい",
+          "あねふうふ",
+          "あねふさい",
+          "いもうとふうふ"
+        ],
+        "answer": "あねふうふ",
+        "source": "Yosō Mondaishū N3 · PDF p. 2"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the reading of the marked word.",
+        "context": "私が【研究】しているのは日本のまんがです。",
+        "options": [
+          "げんきゅ",
+          "けんきゅ",
+          "けんきゅう",
+          "げんきゅう"
+        ],
+        "answer": "けんきゅう",
+        "source": "Yosō Mondaishū N3 · PDF p. 2"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the reading of the marked word.",
+        "context": "【近所】の公園にでかけた。",
+        "options": [
+          "きんじょ",
+          "きんじょう",
+          "こんじょ",
+          "こんじょう"
+        ],
+        "answer": "きんじょ",
+        "source": "Yosō Mondaishū N3 · PDF p. 2"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the reading of the marked word.",
+        "context": "日本にいる間、とても楽しい【経験】をしました。",
+        "options": [
+          "けいけ",
+          "げいけん",
+          "けんけん",
+          "けいけん"
+        ],
+        "answer": "けいけん",
+        "source": "Yosō Mondaishū N3 · PDF p. 2"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the reading of the marked word.",
+        "context": "教科書代として【三千円】をはらう。",
+        "options": [
+          "さんせんえん",
+          "さんぜんねん",
+          "さんぜんえん",
+          "さんせんねん"
+        ],
+        "answer": "さんぜんえん",
+        "source": "Yosō Mondaishū N3 · PDF p. 2"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the reading of the marked word.",
+        "context": "【自然】をこわしてはいけません。",
+        "options": [
+          "じねん",
+          "じぜん",
+          "しねん",
+          "しぜん"
+        ],
+        "answer": "しぜん",
+        "source": "Yosō Mondaishū N3 · PDF p. 3"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the reading of the marked word.",
+        "context": "【作業】を始める前に、やりかたをよく読んでください。",
+        "options": [
+          "さぎょう",
+          "さくぎょう",
+          "さくぎょ",
+          "さぎょ"
+        ],
+        "answer": "さぎょう",
+        "source": "Yosō Mondaishū N3 · PDF p. 3"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the reading of the marked word.",
+        "context": "この本の内容は、私には【悲し】すぎる。",
+        "options": [
+          "かなし",
+          "くわし",
+          "やさし",
+          "むずかし"
+        ],
+        "answer": "かなし",
+        "source": "Yosō Mondaishū N3 · PDF p. 3"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the reading of the marked word.",
+        "context": "考えたことをすぐに【実行】する。",
+        "options": [
+          "じつこう",
+          "じっこう",
+          "じつぎょう",
+          "じっこ"
+        ],
+        "answer": "じっこう",
+        "source": "Yosō Mondaishū N3 · PDF p. 3"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the reading of the marked word.",
+        "context": "【命】をもっと大事にしなさい。",
+        "options": [
+          "からだ",
+          "かね",
+          "おや",
+          "いのち"
+        ],
+        "answer": "いのち",
+        "source": "Yosō Mondaishū N3 · PDF p. 3"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the reading of the marked word.",
+        "context": "教室にある【図書】は、だれでも借りられる。",
+        "options": [
+          "としょう",
+          "としょ",
+          "とうしょ",
+          "ずうしょ"
+        ],
+        "answer": "としょ",
+        "source": "Yosō Mondaishū N3 · PDF p. 3"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the reading of the marked word.",
+        "context": "コップに水を【注ぐ】。",
+        "options": [
+          "またぐ",
+          "ふせぐ",
+          "そそぐ",
+          "ゆすぐ"
+        ],
+        "answer": "そそぐ",
+        "source": "Yosō Mondaishū N3 · PDF p. 3"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the reading of the marked word.",
+        "context": "家族が【協力】してくれたことがありがたかった。",
+        "options": [
+          "きょうりょく",
+          "きょりょく",
+          "きょうりき",
+          "きょりき"
+        ],
+        "answer": "きょうりょく",
+        "source": "Yosō Mondaishū N3 · PDF p. 3"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the reading of the marked word.",
+        "context": "母は一生懸命、【働いて】いる。",
+        "options": [
+          "うごいて",
+          "かいて",
+          "きいて",
+          "はたらいて"
+        ],
+        "answer": "はたらいて",
+        "source": "Yosō Mondaishū N3 · PDF p. 3"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the reading of the marked word.",
+        "context": "悪いことは【重なる】ものだ。",
+        "options": [
+          "かさなる",
+          "たびかさなる",
+          "しげなる",
+          "じゅうなる"
+        ],
+        "answer": "かさなる",
+        "source": "Yosō Mondaishū N3 · PDF p. 3"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the written form of the marked word.",
+        "context": "大きくも小さくもなく、【ふつう】のサイズだ。",
+        "options": [
+          "不通",
+          "付通",
+          "普通",
+          "普進"
+        ],
+        "answer": "普通",
+        "source": "Yosō Mondaishū N3 · PDF p. 4"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the written form of the marked word.",
+        "context": "自分でやってみて、やっと【りかい】できた。",
+        "options": [
+          "里解",
+          "理界",
+          "利会",
+          "理解"
+        ],
+        "answer": "理解",
+        "source": "Yosō Mondaishū N3 · PDF p. 4"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the written form of the marked word.",
+        "context": "彼は、やっと自分がやったと【みとめた】。",
+        "options": [
+          "承めた",
+          "育めた",
+          "確めた",
+          "認めた"
+        ],
+        "answer": "認めた",
+        "source": "Yosō Mondaishū N3 · PDF p. 4"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the written form of the marked word.",
+        "context": "赤信号なのに、その車は【ていし】しなかった。",
+        "options": [
+          "停止",
+          "低止",
+          "定支",
+          "亭止"
+        ],
+        "answer": "停止",
+        "source": "Yosō Mondaishū N3 · PDF p. 4"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the written form of the marked word.",
+        "context": "社長は、「計画をかならず実現させる」と【かたった】。",
+        "options": [
+          "詰った",
+          "語った",
+          "言った",
+          "説った"
+        ],
+        "answer": "語った",
+        "source": "Yosō Mondaishū N3 · PDF p. 4"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the written form of the marked word.",
+        "context": "時間はかかるが、こちらの道を行ったほうが【あんぜん】だ。",
+        "options": [
+          "暗然",
+          "案全",
+          "安然",
+          "安全"
+        ],
+        "answer": "安全",
+        "source": "Yosō Mondaishū N3 · PDF p. 4"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the written form of the marked word.",
+        "context": "ぜひ、あしたのイベントに【さんか】してください。",
+        "options": [
+          "参化",
+          "参加",
+          "産加",
+          "参力"
+        ],
+        "answer": "参加",
+        "source": "Yosō Mondaishū N3 · PDF p. 5"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the written form of the marked word.",
+        "context": "きちんと【ぜいきん】を払っているのに、国は何もしてくれない。",
+        "options": [
+          "悦金",
+          "税金",
+          "銭金",
+          "現金"
+        ],
+        "answer": "税金",
+        "source": "Yosō Mondaishū N3 · PDF p. 5"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the written form of the marked word.",
+        "context": "警察が、その【じけん】を調べている。",
+        "options": [
+          "実験",
+          "事栓",
+          "事件",
+          "自件"
+        ],
+        "answer": "事件",
+        "source": "Yosō Mondaishū N3 · PDF p. 5"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the written form of the marked word.",
+        "context": "そんなむかしのことなんて、【わすれて】しまった。",
+        "options": [
+          "失れて",
+          "損れて",
+          "忘れて",
+          "薄れて"
+        ],
+        "answer": "忘れて",
+        "source": "Yosō Mondaishū N3 · PDF p. 5"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the written form of the marked word.",
+        "context": "帰るのが遅くなるようだったら、【れんらく】をください。",
+        "options": [
+          "連絡",
+          "練絡",
+          "連結",
+          "運絡"
+        ],
+        "answer": "連絡",
+        "source": "Yosō Mondaishū N3 · PDF p. 5"
+      },
+      {
+        "category": "kanji",
+        "prompt": "Choose the written form of the marked word.",
+        "context": "【やくひん】のとりあつかいには、気をつけてください。",
+        "options": [
+          "療品",
+          "薬物",
+          "楽物",
+          "薬品"
+        ],
+        "answer": "薬品",
+        "source": "Yosō Mondaishū N3 · PDF p. 5"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the word that fits the sentence.",
+        "context": "肉や野菜など、料理の（　）を買ってきた。",
+        "options": [
+          "道具",
+          "材料",
+          "用意",
+          "資料"
+        ],
+        "answer": "材料",
+        "source": "Yosō Mondaishū N3 · PDF p. 6"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the word that fits the sentence.",
+        "context": "雨に降られ、服が（　）にぬれた。",
+        "options": [
+          "びしょびしょ",
+          "ざくざく",
+          "どろどろ",
+          "ざあざあ"
+        ],
+        "answer": "びしょびしょ",
+        "source": "Yosō Mondaishū N3 · PDF p. 6"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the word that fits the sentence.",
+        "context": "細かいところまで、ちゃんと（　）しましょう。",
+        "options": [
+          "ショック",
+          "チャック",
+          "チョーク",
+          "チェック"
+        ],
+        "answer": "チェック",
+        "source": "Yosō Mondaishū N3 · PDF p. 6"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the word that fits the sentence.",
+        "context": "この地域では、バスの（　）客は、毎年、減っている。",
+        "options": [
+          "通用",
+          "活用",
+          "利用",
+          "応用"
+        ],
+        "answer": "利用",
+        "source": "Yosō Mondaishū N3 · PDF p. 6"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the word that fits the sentence.",
+        "context": "あしたまでに仕事を終わらせるのは（　）可能です。",
+        "options": [
+          "未",
+          "不",
+          "非",
+          "無"
+        ],
+        "answer": "不",
+        "source": "Yosō Mondaishū N3 · PDF p. 6"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the word that fits the sentence.",
+        "context": "わからないことがあったら、何でも（　）してください。",
+        "options": [
+          "会話",
+          "相談",
+          "話題",
+          "世話"
+        ],
+        "answer": "相談",
+        "source": "Yosō Mondaishū N3 · PDF p. 6"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the word that fits the sentence.",
+        "context": "どうぞお父さんには、（　）よろしくお伝えください。",
+        "options": [
+          "くれぐれも",
+          "どうしても",
+          "ちっとも",
+          "いまにも"
+        ],
+        "answer": "くれぐれも",
+        "source": "Yosō Mondaishū N3 · PDF p. 7"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the word that fits the sentence.",
+        "context": "誕生日に友だちがくれた（　）は本だった。",
+        "options": [
+          "サービス",
+          "レクリエーション",
+          "スケジュール",
+          "プレゼント"
+        ],
+        "answer": "プレゼント",
+        "source": "Yosō Mondaishū N3 · PDF p. 7"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the word that fits the sentence.",
+        "context": "ふろの水がいっぱいになって、（　）いるよ。",
+        "options": [
+          "はずれて",
+          "ふくれて",
+          "のまれて",
+          "あふれて"
+        ],
+        "answer": "あふれて",
+        "source": "Yosō Mondaishū N3 · PDF p. 7"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the word that fits the sentence.",
+        "context": "彼女は、学校の行事に積極（　）だ。",
+        "options": [
+          "性",
+          "的",
+          "面",
+          "状"
+        ],
+        "answer": "的",
+        "source": "Yosō Mondaishū N3 · PDF p. 7"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the word that fits the sentence.",
+        "context": "21世紀に入り、通信の技術はすごい勢いで（　）している。",
+        "options": [
+          "進歩",
+          "増加",
+          "展開",
+          "変更"
+        ],
+        "answer": "進歩",
+        "source": "Yosō Mondaishū N3 · PDF p. 7"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the word that fits the sentence.",
+        "context": "私の知らない間に、彼が1人で話を（　）進めてしまった。",
+        "options": [
+          "からから",
+          "ごくごく",
+          "どんどん",
+          "ぶつぶつ"
+        ],
+        "answer": "どんどん",
+        "source": "Yosō Mondaishū N3 · PDF p. 7"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the word that fits the sentence.",
+        "context": "旅行の最後に有名なレストランに行く（　）を立てた。",
+        "options": [
+          "プラン",
+          "メニュー",
+          "アイデア",
+          "モデル"
+        ],
+        "answer": "プラン",
+        "source": "Yosō Mondaishū N3 · PDF p. 7"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the word that fits the sentence.",
+        "context": "先週は寒かったが、今週になって（　）暖かくなってきた。",
+        "options": [
+          "やっと",
+          "もっと",
+          "そっと",
+          "さっと"
+        ],
+        "answer": "やっと",
+        "source": "Yosō Mondaishū N3 · PDF p. 7"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the word that fits the sentence.",
+        "context": "私の（　）所は、まじめなことです。",
+        "options": [
+          "良",
+          "明",
+          "強",
+          "長"
+        ],
+        "answer": "長",
+        "source": "Yosō Mondaishū N3 · PDF p. 7"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the word that fits the sentence.",
+        "context": "新聞に、きのうの火事に関する（　）が出ていた。",
+        "options": [
+          "作文",
+          "記事",
+          "文字",
+          "伝言"
+        ],
+        "answer": "記事",
+        "source": "Yosō Mondaishū N3 · PDF p. 7"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the word that fits the sentence.",
+        "context": "人生は、（　）自分が思うようにはいかないものだ。",
+        "options": [
+          "まあまあ",
+          "とうとう",
+          "ますます",
+          "なかなか"
+        ],
+        "answer": "なかなか",
+        "source": "Yosō Mondaishū N3 · PDF p. 8"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the word that fits the sentence.",
+        "context": "この木は、枝が曲がってのびる（　）の木です。",
+        "options": [
+          "タイプ",
+          "デザイン",
+          "コース",
+          "イメージ"
+        ],
+        "answer": "タイプ",
+        "source": "Yosō Mondaishū N3 · PDF p. 8"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the word that fits the sentence.",
+        "context": "今日は、風もなく、（　）天気の1日でした。",
+        "options": [
+          "おだやかな",
+          "おとなしい",
+          "やわらかい",
+          "なごやかな"
+        ],
+        "answer": "おだやかな",
+        "source": "Yosō Mondaishū N3 · PDF p. 8"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the word that fits the sentence.",
+        "context": "過ぎたことを（　）悩んでもしかたない。",
+        "options": [
+          "わくわく",
+          "にやにや",
+          "くよくよ",
+          "しとしと"
+        ],
+        "answer": "くよくよ",
+        "source": "Yosō Mondaishū N3 · PDF p. 8"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the word that fits the sentence.",
+        "context": "時間に遅れないよう（　）言っているのに直らない。",
+        "options": [
+          "何回",
+          "常回",
+          "全回",
+          "毎回"
+        ],
+        "answer": "毎回",
+        "source": "Yosō Mondaishū N3 · PDF p. 8"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the word that fits the sentence.",
+        "context": "宿題の提出（　）は、来週月曜日の12時です。",
+        "options": [
+          "期間",
+          "時期",
+          "学期",
+          "期限"
+        ],
+        "answer": "期限",
+        "source": "Yosō Mondaishū N3 · PDF p. 8"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the meaning closest to the marked expression.",
+        "context": "このままでは中止も【やむをえない】だろう。",
+        "options": [
+          "できない",
+          "しかたない",
+          "したくない",
+          "やめられない"
+        ],
+        "answer": "しかたない",
+        "source": "Yosō Mondaishū N3 · PDF p. 9"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the meaning closest to the marked expression.",
+        "context": "【くだらない】話を聞かされた。",
+        "options": [
+          "ためになる",
+          "おもしろい",
+          "つまらない",
+          "おそろしい"
+        ],
+        "answer": "つまらない",
+        "source": "Yosō Mondaishū N3 · PDF p. 9"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the meaning closest to the marked expression.",
+        "context": "あしたは、【あわただしい】1日になりそうだ。",
+        "options": [
+          "忙しい",
+          "楽しい",
+          "寒い",
+          "暖かい"
+        ],
+        "answer": "忙しい",
+        "source": "Yosō Mondaishū N3 · PDF p. 9"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the meaning closest to the marked expression.",
+        "context": "自分の【ペース】を守っていけばだいじょうぶだよ。",
+        "options": [
+          "パート",
+          "パターン",
+          "テンポ",
+          "レベル"
+        ],
+        "answer": "テンポ",
+        "source": "Yosō Mondaishū N3 · PDF p. 9"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the meaning closest to the marked expression.",
+        "context": "少し、【じっとして】いなさい。",
+        "options": [
+          "目を閉じて",
+          "動かないで",
+          "だまって",
+          "考えて"
+        ],
+        "answer": "動かないで",
+        "source": "Yosō Mondaishū N3 · PDF p. 9"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the meaning closest to the marked expression.",
+        "context": "彼女は【スタイル】がいい。",
+        "options": [
+          "格好",
+          "成績",
+          "顔",
+          "頭"
+        ],
+        "answer": "格好",
+        "source": "Yosō Mondaishū N3 · PDF p. 9"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the meaning closest to the marked expression.",
+        "context": "佐藤さんは、とても【率直に】ものを言う。",
+        "options": [
+          "積極的に",
+          "消極的に",
+          "直接的に",
+          "間接的に"
+        ],
+        "answer": "直接的に",
+        "source": "Yosō Mondaishū N3 · PDF p. 10"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the meaning closest to the marked expression.",
+        "context": "彼女は意見を言うときに、ちょっと【ためらった】。",
+        "options": [
+          "迷った",
+          "緊張した",
+          "恥ずかしがった",
+          "ほほえんだ"
+        ],
+        "answer": "迷った",
+        "source": "Yosō Mondaishū N3 · PDF p. 10"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the meaning closest to the marked expression.",
+        "context": "君は、それは【すなわち】、だめだと言いたいのかい？",
+        "options": [
+          "それとも",
+          "もしくは",
+          "つまり",
+          "やはり"
+        ],
+        "answer": "つまり",
+        "source": "Yosō Mondaishū N3 · PDF p. 10"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the meaning closest to the marked expression.",
+        "context": "彼の声を聞いて、【ほっとした】。",
+        "options": [
+          "安心した",
+          "感動した",
+          "心配した",
+          "油断した"
+        ],
+        "answer": "安心した",
+        "source": "Yosō Mondaishū N3 · PDF p. 10"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the meaning closest to the marked expression.",
+        "context": "そんなことをされては【たまらない】。",
+        "options": [
+          "貯金できない",
+          "許されない",
+          "がまんできない",
+          "終わらない"
+        ],
+        "answer": "がまんできない",
+        "source": "Yosō Mondaishū N3 · PDF p. 10"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the meaning closest to the marked expression.",
+        "context": "彼は、自分の仕事に【退屈して】いる。",
+        "options": [
+          "忙しくしている",
+          "一生懸命になっている",
+          "すきになっている",
+          "いやになっている"
+        ],
+        "answer": "いやになっている",
+        "source": "Yosō Mondaishū N3 · PDF p. 10"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the meaning closest to the marked expression.",
+        "context": "その男は、【頂点】に立った。",
+        "options": [
+          "トップ",
+          "ホーム",
+          "スタンド",
+          "キャプテン"
+        ],
+        "answer": "トップ",
+        "source": "Yosō Mondaishū N3 · PDF p. 10"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the meaning closest to the marked expression.",
+        "context": "その機械は、すぐに【普及した】。",
+        "options": [
+          "こわれた",
+          "広がった",
+          "古くなった",
+          "安くなった"
+        ],
+        "answer": "広がった",
+        "source": "Yosō Mondaishū N3 · PDF p. 10"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the meaning closest to the marked expression.",
+        "context": "きのう、田中さんは【非常に】暗かった。",
+        "options": [
+          "とても",
+          "めずらしく",
+          "いつものように",
+          "悲しそうで"
+        ],
+        "answer": "とても",
+        "source": "Yosō Mondaishū N3 · PDF p. 10"
+      }
+    ]
+  },
+  {
+    "sourceId": "shin-kanzen-master-n3-bunpou",
+    "source": "Shin Kanzen Master N3 · Grammar",
+    "level": "N3",
+    "id": "mock-1",
+    "title": "Grammar mock test 1",
+    "description": "Transcribed from the supplied edition and checked against its answer key",
+    "supplied": 23,
+    "questions": [
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "一度（　）会ったことがあれば、友だちだと考える人もいる。",
+        "options": [
+          "も",
+          "でも",
+          "さえ",
+          "こそ"
+        ],
+        "answer": "でも",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 168"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "ここにたくさんのびんがあります。大きさ（　）三つに分けてください。",
+        "options": [
+          "に比べて",
+          "について",
+          "によって",
+          "に対して"
+        ],
+        "answer": "によって",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 168"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "A「この本、面白かったですよ。」\nB「じゃ、わたしにも（　）ほしいです。お借りしてもいいですか。」",
+        "options": [
+          "読んで",
+          "読まれて",
+          "読ませて",
+          "読むのが"
+        ],
+        "answer": "読ませて",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 168"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "日本では、秋は（　）とてもいい季節だと言われている。",
+        "options": [
+          "読書するのに",
+          "読書することで",
+          "読書できるように",
+          "読書できるうちに"
+        ],
+        "answer": "読書するのに",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 168"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "きのうの試験で自分では正しい答えを（　）が、わたしの答えは間違いだった。",
+        "options": [
+          "書くつもりになった",
+          "書いたつもりだった",
+          "書くことになった",
+          "書いたことだった"
+        ],
+        "answer": "書いたつもりだった",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 168"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "後輩「それ、何ですか。」\n先輩「京都の写真だよ。」\n後輩「あ、京都へ（　）んですか。桜がきれいだったでしょう。」",
+        "options": [
+          "参られた",
+          "いられた",
+          "伺われた",
+          "行かれた"
+        ],
+        "answer": "行かれた",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 168"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "そんなに仕事を（　）、体をこわしますよ。",
+        "options": [
+          "したばかりだと",
+          "してばかりいると",
+          "したところでは",
+          "したところだと"
+        ],
+        "answer": "してばかりいると",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 169"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "球技というのは、ボールを使うスポーツ（　）。",
+        "options": [
+          "というのだ",
+          "というものだ",
+          "という",
+          "のことだ"
+        ],
+        "answer": "のことだ",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 169"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "わたしがこの町のことをよく知っているのは、前に（　）。",
+        "options": [
+          "住んでいたんですから",
+          "住んでいたからなんです",
+          "住んでいたんです",
+          "住んでいました"
+        ],
+        "answer": "住んでいたからなんです",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 169"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "報告書はこのような書き方では（　）と思います。",
+        "options": [
+          "わかりやすかった",
+          "わかってもらいたい",
+          "わかってもらえない",
+          "わかりそうだ"
+        ],
+        "answer": "わかってもらえない",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 169"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "店長「あれ、田中君は？」\n店員「さっき電話があって、少し（　）。」",
+        "options": [
+          "遅れることです",
+          "遅れるとのことです",
+          "遅れようとしています",
+          "遅れようと言っています"
+        ],
+        "answer": "遅れるとのことです",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 169"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "わたしは疲れたら無理をしないで十分（　）。",
+        "options": [
+          "寝るようにしている",
+          "寝るようになっている",
+          "寝るということだ",
+          "寝るというところだ"
+        ],
+        "answer": "寝るようにしている",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 169"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "A「今度の試験、受けないんですか。」\nB「ええ。でも、合格を（　）。次回受けます。」",
+        "options": [
+          "あきらめたわけではありません",
+          "あきらめたつもりではありません",
+          "あきらめないわけにはいきません",
+          "あきらめないのではありません"
+        ],
+        "answer": "あきらめたわけではありません",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 169"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Put the four parts in order. Which part belongs at ★?",
+        "context": "子どものころから、{slots} と言われてきた。",
+        "options": [
+          "考えて",
+          "行動する",
+          "周りのことを",
+          "ように"
+        ],
+        "answer": "行動する",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 170",
+        "sentenceOrder": {
+          "starIndex": 2,
+          "order": [
+            2,
+            0,
+            1,
+            3
+          ]
+        }
+      },
+      {
+        "category": "grammar",
+        "prompt": "Put the four parts in order. Which part belongs at ★?",
+        "context": "わたしは {slots} 必ず答えはあると思う。",
+        "options": [
+          "難しい",
+          "どんなに",
+          "たとえ",
+          "問題でも"
+        ],
+        "answer": "難しい",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 170",
+        "sentenceOrder": {
+          "starIndex": 2,
+          "order": [
+            2,
+            1,
+            0,
+            3
+          ]
+        }
+      },
+      {
+        "category": "grammar",
+        "prompt": "Put the four parts in order. Which part belongs at ★?",
+        "context": "会う約束をした友だちから {slots} メールが来た。",
+        "options": [
+          "電車が",
+          "乗っている",
+          "という",
+          "止まっている"
+        ],
+        "answer": "止まっている",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 170",
+        "sentenceOrder": {
+          "starIndex": 2,
+          "order": [
+            1,
+            0,
+            3,
+            2
+          ]
+        }
+      },
+      {
+        "category": "grammar",
+        "prompt": "Put the four parts in order. Which part belongs at ★?",
+        "context": "古くなった歯ブラシを掃除用具 {slots} した。",
+        "options": [
+          "使う",
+          "として",
+          "に",
+          "こと"
+        ],
+        "answer": "こと",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 170",
+        "sentenceOrder": {
+          "starIndex": 2,
+          "order": [
+            1,
+            0,
+            3,
+            2
+          ]
+        }
+      },
+      {
+        "category": "grammar",
+        "prompt": "Put the four parts in order. Which part belongs at ★?",
+        "context": "学生「先生、スピーチではわたしの家族の話をしたいんですが……。」\n先生「うーん。スピーチのテーマは何でも {slots} ことだけです。」",
+        "options": [
+          "わけではなく",
+          "に関する",
+          "日本文化",
+          "いいという"
+        ],
+        "answer": "日本文化",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 170",
+        "sentenceOrder": {
+          "starIndex": 2,
+          "order": [
+            3,
+            0,
+            2,
+            1
+          ]
+        }
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the answer for blank 【19】.",
+        "context": "",
+        "passage": "米\nわたしは毎日昼ごはんにはおにぎりを食べます。おにぎりを食べると、元気が出るような気がします。おにぎりを食べながら、米について【19】。\n米作りは大昔、アジアの暖かい地方で始まったと考えられています。そして、今、米は【20】食べられています。エネルギーの素になり、また栄養のバランスがいいということも主食になっている理由の一つだと思います。\n【21】今、日本では、若い人たちを中心に米を食べる人が減っているそうです。ご飯を炊いておかずを作るより、パンやスパゲッティなどの方が簡単に食べられるからでしょう。もちろんいろいろな種類の食事ができることはとても楽しいですが、わたしは米のよさがもっと【22】と思います。日本の気候は米作りに合っているので、国内でおいしい米ができます。わたしはその土地で昔から作られてきたものを食べるのがいちばん体に合っていて健康的だと考えています。そういう意味で、米は日本人にとって最も健康的な食品【23】。",
+        "options": [
+          "いろいろなことを知っています",
+          "いろいろなことが知られています",
+          "いろいろなことを考えます",
+          "いろいろなことが考えられます"
+        ],
+        "answer": "いろいろなことを考えます",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 171"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the answer for blank 【20】.",
+        "context": "",
+        "passage": "米\nわたしは毎日昼ごはんにはおにぎりを食べます。おにぎりを食べると、元気が出るような気がします。おにぎりを食べながら、米について【19】。\n米作りは大昔、アジアの暖かい地方で始まったと考えられています。そして、今、米は【20】食べられています。エネルギーの素になり、また栄養のバランスがいいということも主食になっている理由の一つだと思います。\n【21】今、日本では、若い人たちを中心に米を食べる人が減っているそうです。ご飯を炊いておかずを作るより、パンやスパゲッティなどの方が簡単に食べられるからでしょう。もちろんいろいろな種類の食事ができることはとても楽しいですが、わたしは米のよさがもっと【22】と思います。日本の気候は米作りに合っているので、国内でおいしい米ができます。わたしはその土地で昔から作られてきたものを食べるのがいちばん体に合っていて健康的だと考えています。そういう意味で、米は日本人にとって最も健康的な食品【23】。",
+        "options": [
+          "アジアの人たちの主食が",
+          "アジアの人たちが主食で",
+          "アジアの人たちが主食として",
+          "アジアの人たちの主食として"
+        ],
+        "answer": "アジアの人たちの主食として",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 171"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the answer for blank 【21】.",
+        "context": "",
+        "passage": "米\nわたしは毎日昼ごはんにはおにぎりを食べます。おにぎりを食べると、元気が出るような気がします。おにぎりを食べながら、米について【19】。\n米作りは大昔、アジアの暖かい地方で始まったと考えられています。そして、今、米は【20】食べられています。エネルギーの素になり、また栄養のバランスがいいということも主食になっている理由の一つだと思います。\n【21】今、日本では、若い人たちを中心に米を食べる人が減っているそうです。ご飯を炊いておかずを作るより、パンやスパゲッティなどの方が簡単に食べられるからでしょう。もちろんいろいろな種類の食事ができることはとても楽しいですが、わたしは米のよさがもっと【22】と思います。日本の気候は米作りに合っているので、国内でおいしい米ができます。わたしはその土地で昔から作られてきたものを食べるのがいちばん体に合っていて健康的だと考えています。そういう意味で、米は日本人にとって最も健康的な食品【23】。",
+        "options": [
+          "つまり",
+          "ところが",
+          "または",
+          "しかも"
+        ],
+        "answer": "ところが",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 171"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the answer for blank 【22】.",
+        "context": "",
+        "passage": "米\nわたしは毎日昼ごはんにはおにぎりを食べます。おにぎりを食べると、元気が出るような気がします。おにぎりを食べながら、米について【19】。\n米作りは大昔、アジアの暖かい地方で始まったと考えられています。そして、今、米は【20】食べられています。エネルギーの素になり、また栄養のバランスがいいということも主食になっている理由の一つだと思います。\n【21】今、日本では、若い人たちを中心に米を食べる人が減っているそうです。ご飯を炊いておかずを作るより、パンやスパゲッティなどの方が簡単に食べられるからでしょう。もちろんいろいろな種類の食事ができることはとても楽しいですが、わたしは米のよさがもっと【22】と思います。日本の気候は米作りに合っているので、国内でおいしい米ができます。わたしはその土地で昔から作られてきたものを食べるのがいちばん体に合っていて健康的だと考えています。そういう意味で、米は日本人にとって最も健康的な食品【23】。",
+        "options": [
+          "見直されたからいい",
+          "見直されたらいいのに",
+          "見直せるからいい",
+          "見直してあればどうか"
+        ],
+        "answer": "見直されたらいいのに",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 171"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the answer for blank 【23】.",
+        "context": "",
+        "passage": "米\nわたしは毎日昼ごはんにはおにぎりを食べます。おにぎりを食べると、元気が出るような気がします。おにぎりを食べながら、米について【19】。\n米作りは大昔、アジアの暖かい地方で始まったと考えられています。そして、今、米は【20】食べられています。エネルギーの素になり、また栄養のバランスがいいということも主食になっている理由の一つだと思います。\n【21】今、日本では、若い人たちを中心に米を食べる人が減っているそうです。ご飯を炊いておかずを作るより、パンやスパゲッティなどの方が簡単に食べられるからでしょう。もちろんいろいろな種類の食事ができることはとても楽しいですが、わたしは米のよさがもっと【22】と思います。日本の気候は米作りに合っているので、国内でおいしい米ができます。わたしはその土地で昔から作られてきたものを食べるのがいちばん体に合っていて健康的だと考えています。そういう意味で、米は日本人にとって最も健康的な食品【23】。",
+        "options": [
+          "なのではないでしょうか",
+          "だと言えるのでしょうか",
+          "なのではないでしょう",
+          "のわけではないでしょう"
+        ],
+        "answer": "なのではないでしょうか",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 171"
+      }
+    ]
+  },
+  {
+    "sourceId": "shin-kanzen-master-n3-bunpou",
+    "source": "Shin Kanzen Master N3 · Grammar",
+    "level": "N3",
+    "id": "mock-2",
+    "title": "Grammar mock test 2",
+    "description": "Transcribed from the supplied edition and checked against its answer key",
+    "supplied": 23,
+    "questions": [
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "最後の問題の答えを書いた（　）、試験の終わりのベルが鳴った。",
+        "options": [
+          "ばかりで",
+          "ままで",
+          "ところで",
+          "とおりで"
+        ],
+        "answer": "ところで",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 172"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "虫がいたので（　）、どこかに逃げられてしまった。",
+        "options": [
+          "捕まえるようにしたら",
+          "捕まえようとしたが",
+          "捕まえることにして",
+          "捕まえるようになって"
+        ],
+        "answer": "捕まえようとしたが",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 172"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "A「昼ごはん、もう食べた？」\nB「うん、（　）けど、まだ、おなかがすいている。」",
+        "options": [
+          "食べるようにした",
+          "食べようとした",
+          "食べることにした",
+          "食べたことは食べた"
+        ],
+        "answer": "食べたことは食べた",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 172"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "皆さんご存じ（　）、この学校ができてから来年で60年になります。",
+        "options": [
+          "によれば",
+          "によって",
+          "のように",
+          "のことに"
+        ],
+        "answer": "のように",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 172"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "A「突然おじゃまして、すみませんでした。」\nB「こちらこそ、せっかく（　）、時間がなくてすみませんでした。」",
+        "options": [
+          "来てくれて",
+          "来てくれたのに",
+          "来てくれたら",
+          "来てくれたなら"
+        ],
+        "answer": "来てくれたのに",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 172"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "虫に刺されたところが赤くなって、かゆい（　）痛くなった。",
+        "options": [
+          "というので",
+          "というより",
+          "といって",
+          "というほど"
+        ],
+        "answer": "というより",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 172"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "あのとき君に（　）、ぼくの人生はきっと全然違っていただろう。",
+        "options": [
+          "会っていなければ",
+          "会ってからでなければ",
+          "会ったことから",
+          "会ったのだから"
+        ],
+        "answer": "会っていなければ",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 173"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "A「ああ、どうしよう。あしたのスピーチ、うまくできるかなあ。」\nB「（　）よ。お客さんはみんな知っている人たちばかりだから。」",
+        "options": [
+          "心配することはない",
+          "心配するわけではない",
+          "心配しないことがある",
+          "心配しないわけだ"
+        ],
+        "answer": "心配することはない",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 173"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "日本は朝だが、わたしの国と時差が5時間あるから、母はまだ寝ている（　）。",
+        "options": [
+          "べきだ",
+          "ことだ",
+          "つもりだ",
+          "はずだ"
+        ],
+        "answer": "はずだ",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 173"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "来週の予定を（　）、その日行けるかどうかお返事できません。",
+        "options": [
+          "確認するのでは",
+          "確認するなら",
+          "確認しようとしてから",
+          "確認してからでなければ"
+        ],
+        "answer": "確認してからでなければ",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 173"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "時間があればわたしにも意見を（　）です。言いたいことがあったんです。",
+        "options": [
+          "言わせてもらいたかった",
+          "言ってもらいたかった",
+          "言ってくれたらよかった",
+          "言わせたかった"
+        ],
+        "answer": "言わせてもらいたかった",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 173"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "病院に来た人「あのう、診察の申し込みはどうすればいいんでしょうか。」\n病院の人「あ、初めてなんですね。では、あそこの窓口で（　）。」",
+        "options": [
+          "お申しください",
+          "伺いませんか",
+          "おたずねください",
+          "お聞きしませんか"
+        ],
+        "answer": "おたずねください",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 173"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that fits.",
+        "context": "ぼくがいいかげんな気持ちだったら、親がこの結婚に賛成して（　）。",
+        "options": [
+          "くれるわけがない",
+          "あげるわけにはいかない",
+          "くれないわけがない",
+          "あげないわけにはいかない"
+        ],
+        "answer": "くれるわけがない",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 173"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Put the four parts in order. Which part belongs at ★?",
+        "context": "祖父は子どもの {slots} わたしにくれた。",
+        "options": [
+          "時計を",
+          "大切に",
+          "ときから",
+          "していた"
+        ],
+        "answer": "していた",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 174",
+        "sentenceOrder": {
+          "starIndex": 2,
+          "order": [
+            2,
+            1,
+            3,
+            0
+          ]
+        }
+      },
+      {
+        "category": "grammar",
+        "prompt": "Put the four parts in order. Which part belongs at ★?",
+        "context": "値段が高ければ {slots} というわけではない。",
+        "options": [
+          "いい",
+          "高い",
+          "品質が",
+          "ほど"
+        ],
+        "answer": "品質が",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 174",
+        "sentenceOrder": {
+          "starIndex": 2,
+          "order": [
+            1,
+            3,
+            2,
+            0
+          ]
+        }
+      },
+      {
+        "category": "grammar",
+        "prompt": "Put the four parts in order. Which part belongs at ★?",
+        "context": "先生「君は、{slots} やることも考えなさい。」\n生徒「はい、わかりました。」",
+        "options": [
+          "手伝ってもらう",
+          "自分の力で",
+          "ほかの人に",
+          "ばかりでなく"
+        ],
+        "answer": "ばかりでなく",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 174",
+        "sentenceOrder": {
+          "starIndex": 2,
+          "order": [
+            2,
+            0,
+            3,
+            1
+          ]
+        }
+      },
+      {
+        "category": "grammar",
+        "prompt": "Put the four parts in order. Which part belongs at ★?",
+        "context": "この図書館で {slots} ようになっている。",
+        "options": [
+          "本は",
+          "コンビニでも",
+          "返せる",
+          "借りた"
+        ],
+        "answer": "コンビニでも",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 174",
+        "sentenceOrder": {
+          "starIndex": 2,
+          "order": [
+            3,
+            0,
+            1,
+            2
+          ]
+        }
+      },
+      {
+        "category": "grammar",
+        "prompt": "Put the four parts in order. Which part belongs at ★?",
+        "context": "彼に会って直接 {slots} 断られた。",
+        "options": [
+          "会いたくない",
+          "話し合おう",
+          "と言って",
+          "としたが"
+        ],
+        "answer": "会いたくない",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 174",
+        "sentenceOrder": {
+          "starIndex": 2,
+          "order": [
+            1,
+            3,
+            0,
+            2
+          ]
+        }
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the answer for blank 【19】.",
+        "context": "",
+        "passage": "わたしが生まれた町\nわたしが生まれたのは、海のそばの小さな【19】。この町の人はだいたい海に関係がある仕事をしています。わたしの父と祖父は船に乗って遠くの海まで魚を捕りに行っていますし、母は港の近くの工場で貝をむいています。小さな町なので、大きい病院やデパートなどはありません。必要なときは車で遠くまで行かなければなりません。ですから、大人になると、みんな町を出ていってしまいます。【20】。\n以前のわたしは、わたしの町はどの都市からも遠くて、どこにも簡単に行けないさびしい場所だと思っていました。【21】今では考えが変わりました。この町の人は、小さい子どもでも、世界のいろいろな港の名前やそこでどんなものが捕れるかをよく知っています。子どものときから、周りの大人に世界中の海の話を【22】からです。わたしたちは海の様子や捕れた魚の種類を見て、地球の反対側の海の温度や、海水の流れなどを想像することができます。どこからも離れていると思っていたわたしの町は、実は、海の向こうの世界と【23】。",
+        "options": [
+          "町です",
+          "町があります",
+          "町にあります",
+          "町で生まれました"
+        ],
+        "answer": "町です",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 175"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the answer for blank 【20】.",
+        "context": "",
+        "passage": "わたしが生まれた町\nわたしが生まれたのは、海のそばの小さな【19】。この町の人はだいたい海に関係がある仕事をしています。わたしの父と祖父は船に乗って遠くの海まで魚を捕りに行っていますし、母は港の近くの工場で貝をむいています。小さな町なので、大きい病院やデパートなどはありません。必要なときは車で遠くまで行かなければなりません。ですから、大人になると、みんな町を出ていってしまいます。【20】。\n以前のわたしは、わたしの町はどの都市からも遠くて、どこにも簡単に行けないさびしい場所だと思っていました。【21】今では考えが変わりました。この町の人は、小さい子どもでも、世界のいろいろな港の名前やそこでどんなものが捕れるかをよく知っています。子どものときから、周りの大人に世界中の海の話を【22】からです。わたしたちは海の様子や捕れた魚の種類を見て、地球の反対側の海の温度や、海水の流れなどを想像することができます。どこからも離れていると思っていたわたしの町は、実は、海の向こうの世界と【23】。",
+        "options": [
+          "わたしもそれでした",
+          "わたしもそうでした",
+          "みんなもそうでした",
+          "みんなもその人たちでした"
+        ],
+        "answer": "わたしもそうでした",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 175"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the answer for blank 【21】.",
+        "context": "",
+        "passage": "わたしが生まれた町\nわたしが生まれたのは、海のそばの小さな【19】。この町の人はだいたい海に関係がある仕事をしています。わたしの父と祖父は船に乗って遠くの海まで魚を捕りに行っていますし、母は港の近くの工場で貝をむいています。小さな町なので、大きい病院やデパートなどはありません。必要なときは車で遠くまで行かなければなりません。ですから、大人になると、みんな町を出ていってしまいます。【20】。\n以前のわたしは、わたしの町はどの都市からも遠くて、どこにも簡単に行けないさびしい場所だと思っていました。【21】今では考えが変わりました。この町の人は、小さい子どもでも、世界のいろいろな港の名前やそこでどんなものが捕れるかをよく知っています。子どものときから、周りの大人に世界中の海の話を【22】からです。わたしたちは海の様子や捕れた魚の種類を見て、地球の反対側の海の温度や、海水の流れなどを想像することができます。どこからも離れていると思っていたわたしの町は、実は、海の向こうの世界と【23】。",
+        "options": [
+          "そこで",
+          "そのうえ",
+          "一方",
+          "けれども"
+        ],
+        "answer": "けれども",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 175"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the answer for blank 【22】.",
+        "context": "",
+        "passage": "わたしが生まれた町\nわたしが生まれたのは、海のそばの小さな【19】。この町の人はだいたい海に関係がある仕事をしています。わたしの父と祖父は船に乗って遠くの海まで魚を捕りに行っていますし、母は港の近くの工場で貝をむいています。小さな町なので、大きい病院やデパートなどはありません。必要なときは車で遠くまで行かなければなりません。ですから、大人になると、みんな町を出ていってしまいます。【20】。\n以前のわたしは、わたしの町はどの都市からも遠くて、どこにも簡単に行けないさびしい場所だと思っていました。【21】今では考えが変わりました。この町の人は、小さい子どもでも、世界のいろいろな港の名前やそこでどんなものが捕れるかをよく知っています。子どものときから、周りの大人に世界中の海の話を【22】からです。わたしたちは海の様子や捕れた魚の種類を見て、地球の反対側の海の温度や、海水の流れなどを想像することができます。どこからも離れていると思っていたわたしの町は、実は、海の向こうの世界と【23】。",
+        "options": [
+          "聞かれて",
+          "聞かせて",
+          "聞かされて",
+          "聞いていって"
+        ],
+        "answer": "聞かされて",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 175"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the answer for blank 【23】.",
+        "context": "",
+        "passage": "わたしが生まれた町\nわたしが生まれたのは、海のそばの小さな【19】。この町の人はだいたい海に関係がある仕事をしています。わたしの父と祖父は船に乗って遠くの海まで魚を捕りに行っていますし、母は港の近くの工場で貝をむいています。小さな町なので、大きい病院やデパートなどはありません。必要なときは車で遠くまで行かなければなりません。ですから、大人になると、みんな町を出ていってしまいます。【20】。\n以前のわたしは、わたしの町はどの都市からも遠くて、どこにも簡単に行けないさびしい場所だと思っていました。【21】今では考えが変わりました。この町の人は、小さい子どもでも、世界のいろいろな港の名前やそこでどんなものが捕れるかをよく知っています。子どものときから、周りの大人に世界中の海の話を【22】からです。わたしたちは海の様子や捕れた魚の種類を見て、地球の反対側の海の温度や、海水の流れなどを想像することができます。どこからも離れていると思っていたわたしの町は、実は、海の向こうの世界と【23】。",
+        "options": [
+          "つながったのです",
+          "つながっているのです",
+          "つながるのでしょうか",
+          "つながったのでしょうか"
+        ],
+        "answer": "つながっているのです",
+        "source": "Shin Kanzen Master N3 · Grammar · PDF p. 175"
+      }
+    ]
+  },
+  {
+    "sourceId": "yosou-n3",
+    "source": "Yosō Mondaishū N3",
+    "level": "N3",
+    "id": "reading",
+    "title": "Reading comprehension",
+    "description": "Short, medium, and long passages checked against the source answer key",
+    "supplied": 14,
+    "questions": [
+      {
+        "category": "reading",
+        "prompt": "このメールの内容として、正しいのはどれか。",
+        "context": null,
+        "passage": "件名：「中国語で話そう！」受講料の件\n\n中島今日子様\n毎朝カルチャー講座の梅村です。この度は、「中国語で話そう！ 初級コース」にお申し込みくださり、ありがとうございました。\n\n本日は、インターネットで申し込まれた方に、受講料の支払い方法について、ご連絡いたします。\n申し込みのときにお知らせした8けたの数字をお持ちになり、お近くのコンビニで受講料3万円をお支払いください。お金が支払われたことが確認できましたら、申し込みが完了したことになります。",
+        "options": [
+          "中島さんの申し込みが確認できたことを知らせる。",
+          "中島さんが申し込み方法を聞いたことに対する答えである。",
+          "中島さんに、正式に申し込みをする方法を知らせる。",
+          "中島さんに、中国語のコースが開かれることを知らせる。"
+        ],
+        "answer": "中島さんに、正式に申し込みをする方法を知らせる。",
+        "source": "Yosō Mondaishū N3 · PDF p. 26"
+      },
+      {
+        "category": "reading",
+        "prompt": "この文章からわかる「十月ざくら」の特徴は何か。",
+        "context": null,
+        "passage": "さくらは春にさくもの、そう思っている人は多いでしょう。さくらは暖かくなってきたことを知らせるようにさくからこそ、多くの人々に愛されている、と言えます。\n\nところが、さくらの仲間には、これから寒くなるというころからさきはじめるものもあるのです。「十月ざくら」は、秋の終わりから花をさかせはじめ、冬の寒い間、一つ、また一つと、花をさかせ続けます。一気にたくさんの花をさかせる春のさくらにくらべると目立ちませんが、かわいらしいさくらです。",
+        "options": [
+          "春に、一度に多くの花をさかせる。",
+          "冬の寒い間、少しずつ花をさかせる。",
+          "むかしから人々に愛されてきた。",
+          "冬の寒い時期に、たくさんの花をさかせる。"
+        ],
+        "answer": "冬の寒い間、少しずつ花をさかせる。",
+        "source": "Yosō Mondaishū N3 · PDF p. 27"
+      },
+      {
+        "category": "reading",
+        "prompt": "この文章で、最も言いたいことは何か。",
+        "context": null,
+        "passage": "オリンピックで、柔道の表彰式を見て思ったことがある。金メダルと銅メダルは、それぞれ、最後の試合に勝ってもらうもの。しかし、銀メダルは、最後の最後で負けてもらうものだ。そのせいか、順位は銅メダルの選手より上のはずなのに、銀メダルの選手は、銅メダルの選手より暗い表情の人が多いように感じる。\n\nしかし、負けて学ぶことは勝って学ぶことより多いはず。くやしい思いは人を動かす強い力にもなる。そう思うと、負けてもらう銀メダル、悪くないと思う。",
+        "options": [
+          "銀メダルは、負けてもらうものだから価値が低い。",
+          "金メダルと銅メダルは、勝ってもらうものだから価値が高い。",
+          "銀メダルは、応援している人をがっかりさせるので、よくない。",
+          "銀メダルは、くやしい思いもするけれど、学ぶことも多い。"
+        ],
+        "answer": "銀メダルは、くやしい思いもするけれど、学ぶことも多い。",
+        "source": "Yosō Mondaishū N3 · PDF p. 28"
+      },
+      {
+        "category": "reading",
+        "prompt": "会員のAさんは3つのコンサートに行く予定です。一般価格5000円の券を3枚買うと、いくらになるか。",
+        "context": null,
+        "passage": "朝風レイナ コンサート券 予約発売のお知らせ\n\n今年の夏、全国10カ所でレイナのコンサートが行われます。会員のみなさんから先に、コンサート券の予約を受け付けます。\n\n・受け付け開始：3月12日（土）午前10時から\n・受け付け方法：ホームページからお申し込みください。\n・会員は一般価格の10パーセント割引になります。\n・3コンサート以上、申し込んだ方は、合計金額からさらに1000円安くいたします。\n・1回に予約できるのは、1コンサートにつき、1人2枚までです。",
+        "options": [
+          "15000円",
+          "13500円",
+          "12500円",
+          "10000円"
+        ],
+        "answer": "12500円",
+        "source": "Yosō Mondaishū N3 · PDF p. 29"
+      },
+      {
+        "category": "reading",
+        "prompt": "「緑茶」と「紅茶」の違いは、どんなことだと言っているか。",
+        "context": null,
+        "passage": "日本でよく飲まれている飲み物に緑茶があります。緑茶は、茶の木の葉をつんで熱を加えて蒸し、発酵させないようにしたもの。蒸した葉をもんで乾かして作り、その葉にお湯をそそいでいれます。ちなみに、もまずに乾かして細かい粉にしたものが、茶道で使われる抹茶です。そして、実は、紅茶も、緑茶と同じ植物から作られるもの。違うのは葉をつんだあと、熱を加えず、完全に発酵させるところです。\n\n緑茶は、今では、スーパーやコンビニに行くと、ペットボトル入りのものがたくさん売られていますが、もともと買って飲むものではなく、家でいれて飲むものでした。緑茶が売られるようになったのは約20年前のこと。ある飲料メーカーが缶入りの緑茶を出したのがきっかけでした。甘い成分が入っておらず、健康によいといわれることから、今では緑茶はミネラルウォーターと並んで最もよく売れている飲み物になりました。",
+        "options": [
+          "熱を加えて発酵させないのが緑茶、熱を加えず発酵させるのが紅茶。",
+          "細かく粉にしたのが緑茶、熱を加えて発酵させたのが紅茶。",
+          "熱を加えず発酵させたのが緑茶、熱を加えたのが紅茶。",
+          "熱を加えてよくもんだのが緑茶、熱を加えてもまないのが紅茶。"
+        ],
+        "answer": "熱を加えて発酵させないのが緑茶、熱を加えず発酵させるのが紅茶。",
+        "source": "Yosō Mondaishū N3 · PDF p. 30–31"
+      },
+      {
+        "category": "reading",
+        "prompt": "「緑茶」は、20年前とくらべ、どのようなものになったと言っているか。",
+        "context": null,
+        "passage": "日本でよく飲まれている飲み物に緑茶があります。緑茶は、茶の木の葉をつんで熱を加えて蒸し、発酵させないようにしたもの。蒸した葉をもんで乾かして作り、その葉にお湯をそそいでいれます。ちなみに、もまずに乾かして細かい粉にしたものが、茶道で使われる抹茶です。そして、実は、紅茶も、緑茶と同じ植物から作られるもの。違うのは葉をつんだあと、熱を加えず、完全に発酵させるところです。\n\n緑茶は、今では、スーパーやコンビニに行くと、ペットボトル入りのものがたくさん売られていますが、もともと買って飲むものではなく、家でいれて飲むものでした。緑茶が売られるようになったのは約20年前のこと。ある飲料メーカーが缶入りの緑茶を出したのがきっかけでした。甘い成分が入っておらず、健康によいといわれることから、今では緑茶はミネラルウォーターと並んで最もよく売れている飲み物になりました。",
+        "options": [
+          "ペットボトルに入れて、いつも持って歩くものになった。",
+          "ミネラルウォーターと同じように、買わないと飲めないものになった。",
+          "自分でいれて飲むものから、自分で作って売るものになった。",
+          "家でいれて飲むものから、買って飲むものになった。"
+        ],
+        "answer": "家でいれて飲むものから、買って飲むものになった。",
+        "source": "Yosō Mondaishū N3 · PDF p. 30–31"
+      },
+      {
+        "category": "reading",
+        "prompt": "「緑茶」は、どうしてよく売れていると言っているか。",
+        "context": null,
+        "passage": "日本でよく飲まれている飲み物に緑茶があります。緑茶は、茶の木の葉をつんで熱を加えて蒸し、発酵させないようにしたもの。蒸した葉をもんで乾かして作り、その葉にお湯をそそいでいれます。ちなみに、もまずに乾かして細かい粉にしたものが、茶道で使われる抹茶です。そして、実は、紅茶も、緑茶と同じ植物から作られるもの。違うのは葉をつんだあと、熱を加えず、完全に発酵させるところです。\n\n緑茶は、今では、スーパーやコンビニに行くと、ペットボトル入りのものがたくさん売られていますが、もともと買って飲むものではなく、家でいれて飲むものでした。緑茶が売られるようになったのは約20年前のこと。ある飲料メーカーが缶入りの緑茶を出したのがきっかけでした。甘い成分が入っておらず、健康によいといわれることから、今では緑茶はミネラルウォーターと並んで最もよく売れている飲み物になりました。",
+        "options": [
+          "家でいれた緑茶より、買った緑茶のほうがおいしいから。",
+          "甘い成分が入っていなくて、健康によいと考えられているから。",
+          "水を飲むよりも、緑茶のほうがおいしいから。",
+          "家でいれるより、買ったほうが安いから。"
+        ],
+        "answer": "甘い成分が入っていなくて、健康によいと考えられているから。",
+        "source": "Yosō Mondaishū N3 · PDF p. 30–31"
+      },
+      {
+        "category": "reading",
+        "prompt": "「学習まんが」について、この文章で言っていることと違うのはどれか。",
+        "context": null,
+        "passage": "日本には、「学習まんが」という本がある。歴史や経済など、学習する内容を文字ではなく、まんがで示したものだ。文字だけの本を読むのは苦手で勉強する気になれないという子ども向けに作られたものが多いが、大人向けの「学習まんが」もある。\n\nまんがとはいっても、学習まんがの場合、その内容は専門家がきちんとチェックしていることが多い。しかし、大人の場合、教えるほうも学ぶほうも、まんがで勉強することには、否定的な人もいるようだ。そういう人は、心のどこかで「文字で勉強するほうがレベルが高い」と考えているのだろう。最終的に、その知識が身に付けばいいのだから、まんがのほうがよく理解できて覚えやすいなら、それはその人にとってよい学習方法と言えるだろう。学ぶ方法にレベルの高い、低いは関係ない。",
+        "options": [
+          "その多くは、文字を読むのがきらいな子ども向けに作られている。",
+          "まんがで勉強する大人はいないので、大人向けのものはない。",
+          "内容は専門家が確認しているので、きちんとしたものが多い。",
+          "歴史や経済など、学習する内容がまんがでかかれている。"
+        ],
+        "answer": "まんがで勉強する大人はいないので、大人向けのものはない。",
+        "source": "Yosō Mondaishū N3 · PDF p. 32–33"
+      },
+      {
+        "category": "reading",
+        "prompt": "まんがで勉強することについて、この文章と合っているのはどれか。",
+        "context": null,
+        "passage": "日本には、「学習まんが」という本がある。歴史や経済など、学習する内容を文字ではなく、まんがで示したものだ。文字だけの本を読むのは苦手で勉強する気になれないという子ども向けに作られたものが多いが、大人向けの「学習まんが」もある。\n\nまんがとはいっても、学習まんがの場合、その内容は専門家がきちんとチェックしていることが多い。しかし、大人の場合、教えるほうも学ぶほうも、まんがで勉強することには、否定的な人もいるようだ。そういう人は、心のどこかで「文字で勉強するほうがレベルが高い」と考えているのだろう。最終的に、その知識が身に付けばいいのだから、まんがのほうがよく理解できて覚えやすいなら、それはその人にとってよい学習方法と言えるだろう。学ぶ方法にレベルの高い、低いは関係ない。",
+        "options": [
+          "大人の中には、まんがで勉強することはよくないと考える人がいる。",
+          "大人の中には、まんがで勉強したいが、恥ずかしいと考える人がいる。",
+          "子どもに、まんがで勉強させるのはよくないと考える人がいる。",
+          "子どもも大人も、まんがではちゃんと勉強できないと考える人がいる。"
+        ],
+        "answer": "大人の中には、まんがで勉強することはよくないと考える人がいる。",
+        "source": "Yosō Mondaishū N3 · PDF p. 32–33"
+      },
+      {
+        "category": "reading",
+        "prompt": "まんがで学ぶことと文字で学ぶことについて、何と言っているか。",
+        "context": null,
+        "passage": "日本には、「学習まんが」という本がある。歴史や経済など、学習する内容を文字ではなく、まんがで示したものだ。文字だけの本を読むのは苦手で勉強する気になれないという子ども向けに作られたものが多いが、大人向けの「学習まんが」もある。\n\nまんがとはいっても、学習まんがの場合、その内容は専門家がきちんとチェックしていることが多い。しかし、大人の場合、教えるほうも学ぶほうも、まんがで勉強することには、否定的な人もいるようだ。そういう人は、心のどこかで「文字で勉強するほうがレベルが高い」と考えているのだろう。最終的に、その知識が身に付けばいいのだから、まんがのほうがよく理解できて覚えやすいなら、それはその人にとってよい学習方法と言えるだろう。学ぶ方法にレベルの高い、低いは関係ない。",
+        "options": [
+          "まんがで学ぶのは、文字で学ぶよりもずっとレベルが高い方法だ。",
+          "まんがより文字で学ぶほうが、大人の場合は、理解しやすく覚えやすい。",
+          "まんがでも文字でも、その人にとって理解しやすく覚えやすいのがよい方法だ。",
+          "大人がまんがで学ぶ場合、子どもにくらべて内容を覚えにくい。"
+        ],
+        "answer": "まんがでも文字でも、その人にとって理解しやすく覚えやすいのがよい方法だ。",
+        "source": "Yosō Mondaishū N3 · PDF p. 32–33"
+      },
+      {
+        "category": "reading",
+        "prompt": "東京の夏が暑くなった理由として、ここで言っていないのはどれか。",
+        "context": null,
+        "passage": "日本の夏はむし暑い。特に東京では、夜になっても気温が30℃以下にならず、エアコンをつけないと眠れない、ということも多い。\n\nむかし、東京は、夕方になると海からすずしい風がふいて、自然と気温が下がったものだった。しかし近年、海沿いに大きなビルが建ったために、海から風が入ってこなくなったと言われる。地面もアスファルトでおおわれているので、熱が吸収されない。人々は暑くてがまんできないのでエアコンをつける。すると、室外機から熱い空気が出て、それがますます気温を上げる。こうした悪い循環のために気温が下がらない。\n\n夏を少しでもすずしく過ごすために、①自然を利用した工夫がある。例えば「グリーンカーテン」というものがある。夏の間、葉がよく生い茂る植物を育てて窓の外側をおおい、部屋の中に日差しが入るのを防ぐものだ。植物から水蒸気が出るので、それも部屋の気温を下げる働きがある。学校や自治体で取り入れているところが増えている。\n\nまた、「打ち水」も注目されている。これはむかしから日本にあった習慣で、庭や道路に水をまき、その気化熱を利用して気温を下げるもの。まく水は水道水ではなく、ふろの残り湯や雨水をためて使う。最近は多くの人が参加して打ち水をするイベントもある。\n\nすずしく過ごすためにエアコンよりも自然の力と知恵を使おう。②それには少しがまんも必要だけれども。",
+        "options": [
+          "エアコンの室外機から熱い空気が出ること。",
+          "アスファルトで地面がおおわれていて熱が吸収されないこと。",
+          "海沿いに大きなビルが建って海から風が入らなくなったこと。",
+          "部屋の中に日差しが入るのを防ぐ工夫をしなくなったこと。"
+        ],
+        "answer": "部屋の中に日差しが入るのを防ぐ工夫をしなくなったこと。",
+        "source": "Yosō Mondaishū N3 · PDF p. 34–35"
+      },
+      {
+        "category": "reading",
+        "prompt": "①「自然を利用した工夫」とは、ここではどのようなことか。",
+        "context": null,
+        "passage": "日本の夏はむし暑い。特に東京では、夜になっても気温が30℃以下にならず、エアコンをつけないと眠れない、ということも多い。\n\nむかし、東京は、夕方になると海からすずしい風がふいて、自然と気温が下がったものだった。しかし近年、海沿いに大きなビルが建ったために、海から風が入ってこなくなったと言われる。地面もアスファルトでおおわれているので、熱が吸収されない。人々は暑くてがまんできないのでエアコンをつける。すると、室外機から熱い空気が出て、それがますます気温を上げる。こうした悪い循環のために気温が下がらない。\n\n夏を少しでもすずしく過ごすために、①自然を利用した工夫がある。例えば「グリーンカーテン」というものがある。夏の間、葉がよく生い茂る植物を育てて窓の外側をおおい、部屋の中に日差しが入るのを防ぐものだ。植物から水蒸気が出るので、それも部屋の気温を下げる働きがある。学校や自治体で取り入れているところが増えている。\n\nまた、「打ち水」も注目されている。これはむかしから日本にあった習慣で、庭や道路に水をまき、その気化熱を利用して気温を下げるもの。まく水は水道水ではなく、ふろの残り湯や雨水をためて使う。最近は多くの人が参加して打ち水をするイベントもある。\n\nすずしく過ごすためにエアコンよりも自然の力と知恵を使おう。②それには少しがまんも必要だけれども。",
+        "options": [
+          "植物を育てて、部屋の気温を下げること。",
+          "海からの風を入れて、東京の気温を下げること。",
+          "降った雨を使って、植物を育てること。",
+          "太陽の光を使って、部屋を明るくすること。"
+        ],
+        "answer": "植物を育てて、部屋の気温を下げること。",
+        "source": "Yosō Mondaishū N3 · PDF p. 34–35"
+      },
+      {
+        "category": "reading",
+        "prompt": "「打ち水」の説明として、文章と合っているのはどれか。",
+        "context": null,
+        "passage": "日本の夏はむし暑い。特に東京では、夜になっても気温が30℃以下にならず、エアコンをつけないと眠れない、ということも多い。\n\nむかし、東京は、夕方になると海からすずしい風がふいて、自然と気温が下がったものだった。しかし近年、海沿いに大きなビルが建ったために、海から風が入ってこなくなったと言われる。地面もアスファルトでおおわれているので、熱が吸収されない。人々は暑くてがまんできないのでエアコンをつける。すると、室外機から熱い空気が出て、それがますます気温を上げる。こうした悪い循環のために気温が下がらない。\n\n夏を少しでもすずしく過ごすために、①自然を利用した工夫がある。例えば「グリーンカーテン」というものがある。夏の間、葉がよく生い茂る植物を育てて窓の外側をおおい、部屋の中に日差しが入るのを防ぐものだ。植物から水蒸気が出るので、それも部屋の気温を下げる働きがある。学校や自治体で取り入れているところが増えている。\n\nまた、「打ち水」も注目されている。これはむかしから日本にあった習慣で、庭や道路に水をまき、その気化熱を利用して気温を下げるもの。まく水は水道水ではなく、ふろの残り湯や雨水をためて使う。最近は多くの人が参加して打ち水をするイベントもある。\n\nすずしく過ごすためにエアコンよりも自然の力と知恵を使おう。②それには少しがまんも必要だけれども。",
+        "options": [
+          "冷えた水道水を庭や道路にまく。",
+          "自治体が指定した日と時間に水をまく。",
+          "ふろの残り湯や雨水をためてまく。",
+          "雨が少ないときに庭や道路に水をまく。"
+        ],
+        "answer": "ふろの残り湯や雨水をためてまく。",
+        "source": "Yosō Mondaishū N3 · PDF p. 34–35"
+      },
+      {
+        "category": "reading",
+        "prompt": "②「それ」とは、何を指すか。",
+        "context": null,
+        "passage": "日本の夏はむし暑い。特に東京では、夜になっても気温が30℃以下にならず、エアコンをつけないと眠れない、ということも多い。\n\nむかし、東京は、夕方になると海からすずしい風がふいて、自然と気温が下がったものだった。しかし近年、海沿いに大きなビルが建ったために、海から風が入ってこなくなったと言われる。地面もアスファルトでおおわれているので、熱が吸収されない。人々は暑くてがまんできないのでエアコンをつける。すると、室外機から熱い空気が出て、それがますます気温を上げる。こうした悪い循環のために気温が下がらない。\n\n夏を少しでもすずしく過ごすために、①自然を利用した工夫がある。例えば「グリーンカーテン」というものがある。夏の間、葉がよく生い茂る植物を育てて窓の外側をおおい、部屋の中に日差しが入るのを防ぐものだ。植物から水蒸気が出るので、それも部屋の気温を下げる働きがある。学校や自治体で取り入れているところが増えている。\n\nまた、「打ち水」も注目されている。これはむかしから日本にあった習慣で、庭や道路に水をまき、その気化熱を利用して気温を下げるもの。まく水は水道水ではなく、ふろの残り湯や雨水をためて使う。最近は多くの人が参加して打ち水をするイベントもある。\n\nすずしく過ごすためにエアコンよりも自然の力と知恵を使おう。②それには少しがまんも必要だけれども。",
+        "options": [
+          "エアコンの設定温度が低い部屋にいること。",
+          "頭を使って、すずしくする方法を考えないといけないこと。",
+          "自然の力と知恵ですずしく過ごすこと。",
+          "むかしから日本にあった習慣を活用すること。"
+        ],
+        "answer": "自然の力と知恵ですずしく過ごすこと。",
+        "source": "Yosō Mondaishū N3 · PDF p. 34–35"
+      }
+    ]
+  },
+  {
+    "sourceId": "genki-1",
+    "source": "Genki I Workbook · 2nd edition",
+    "level": "N5",
+    "id": "1",
+    "title": "Lesson 1 · Numbers, の and です",
+    "description": "Digitized workbook exercises · typed answers",
+    "supplied": 31,
+    "questions": [
+      {
+        "category": "typed",
+        "prompt": "Write this in Arabic numerals.",
+        "context": "ご",
+        "answer": "5",
+        "accepted": [
+          "5"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 13"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write this in Arabic numerals.",
+        "context": "ぜろ",
+        "answer": "0",
+        "accepted": [
+          "0"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 13"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write this in Arabic numerals.",
+        "context": "きゅう",
+        "answer": "9",
+        "accepted": [
+          "9"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 13"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write this in Arabic numerals.",
+        "context": "さん",
+        "answer": "3",
+        "accepted": [
+          "3"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 13"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write this in Arabic numerals.",
+        "context": "なな",
+        "answer": "7",
+        "accepted": [
+          "7"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 13"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write this in Arabic numerals.",
+        "context": "に",
+        "answer": "2",
+        "accepted": [
+          "2"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 13"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write this in Arabic numerals.",
+        "context": "ろく",
+        "answer": "6",
+        "accepted": [
+          "6"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 13"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write this in Arabic numerals.",
+        "context": "いち",
+        "answer": "1",
+        "accepted": [
+          "1"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 13"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write this in Arabic numerals.",
+        "context": "はち",
+        "answer": "8",
+        "accepted": [
+          "8"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 13"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write this in Arabic numerals.",
+        "context": "よん",
+        "answer": "4",
+        "accepted": [
+          "4"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 13"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write this in Arabic numerals.",
+        "context": "じゅうろく",
+        "answer": "16",
+        "accepted": [
+          "16"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 13"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write this in Arabic numerals.",
+        "context": "よんじゅう",
+        "answer": "40",
+        "accepted": [
+          "40"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 13"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write this in Arabic numerals.",
+        "context": "にじゅういち",
+        "answer": "21",
+        "accepted": [
+          "21"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 13"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write this in Arabic numerals.",
+        "context": "ひゃくろくじゅうよん",
+        "answer": "164",
+        "accepted": [
+          "164"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 13"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write this in Arabic numerals.",
+        "context": "きゅうじゅうに",
+        "answer": "92",
+        "accepted": [
+          "92"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 13"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write this in Arabic numerals.",
+        "context": "さんじゅうご",
+        "answer": "35",
+        "accepted": [
+          "35"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 13"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write this in Arabic numerals.",
+        "context": "ななじゅうろく",
+        "answer": "76",
+        "accepted": [
+          "76"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 13"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write this in Arabic numerals.",
+        "context": "じゅうはち",
+        "answer": "18",
+        "accepted": [
+          "18"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 13"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write this in Arabic numerals.",
+        "context": "ひゃくごじゅうなな",
+        "answer": "157",
+        "accepted": [
+          "157"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 13"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write this in Arabic numerals.",
+        "context": "ひゃくいち",
+        "answer": "101",
+        "accepted": [
+          "101"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 13"
+      },
+      {
+        "category": "typed",
+        "prompt": "Translate using の.",
+        "context": "Japanese student",
+        "answer": "にほんのがくせい",
+        "accepted": [
+          "にほんのがくせい",
+          "日本の学生"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 15"
+      },
+      {
+        "category": "typed",
+        "prompt": "Translate using の.",
+        "context": "Takeshi’s telephone number",
+        "answer": "たけしさんのでんわばんごう",
+        "accepted": [
+          "たけしさんのでんわばんごう",
+          "たけしさんの電話番号",
+          "たけしのでんわばんごう",
+          "たけしの電話番号"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 15"
+      },
+      {
+        "category": "typed",
+        "prompt": "Translate using の.",
+        "context": "my friend",
+        "answer": "わたしのともだち",
+        "accepted": [
+          "わたしのともだち",
+          "私の友達",
+          "わたしの友だち"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 15"
+      },
+      {
+        "category": "typed",
+        "prompt": "Translate using の.",
+        "context": "English-language teacher",
+        "answer": "えいごのせんせい",
+        "accepted": [
+          "えいごのせんせい",
+          "英語の先生"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 15"
+      },
+      {
+        "category": "typed",
+        "prompt": "Translate using の.",
+        "context": "Michiko’s major",
+        "answer": "みちこさんのせんこう",
+        "accepted": [
+          "みちこさんのせんこう",
+          "みちこさんの専攻",
+          "みちこのせんこう",
+          "みちこの専攻"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 15"
+      },
+      {
+        "category": "typed",
+        "prompt": "Translate using は and です.",
+        "context": "Ms. Ogawa is Japanese.",
+        "answer": "おがわさんはにほんじんです",
+        "accepted": [
+          "おがわさんはにほんじんです",
+          "小川さんは日本人です",
+          "おがわさんは日本人です"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 15"
+      },
+      {
+        "category": "typed",
+        "prompt": "Translate using は and です.",
+        "context": "Mr. Takeda is a teacher.",
+        "answer": "たけださんはせんせいです",
+        "accepted": [
+          "たけださんはせんせいです",
+          "武田さんは先生です",
+          "たけださんは先生です"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 15"
+      },
+      {
+        "category": "typed",
+        "prompt": "Translate using は and です.",
+        "context": "I am an international student.",
+        "answer": "わたしはりゅうがくせいです",
+        "accepted": [
+          "わたしはりゅうがくせいです",
+          "私は留学生です",
+          "わたしは留学生です",
+          "りゅうがくせいです",
+          "留学生です"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 15"
+      },
+      {
+        "category": "typed",
+        "prompt": "Translate using は and です.",
+        "context": "Haruna is a first-year student.",
+        "answer": "はるなさんはいちねんせいです",
+        "accepted": [
+          "はるなさんはいちねんせいです",
+          "はるなさんは一年生です",
+          "はるなさんは1年生です",
+          "はるなはいちねんせいです",
+          "はるなは一年生です"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 15"
+      },
+      {
+        "category": "typed",
+        "prompt": "Translate using は and です.",
+        "context": "Ms. Yamamoto is 25 years old.",
+        "answer": "やまもとさんはにじゅうごさいです",
+        "accepted": [
+          "やまもとさんはにじゅうごさいです",
+          "山本さんは25歳です",
+          "やまもとさんは25さいです",
+          "山本さんは二十五歳です",
+          "やまもとさんは25歳です"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 15"
+      },
+      {
+        "category": "typed",
+        "prompt": "Translate using は and です.",
+        "context": "My major is Japanese.",
+        "answer": "わたしのせんこうはにほんごです",
+        "accepted": [
+          "わたしのせんこうはにほんごです",
+          "私の専攻は日本語です",
+          "わたしのせんこうは日本語です",
+          "せんこうはにほんごです",
+          "専攻は日本語です"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 15"
+      }
+    ]
+  },
+  {
+    "sourceId": "genki-1",
+    "source": "Genki I Workbook · 2nd edition",
+    "level": "N5",
+    "id": "2",
+    "title": "Lesson 2 · Prices and demonstratives",
+    "description": "Digitized workbook exercises · pictured prices expressed in text",
+    "supplied": 17,
+    "questions": [
+      {
+        "category": "typed",
+        "prompt": "Write this in Arabic numerals.",
+        "context": "よんひゃくななじゅう",
+        "answer": "470",
+        "accepted": [
+          "470"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 20"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write this in Arabic numerals.",
+        "context": "はっぴゃくごじゅうさん",
+        "answer": "853",
+        "accepted": [
+          "853"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 20"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write this in Arabic numerals.",
+        "context": "せんさんびゃく",
+        "answer": "1300",
+        "accepted": [
+          "1300",
+          "1,300"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 20"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write this in Arabic numerals.",
+        "context": "いちまんななせん",
+        "answer": "17000",
+        "accepted": [
+          "17000",
+          "17,000"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 20"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write this in Arabic numerals.",
+        "context": "さんぜんろっぴゃくじゅうに",
+        "answer": "3612",
+        "accepted": [
+          "3612",
+          "3,612"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 20"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write this in Arabic numerals.",
+        "context": "ごせんひゃくきゅうじゅうはち",
+        "answer": "5198",
+        "accepted": [
+          "5198",
+          "5,198"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 20"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write this in Arabic numerals.",
+        "context": "よんまんろくせんきゅうひゃく",
+        "answer": "46900",
+        "accepted": [
+          "46900",
+          "46,900"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 20"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write this in Arabic numerals.",
+        "context": "きゅうまんにひゃくじゅう",
+        "answer": "90210",
+        "accepted": [
+          "90210",
+          "90,210"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 20"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the number in hiragana.",
+        "context": "541",
+        "answer": "ごひゃくよんじゅういち",
+        "accepted": [
+          "ごひゃくよんじゅういち"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 20"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the number in hiragana.",
+        "context": "2,736",
+        "answer": "にせんななひゃくさんじゅうろく",
+        "accepted": [
+          "にせんななひゃくさんじゅうろく"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 20"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the number in hiragana.",
+        "context": "8,900",
+        "answer": "はっせんきゅうひゃく",
+        "accepted": [
+          "はっせんきゅうひゃく"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 20"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the number in hiragana.",
+        "context": "12,345",
+        "answer": "いちまんにせんさんびゃくよんじゅうご",
+        "accepted": [
+          "いちまんにせんさんびゃくよんじゅうご"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 20"
+      },
+      {
+        "category": "typed",
+        "prompt": "Answer with the price and です.",
+        "context": "かばんは いくらですか。\nPrice tag: ¥3,600",
+        "answer": "さんぜんろっぴゃくえんです",
+        "accepted": [
+          "さんぜんろっぴゃくえんです",
+          "3600円です",
+          "3,600円です",
+          "三千六百円です"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 20"
+      },
+      {
+        "category": "typed",
+        "prompt": "Answer with the price and です.",
+        "context": "しんぶんは いくらですか。\nPrice tag: ¥160",
+        "answer": "ひゃくろくじゅうえんです",
+        "accepted": [
+          "ひゃくろくじゅうえんです",
+          "160円です",
+          "百六十円です"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 20"
+      },
+      {
+        "category": "typed",
+        "prompt": "Use これ, それ or あれ in a complete sentence.",
+        "context": "The book is by the person you are talking to. Translate: That is Ken’s book.",
+        "answer": "それはけんさんのほんです",
+        "accepted": [
+          "それはけんさんのほんです",
+          "それはけんさんの本です",
+          "それはケンさんの本です",
+          "それはケンさんのほんです"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 21"
+      },
+      {
+        "category": "typed",
+        "prompt": "Use これ, それ or あれ in a complete sentence.",
+        "context": "You point at a distant building. Translate: What is that?",
+        "answer": "あれはなんですか",
+        "accepted": [
+          "あれはなんですか",
+          "あれは何ですか"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 21"
+      },
+      {
+        "category": "typed",
+        "prompt": "Use これ, それ or あれ in a complete sentence.",
+        "context": "You are holding a plate. Translate: Is this meat?",
+        "answer": "これはにくですか",
+        "accepted": [
+          "これはにくですか",
+          "これは肉ですか"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 21"
+      }
+    ]
+  },
+  {
+    "sourceId": "genki-1",
+    "source": "Genki I Workbook · 2nd edition",
+    "level": "N5",
+    "id": "3",
+    "title": "Lesson 3 · Verb conjugation",
+    "description": "Digitized workbook conjugation table · all three columns",
+    "supplied": 39,
+    "questions": [
+      {
+        "category": "typed",
+        "prompt": "Write the dictionary form.",
+        "context": "get up",
+        "answer": "おきる",
+        "accepted": [
+          "おきる",
+          "起きる"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite nonpast affirmative form.",
+        "context": "get up",
+        "answer": "おきます",
+        "accepted": [
+          "おきます",
+          "起きます"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite nonpast negative form.",
+        "context": "get up",
+        "answer": "おきません",
+        "accepted": [
+          "おきません",
+          "起きません"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the dictionary form.",
+        "context": "see",
+        "answer": "みる",
+        "accepted": [
+          "みる",
+          "見る"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite nonpast affirmative form.",
+        "context": "see",
+        "answer": "みます",
+        "accepted": [
+          "みます",
+          "見ます"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite nonpast negative form.",
+        "context": "see",
+        "answer": "みません",
+        "accepted": [
+          "みません",
+          "見ません"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the dictionary form.",
+        "context": "eat",
+        "answer": "たべる",
+        "accepted": [
+          "たべる",
+          "食べる"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite nonpast affirmative form.",
+        "context": "eat",
+        "answer": "たべます",
+        "accepted": [
+          "たべます",
+          "食べます"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite nonpast negative form.",
+        "context": "eat",
+        "answer": "たべません",
+        "accepted": [
+          "たべません",
+          "食べません"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the dictionary form.",
+        "context": "sleep",
+        "answer": "ねる",
+        "accepted": [
+          "ねる",
+          "寝る"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite nonpast affirmative form.",
+        "context": "sleep",
+        "answer": "ねます",
+        "accepted": [
+          "ねます",
+          "寝ます"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite nonpast negative form.",
+        "context": "sleep",
+        "answer": "ねません",
+        "accepted": [
+          "ねません",
+          "寝ません"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the dictionary form.",
+        "context": "speak",
+        "answer": "はなす",
+        "accepted": [
+          "はなす",
+          "話す"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite nonpast affirmative form.",
+        "context": "speak",
+        "answer": "はなします",
+        "accepted": [
+          "はなします",
+          "話します"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite nonpast negative form.",
+        "context": "speak",
+        "answer": "はなしません",
+        "accepted": [
+          "はなしません",
+          "話しません"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the dictionary form.",
+        "context": "listen",
+        "answer": "きく",
+        "accepted": [
+          "きく",
+          "聞く"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite nonpast affirmative form.",
+        "context": "listen",
+        "answer": "ききます",
+        "accepted": [
+          "ききます",
+          "聞きます"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite nonpast negative form.",
+        "context": "listen",
+        "answer": "ききません",
+        "accepted": [
+          "ききません",
+          "聞きません"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the dictionary form.",
+        "context": "go",
+        "answer": "いく",
+        "accepted": [
+          "いく",
+          "行く"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite nonpast affirmative form.",
+        "context": "go",
+        "answer": "いきます",
+        "accepted": [
+          "いきます",
+          "行きます"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite nonpast negative form.",
+        "context": "go",
+        "answer": "いきません",
+        "accepted": [
+          "いきません",
+          "行きません"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the dictionary form.",
+        "context": "read",
+        "answer": "よむ",
+        "accepted": [
+          "よむ",
+          "読む"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite nonpast affirmative form.",
+        "context": "read",
+        "answer": "よみます",
+        "accepted": [
+          "よみます",
+          "読みます"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite nonpast negative form.",
+        "context": "read",
+        "answer": "よみません",
+        "accepted": [
+          "よみません",
+          "読みません"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the dictionary form.",
+        "context": "drink",
+        "answer": "のむ",
+        "accepted": [
+          "のむ",
+          "飲む"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite nonpast affirmative form.",
+        "context": "drink",
+        "answer": "のみます",
+        "accepted": [
+          "のみます",
+          "飲みます"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite nonpast negative form.",
+        "context": "drink",
+        "answer": "のみません",
+        "accepted": [
+          "のみません",
+          "飲みません"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the dictionary form.",
+        "context": "return",
+        "answer": "かえる",
+        "accepted": [
+          "かえる",
+          "帰る"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite nonpast affirmative form.",
+        "context": "return",
+        "answer": "かえります",
+        "accepted": [
+          "かえります",
+          "帰ります"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite nonpast negative form.",
+        "context": "return",
+        "answer": "かえりません",
+        "accepted": [
+          "かえりません",
+          "帰りません"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the dictionary form.",
+        "context": "come",
+        "answer": "くる",
+        "accepted": [
+          "くる",
+          "来る"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite nonpast affirmative form.",
+        "context": "come",
+        "answer": "きます",
+        "accepted": [
+          "きます",
+          "来ます"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite nonpast negative form.",
+        "context": "come",
+        "answer": "きません",
+        "accepted": [
+          "きません",
+          "来ません"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the dictionary form.",
+        "context": "do",
+        "answer": "する",
+        "accepted": [
+          "する"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite nonpast affirmative form.",
+        "context": "do",
+        "answer": "します",
+        "accepted": [
+          "します"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite nonpast negative form.",
+        "context": "do",
+        "answer": "しません",
+        "accepted": [
+          "しません"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the dictionary form.",
+        "context": "study",
+        "answer": "べんきょうする",
+        "accepted": [
+          "べんきょうする",
+          "勉強する"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite nonpast affirmative form.",
+        "context": "study",
+        "answer": "べんきょうします",
+        "accepted": [
+          "べんきょうします",
+          "勉強します"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite nonpast negative form.",
+        "context": "study",
+        "answer": "べんきょうしません",
+        "accepted": [
+          "べんきょうしません",
+          "勉強しません"
+        ],
+        "source": "Genki I Workbook · 2nd edition · PDF p. 27"
+      }
+    ]
+  },
+  {
+    "sourceId": "minna-1",
+    "source": "Minna no Nihongo Elementary I",
+    "level": "N5",
+    "id": "1",
+    "title": "Lesson 1 · Introductions and particles",
+    "description": "Digitized textbook exercises · typed answers",
+    "supplied": 9,
+    "questions": [
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that matches the reply.",
+        "context": "あなたは（　）ですか。\nはい、わたしはミラーです。",
+        "options": [
+          "サントスさん",
+          "ミラー",
+          "学生",
+          "せんせい"
+        ],
+        "answer": "ミラー",
+        "source": "Minna no Nihongo Elementary I · PDF p. 30"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that matches the reply.",
+        "context": "ミラーさんは（　）ですか。\nはい、アメリカ人です。",
+        "options": [
+          "にほんじん",
+          "アメリカ人",
+          "イギリス人",
+          "だれ"
+        ],
+        "answer": "アメリカ人",
+        "source": "Minna no Nihongo Elementary I · PDF p. 30"
+      },
+      {
+        "category": "grammar",
+        "prompt": "Choose the expression that matches the reply.",
+        "context": "ワットさんも（　）ですか。\nいいえ、アメリカ人じゃありません。イギリス人です。",
+        "options": [
+          "イギリス人",
+          "アメリカ人",
+          "学生",
+          "先生"
+        ],
+        "answer": "アメリカ人",
+        "source": "Minna no Nihongo Elementary I · PDF p. 30"
+      },
+      {
+        "category": "typed",
+        "prompt": "Fill the blank.",
+        "context": "あの方は（　）ですか。\nサントスさんです。",
+        "answer": "どなた",
+        "accepted": [
+          "どなた",
+          "だれ"
+        ],
+        "source": "Minna no Nihongo Elementary I · PDF p. 30"
+      },
+      {
+        "category": "typed",
+        "prompt": "Fill the blank.",
+        "context": "テレサちゃんは（　）ですか。\n9歳です。",
+        "answer": "なんさい",
+        "accepted": [
+          "なんさい",
+          "おいくつ",
+          "何歳"
+        ],
+        "source": "Minna no Nihongo Elementary I · PDF p. 30"
+      },
+      {
+        "category": "typed",
+        "prompt": "Fill the blank.",
+        "context": "Use the topic marker. ワンさん（　）医者です。",
+        "answer": "は",
+        "accepted": [
+          "は"
+        ],
+        "source": "Minna no Nihongo Elementary I · PDF p. 30"
+      },
+      {
+        "category": "typed",
+        "prompt": "Fill the blank.",
+        "context": "カリナさんは先生です（　）。\nいいえ、先生じゃありません。",
+        "answer": "か",
+        "accepted": [
+          "か"
+        ],
+        "source": "Minna no Nihongo Elementary I · PDF p. 30"
+      },
+      {
+        "category": "typed",
+        "prompt": "Fill the blank.",
+        "context": "ミラーさんはIMC（　）社員です。",
+        "answer": "の",
+        "accepted": [
+          "の"
+        ],
+        "source": "Minna no Nihongo Elementary I · PDF p. 30"
+      },
+      {
+        "category": "typed",
+        "prompt": "Fill the blank.",
+        "context": "ミラーさんは会社員です。サントスさん（　）会社員です。",
+        "answer": "も",
+        "accepted": [
+          "も"
+        ],
+        "source": "Minna no Nihongo Elementary I · PDF p. 30"
+      }
+    ]
+  },
+  {
+    "sourceId": "minna-2",
+    "source": "Minna no Nihongo Elementary II · Standard Problems",
+    "level": "N4",
+    "id": "26",
+    "title": "Lesson 26 · んです and particles",
+    "description": "Digitized workbook practice · some paired blanks are split into individual questions",
+    "supplied": 14,
+    "questions": [
+      {
+        "category": "typed",
+        "prompt": "Fill in the particle.",
+        "context": "9時半（　）新幹線に間に合いませんでした。",
+        "answer": "の",
+        "accepted": [
+          "の"
+        ],
+        "source": "Minna no Nihongo Elementary II · Standard Problems · PDF p. 3"
+      },
+      {
+        "category": "typed",
+        "prompt": "Fill in the particle.",
+        "context": "9時半の新幹線（　）間に合いませんでした。",
+        "answer": "に",
+        "accepted": [
+          "に"
+        ],
+        "source": "Minna no Nihongo Elementary II · Standard Problems · PDF p. 3"
+      },
+      {
+        "category": "typed",
+        "prompt": "Fill in the particle.",
+        "context": "学校（　）遅れたことがありますか。",
+        "answer": "に",
+        "accepted": [
+          "に"
+        ],
+        "source": "Minna no Nihongo Elementary II · Standard Problems · PDF p. 3"
+      },
+      {
+        "category": "typed",
+        "prompt": "Fill in the particle.",
+        "context": "ボランティア（　）参加しませんか。",
+        "answer": "に",
+        "accepted": [
+          "に"
+        ],
+        "source": "Minna no Nihongo Elementary II · Standard Problems · PDF p. 3"
+      },
+      {
+        "category": "typed",
+        "prompt": "Fill in the particle.",
+        "context": "ファクスの調子が悪いんですが、どこ（　）連絡したらいいですか。",
+        "answer": "に",
+        "accepted": [
+          "に"
+        ],
+        "source": "Minna no Nihongo Elementary II · Standard Problems · PDF p. 3"
+      },
+      {
+        "category": "typed",
+        "prompt": "Fill in the particle.",
+        "context": "ごみは駐車場（　）横のごみ置き場に出してください。",
+        "answer": "の",
+        "accepted": [
+          "の"
+        ],
+        "source": "Minna no Nihongo Elementary II · Standard Problems · PDF p. 3"
+      },
+      {
+        "category": "typed",
+        "prompt": "Fill in the particle.",
+        "context": "ごみは駐車場の横（　）ごみ置き場に出してください。",
+        "answer": "の",
+        "accepted": [
+          "の"
+        ],
+        "source": "Minna no Nihongo Elementary II · Standard Problems · PDF p. 3"
+      },
+      {
+        "category": "typed",
+        "prompt": "Fill in the particle.",
+        "context": "ごみは駐車場の横のごみ置き場（　）出してください。",
+        "answer": "に",
+        "accepted": [
+          "に"
+        ],
+        "source": "Minna no Nihongo Elementary II · Standard Problems · PDF p. 3"
+      },
+      {
+        "category": "typed",
+        "prompt": "Rewrite using んです to give background or explain.",
+        "context": "悪い",
+        "answer": "悪いんです",
+        "accepted": [
+          "悪いんです",
+          "わるいんです"
+        ],
+        "source": "Minna no Nihongo Elementary II · Standard Problems · PDF p. 4"
+      },
+      {
+        "category": "typed",
+        "prompt": "Rewrite using んです to give background or explain.",
+        "context": "痛い",
+        "answer": "痛いんです",
+        "accepted": [
+          "痛いんです",
+          "いたいんです"
+        ],
+        "source": "Minna no Nihongo Elementary II · Standard Problems · PDF p. 4"
+      },
+      {
+        "category": "typed",
+        "prompt": "Rewrite using んです to give background or explain.",
+        "context": "ありません",
+        "answer": "ないんです",
+        "accepted": [
+          "ないんです"
+        ],
+        "source": "Minna no Nihongo Elementary II · Standard Problems · PDF p. 4"
+      },
+      {
+        "category": "typed",
+        "prompt": "Rewrite using んです to give background or explain.",
+        "context": "できません",
+        "answer": "できないんです",
+        "accepted": [
+          "できないんです"
+        ],
+        "source": "Minna no Nihongo Elementary II · Standard Problems · PDF p. 4"
+      },
+      {
+        "category": "typed",
+        "prompt": "Rewrite using んです to give background or explain.",
+        "context": "故障しました",
+        "answer": "故障したんです",
+        "accepted": [
+          "故障したんです",
+          "こしょうしたんです"
+        ],
+        "source": "Minna no Nihongo Elementary II · Standard Problems · PDF p. 4"
+      },
+      {
+        "category": "typed",
+        "prompt": "Rewrite using んです to give background or explain.",
+        "context": "習いたいです",
+        "answer": "習いたいんです",
+        "accepted": [
+          "習いたいんです",
+          "ならいたいんです"
+        ],
+        "source": "Minna no Nihongo Elementary II · Standard Problems · PDF p. 4"
+      }
+    ]
+  },
+  {
+    "sourceId": "minna-2",
+    "source": "Minna no Nihongo Elementary II · Standard Problems",
+    "level": "N4",
+    "id": "27",
+    "title": "Lesson 27 · Potential verbs",
+    "description": "Digitized workbook practice · conjugation and sentence transformations",
+    "supplied": 17,
+    "questions": [
+      {
+        "category": "typed",
+        "prompt": "Write the polite potential form.",
+        "context": "見ます",
+        "answer": "見られます",
+        "accepted": [
+          "見られます",
+          "みられます"
+        ],
+        "source": "Minna no Nihongo Elementary II · Standard Problems · PDF p. 5"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite potential form.",
+        "context": "建てます",
+        "answer": "建てられます",
+        "accepted": [
+          "建てられます",
+          "たてられます"
+        ],
+        "source": "Minna no Nihongo Elementary II · Standard Problems · PDF p. 5"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite potential form.",
+        "context": "立ちます",
+        "answer": "立てます",
+        "accepted": [
+          "立てます",
+          "たてます"
+        ],
+        "source": "Minna no Nihongo Elementary II · Standard Problems · PDF p. 5"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite potential form.",
+        "context": "走ります",
+        "answer": "走れます",
+        "accepted": [
+          "走れます",
+          "はしれます"
+        ],
+        "source": "Minna no Nihongo Elementary II · Standard Problems · PDF p. 5"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite potential form.",
+        "context": "借ります",
+        "answer": "借りられます",
+        "accepted": [
+          "借りられます",
+          "かりられます"
+        ],
+        "source": "Minna no Nihongo Elementary II · Standard Problems · PDF p. 5"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite potential form.",
+        "context": "話します",
+        "answer": "話せます",
+        "accepted": [
+          "話せます",
+          "はなせます"
+        ],
+        "source": "Minna no Nihongo Elementary II · Standard Problems · PDF p. 5"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite potential form.",
+        "context": "参加します",
+        "answer": "参加できます",
+        "accepted": [
+          "参加できます",
+          "さんかできます"
+        ],
+        "source": "Minna no Nihongo Elementary II · Standard Problems · PDF p. 5"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite potential form.",
+        "context": "起きます",
+        "answer": "起きられます",
+        "accepted": [
+          "起きられます",
+          "おきられます"
+        ],
+        "source": "Minna no Nihongo Elementary II · Standard Problems · PDF p. 5"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite potential form.",
+        "context": "置きます",
+        "answer": "置けます",
+        "accepted": [
+          "置けます",
+          "おけます"
+        ],
+        "source": "Minna no Nihongo Elementary II · Standard Problems · PDF p. 5"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite potential form.",
+        "context": "開けます",
+        "answer": "開けられます",
+        "accepted": [
+          "開けられます",
+          "あけられます"
+        ],
+        "source": "Minna no Nihongo Elementary II · Standard Problems · PDF p. 5"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite potential form.",
+        "context": "来ます",
+        "answer": "来られます",
+        "accepted": [
+          "来られます",
+          "こられます"
+        ],
+        "source": "Minna no Nihongo Elementary II · Standard Problems · PDF p. 5"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite potential form.",
+        "context": "着ます",
+        "answer": "着られます",
+        "accepted": [
+          "着られます",
+          "きられます"
+        ],
+        "source": "Minna no Nihongo Elementary II · Standard Problems · PDF p. 5"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite potential form.",
+        "context": "飼います",
+        "answer": "飼えます",
+        "accepted": [
+          "飼えます",
+          "かえます"
+        ],
+        "source": "Minna no Nihongo Elementary II · Standard Problems · PDF p. 5"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite potential form.",
+        "context": "換えます",
+        "answer": "換えられます",
+        "accepted": [
+          "換えられます",
+          "かえられます"
+        ],
+        "source": "Minna no Nihongo Elementary II · Standard Problems · PDF p. 5"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the polite potential form.",
+        "context": "呼びます",
+        "answer": "呼べます",
+        "accepted": [
+          "呼べます",
+          "よべます"
+        ],
+        "source": "Minna no Nihongo Elementary II · Standard Problems · PDF p. 5"
+      },
+      {
+        "category": "typed",
+        "prompt": "Rewrite using the potential form.",
+        "context": "あの人の名前を思い出すことができません。",
+        "answer": "あの人の名前が思い出せません",
+        "accepted": [
+          "あの人の名前が思い出せません",
+          "あの人の名前を思い出せません",
+          "あのひとのなまえがおもいだせません"
+        ],
+        "source": "Minna no Nihongo Elementary II · Standard Problems · PDF p. 5"
+      },
+      {
+        "category": "typed",
+        "prompt": "Rewrite using the potential form.",
+        "context": "あした10時ごろ来ることができると思います。",
+        "answer": "あした10時ごろ来られると思います",
+        "accepted": [
+          "あした10時ごろ来られると思います",
+          "明日10時ごろ来られると思います",
+          "あしたじゅうじごろこられるとおもいます"
+        ],
+        "source": "Minna no Nihongo Elementary II · Standard Problems · PDF p. 5"
+      }
+    ]
+  },
+  {
+    "sourceId": "genki-2",
+    "source": "Genki II Workbook · 2nd edition",
+    "level": "N4",
+    "id": "13",
+    "title": "Lesson 13 · Potential verbs",
+    "description": "Digitized workbook exercises · conjugation and short answers",
+    "supplied": 21,
+    "questions": [
+      {
+        "category": "typed",
+        "prompt": "Write the て-form.",
+        "context": "あそぶ",
+        "answer": "あそんで",
+        "accepted": [
+          "あそんで",
+          "遊んで"
+        ],
+        "source": "Genki II Workbook · 2nd edition · PDF p. 11"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the plain potential affirmative.",
+        "context": "あそぶ",
+        "answer": "あそべる",
+        "accepted": [
+          "あそべる",
+          "遊べる"
+        ],
+        "source": "Genki II Workbook · 2nd edition · PDF p. 11"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the plain potential negative.",
+        "context": "あそぶ",
+        "answer": "あそべない",
+        "accepted": [
+          "あそべない",
+          "遊べない"
+        ],
+        "source": "Genki II Workbook · 2nd edition · PDF p. 11"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the て-form.",
+        "context": "およぐ",
+        "answer": "およいで",
+        "accepted": [
+          "およいで",
+          "泳いで"
+        ],
+        "source": "Genki II Workbook · 2nd edition · PDF p. 11"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the plain potential affirmative.",
+        "context": "およぐ",
+        "answer": "およげる",
+        "accepted": [
+          "およげる",
+          "泳げる"
+        ],
+        "source": "Genki II Workbook · 2nd edition · PDF p. 11"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the plain potential negative.",
+        "context": "およぐ",
+        "answer": "およげない",
+        "accepted": [
+          "およげない",
+          "泳げない"
+        ],
+        "source": "Genki II Workbook · 2nd edition · PDF p. 11"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the て-form.",
+        "context": "くる",
+        "answer": "きて",
+        "accepted": [
+          "きて",
+          "来て"
+        ],
+        "source": "Genki II Workbook · 2nd edition · PDF p. 11"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the plain potential affirmative.",
+        "context": "くる",
+        "answer": "こられる",
+        "accepted": [
+          "こられる",
+          "来られる"
+        ],
+        "source": "Genki II Workbook · 2nd edition · PDF p. 11"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the plain potential negative.",
+        "context": "くる",
+        "answer": "こられない",
+        "accepted": [
+          "こられない",
+          "来られない"
+        ],
+        "source": "Genki II Workbook · 2nd edition · PDF p. 11"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the て-form.",
+        "context": "かえす",
+        "answer": "かえして",
+        "accepted": [
+          "かえして",
+          "返して"
+        ],
+        "source": "Genki II Workbook · 2nd edition · PDF p. 11"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the plain potential affirmative.",
+        "context": "かえす",
+        "answer": "かえせる",
+        "accepted": [
+          "かえせる",
+          "返せる"
+        ],
+        "source": "Genki II Workbook · 2nd edition · PDF p. 11"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the plain potential negative.",
+        "context": "かえす",
+        "answer": "かえせない",
+        "accepted": [
+          "かえせない",
+          "返せない"
+        ],
+        "source": "Genki II Workbook · 2nd edition · PDF p. 11"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the て-form.",
+        "context": "かえる（to return home）",
+        "answer": "かえって",
+        "accepted": [
+          "かえって",
+          "帰って"
+        ],
+        "source": "Genki II Workbook · 2nd edition · PDF p. 11"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the plain potential affirmative.",
+        "context": "かえる（to return home）",
+        "answer": "かえれる",
+        "accepted": [
+          "かえれる",
+          "帰れる"
+        ],
+        "source": "Genki II Workbook · 2nd edition · PDF p. 11"
+      },
+      {
+        "category": "typed",
+        "prompt": "Write the plain potential negative.",
+        "context": "かえる（to return home）",
+        "answer": "かえれない",
+        "accepted": [
+          "かえれない",
+          "帰れない"
+        ],
+        "source": "Genki II Workbook · 2nd edition · PDF p. 11"
+      },
+      {
+        "category": "typed",
+        "prompt": "Complete with the affirmative or negative potential form.",
+        "context": "中国に住んでいたので、中国語が（　）。\nVerb: speak",
+        "answer": "話せます",
+        "accepted": [
+          "話せます",
+          "はなせます",
+          "話せる",
+          "はなせる"
+        ],
+        "source": "Genki II Workbook · 2nd edition · PDF p. 13"
+      },
+      {
+        "category": "typed",
+        "prompt": "Complete with the affirmative or negative potential form.",
+        "context": "水がこわいので、（　）。\nVerb: swim",
+        "answer": "泳げません",
+        "accepted": [
+          "泳げません",
+          "およげません",
+          "泳げない",
+          "およげない"
+        ],
+        "source": "Genki II Workbook · 2nd edition · PDF p. 13"
+      },
+      {
+        "category": "typed",
+        "prompt": "Complete with the affirmative or negative potential form.",
+        "context": "いろいろなことに興味があるので、専攻が（　）。\nVerb: decide",
+        "answer": "決められません",
+        "accepted": [
+          "決められません",
+          "きめられません",
+          "決められない",
+          "きめられない"
+        ],
+        "source": "Genki II Workbook · 2nd edition · PDF p. 13"
+      },
+      {
+        "category": "typed",
+        "prompt": "Complete with the affirmative or negative potential form.",
+        "context": "かぜをひいているので、あした学校に（　）。\nVerb: go",
+        "answer": "行けません",
+        "accepted": [
+          "行けません",
+          "いけません",
+          "行けない",
+          "いけない"
+        ],
+        "source": "Genki II Workbook · 2nd edition · PDF p. 13"
+      },
+      {
+        "category": "typed",
+        "prompt": "Complete with the affirmative or negative potential form.",
+        "context": "おなかがすいているので、たくさん（　）。\nVerb: eat",
+        "answer": "食べられます",
+        "accepted": [
+          "食べられます",
+          "たべられます",
+          "食べられる",
+          "たべられる"
+        ],
+        "source": "Genki II Workbook · 2nd edition · PDF p. 13"
+      },
+      {
+        "category": "typed",
+        "prompt": "Complete with the affirmative or negative potential form.",
+        "context": "宿題がたくさんあるので、今日は（　）。\nVerb: go out",
+        "answer": "出かけられません",
+        "accepted": [
+          "出かけられません",
+          "でかけられません",
+          "出かけられない",
+          "でかけられない"
+        ],
+        "source": "Genki II Workbook · 2nd edition · PDF p. 13"
+      }
+    ]
+  },
+  {
+    "sourceId": "minna-3",
+    "source": "Minna no Nihongo Intermediate I · Standard Problems",
+    "level": "N3",
+    "id": "1",
+    "title": "Lesson 1 · Requests and vocabulary",
+    "description": "Digitized workbook questions checked against the answer key",
+    "supplied": 21,
+    "questions": [
+      {
+        "category": "typed",
+        "prompt": "Make a polite request that fits the situation.",
+        "context": "荷物を4階まで運ばなければならない。\nこの荷物を（　）いただけないでしょうか。",
+        "answer": "4階まで運んで",
+        "accepted": [
+          "4階まで運んで",
+          "4かいまではこんで",
+          "よんかいまではこんで"
+        ],
+        "source": "Minna no Nihongo Intermediate I · Standard Problems · PDF p. 5"
+      },
+      {
+        "category": "typed",
+        "prompt": "Make a polite request that fits the situation.",
+        "context": "説明が複雑で、わかりにくい。\nすみませんが、（　）いただけないでしょうか。",
+        "answer": "簡単に説明して",
+        "accepted": [
+          "簡単に説明して",
+          "かんたんにせつめいして",
+          "もっと簡単に説明して",
+          "もっとかんたんにせつめいして"
+        ],
+        "source": "Minna no Nihongo Intermediate I · Standard Problems · PDF p. 5"
+      },
+      {
+        "category": "typed",
+        "prompt": "Make a polite request that fits the situation.",
+        "context": "一人で病院へ行けない。\nすみませんが、（　）いただけないでしょうか。",
+        "answer": "病院へ連れて行って",
+        "accepted": [
+          "病院へ連れて行って",
+          "びょういんへつれていって",
+          "病院に連れて行って",
+          "びょういんにつれていって"
+        ],
+        "source": "Minna no Nihongo Intermediate I · Standard Problems · PDF p. 5"
+      },
+      {
+        "category": "typed",
+        "prompt": "Name what the sentence describes.",
+        "context": "お金を入れると、品物が出てくる機械を（　）と言います。",
+        "answer": "自動販売機",
+        "accepted": [
+          "自動販売機",
+          "じどうはんばいき"
+        ],
+        "source": "Minna no Nihongo Intermediate I · Standard Problems · PDF p. 6"
+      },
+      {
+        "category": "typed",
+        "prompt": "Name what the sentence describes.",
+        "context": "正月に食べる伝統的な料理を日本では（　）と言います。",
+        "answer": "おせち料理",
+        "accepted": [
+          "おせち料理",
+          "おせちりょうり",
+          "おせち"
+        ],
+        "source": "Minna no Nihongo Intermediate I · Standard Problems · PDF p. 6"
+      },
+      {
+        "category": "typed",
+        "prompt": "Use the verb and 〜ても to complete the sentence.",
+        "context": "おばあさんは（　）「おいしい、おいしい」と言います。\nVerb: 食べます",
+        "answer": "何を食べても",
+        "accepted": [
+          "何を食べても",
+          "なにをたべても"
+        ],
+        "source": "Minna no Nihongo Intermediate I · Standard Problems · PDF p. 6"
+      },
+      {
+        "category": "typed",
+        "prompt": "Use the verb and 〜ても to complete the sentence.",
+        "context": "この問題の答えは（　）「わからない」と言われました。\nVerb: 聞きます",
+        "answer": "だれに聞いても",
+        "accepted": [
+          "だれに聞いても",
+          "誰に聞いても",
+          "だれにきいても"
+        ],
+        "source": "Minna no Nihongo Intermediate I · Standard Problems · PDF p. 6"
+      },
+      {
+        "category": "typed",
+        "prompt": "Use the verb and 〜ても to complete the sentence.",
+        "context": "この喫茶店は（　）込んでいます。\nVerb: 入ります",
+        "answer": "いつ入っても",
+        "accepted": [
+          "いつ入っても",
+          "いつはいっても"
+        ],
+        "source": "Minna no Nihongo Intermediate I · Standard Problems · PDF p. 6"
+      },
+      {
+        "category": "typed",
+        "prompt": "Use the verb and 〜ても to complete the sentence.",
+        "context": "日本ではたばこは（　）同じ値段です。\nVerb: 買います",
+        "answer": "どこで買っても",
+        "accepted": [
+          "どこで買っても",
+          "どこでかっても"
+        ],
+        "source": "Minna no Nihongo Intermediate I · Standard Problems · PDF p. 6"
+      },
+      {
+        "category": "typed",
+        "prompt": "Fill in the particle.",
+        "context": "どんな人（　）も欠点はある。",
+        "answer": "に",
+        "accepted": [
+          "に"
+        ],
+        "source": "Minna no Nihongo Intermediate I · Standard Problems · PDF p. 6"
+      },
+      {
+        "category": "typed",
+        "prompt": "Fill in the particle.",
+        "context": "あの京都のお祭り（　）何と言いますか。",
+        "answer": "を",
+        "accepted": [
+          "を"
+        ],
+        "source": "Minna no Nihongo Intermediate I · Standard Problems · PDF p. 6"
+      },
+      {
+        "category": "typed",
+        "prompt": "Fill in the particle.",
+        "context": "あの京都のお祭りを何（　）言いますか。",
+        "answer": "と",
+        "accepted": [
+          "と"
+        ],
+        "source": "Minna no Nihongo Intermediate I · Standard Problems · PDF p. 6"
+      },
+      {
+        "category": "typed",
+        "prompt": "Fill the blank with the appropriate form.",
+        "context": "そのシャツの色、あなたにはあまり（　）ないと思います。\nWord: 似合う",
+        "answer": "似合わ",
+        "accepted": [
+          "似合わ",
+          "にあわ"
+        ],
+        "source": "Minna no Nihongo Intermediate I · Standard Problems · PDF p. 6"
+      },
+      {
+        "category": "typed",
+        "prompt": "Fill the blank with the appropriate form.",
+        "context": "弟は医者になることを（　）一生懸命勉強を続けている。\nWord: 目指す",
+        "answer": "目指して",
+        "accepted": [
+          "目指して",
+          "めざして"
+        ],
+        "source": "Minna no Nihongo Intermediate I · Standard Problems · PDF p. 6"
+      },
+      {
+        "category": "typed",
+        "prompt": "Fill the blank with the appropriate form.",
+        "context": "声が小さいですね。もっと大きな声で（　）歌いましょう。\nWord: 明るい",
+        "answer": "明るく",
+        "accepted": [
+          "明るく",
+          "あかるく"
+        ],
+        "source": "Minna no Nihongo Intermediate I · Standard Problems · PDF p. 6"
+      },
+      {
+        "category": "typed",
+        "prompt": "Fill the blank with the appropriate form.",
+        "context": "ごみ箱のごみが（　）なっているから、捨ててください。\nWord: いっぱい",
+        "answer": "いっぱいに",
+        "accepted": [
+          "いっぱいに",
+          "一杯に"
+        ],
+        "source": "Minna no Nihongo Intermediate I · Standard Problems · PDF p. 6"
+      },
+      {
+        "category": "typed",
+        "prompt": "Fill the blank with the appropriate form.",
+        "context": "あの（　）家は、大きい会社の社長の家だそうですよ。\nWord: 立派",
+        "answer": "立派な",
+        "accepted": [
+          "立派な",
+          "りっぱな"
+        ],
+        "source": "Minna no Nihongo Intermediate I · Standard Problems · PDF p. 6"
+      },
+      {
+        "category": "typed",
+        "prompt": "Fill the blank with the appropriate form.",
+        "context": "姉はいつもわたしに「きちんと片づけて」と、（　）母親のように言う。\nWord: まるで",
+        "answer": "まるで",
+        "accepted": [
+          "まるで"
+        ],
+        "source": "Minna no Nihongo Intermediate I · Standard Problems · PDF p. 6"
+      },
+      {
+        "category": "typed",
+        "prompt": "Fill the blank with the appropriate form.",
+        "context": "自分のいいところを知ることも大切だが、（　）を知ることも必要だ。\nWord: 欠点",
+        "answer": "欠点",
+        "accepted": [
+          "欠点",
+          "けってん"
+        ],
+        "source": "Minna no Nihongo Intermediate I · Standard Problems · PDF p. 6"
+      },
+      {
+        "category": "typed",
+        "prompt": "Fill the blank with the appropriate form.",
+        "context": "連絡が遅くなってすみません。ずっと会議（　）だったので…。\nWord: 中",
+        "answer": "中",
+        "accepted": [
+          "中",
+          "ちゅう"
+        ],
+        "source": "Minna no Nihongo Intermediate I · Standard Problems · PDF p. 6"
+      },
+      {
+        "category": "typed",
+        "prompt": "Fill the blank with the appropriate form.",
+        "context": "すみません、道が込んでいて、着くのは5時（　）になると思います。\nWord: 過ぎ",
+        "answer": "過ぎ",
+        "accepted": [
+          "過ぎ",
+          "すぎ"
+        ],
+        "source": "Minna no Nihongo Intermediate I · Standard Problems · PDF p. 6"
+      }
+    ]
+  }
+]

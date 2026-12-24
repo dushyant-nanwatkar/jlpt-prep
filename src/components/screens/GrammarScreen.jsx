@@ -4,7 +4,9 @@ import {
   Bookmark, BookmarkCheck, LayoutGrid, Sparkles, BookOpen
 } from 'lucide-react';
 import { useData } from '../../context/DataContext';
+import JapaneseInput from '../ui/JapaneseInput';
 import { speakJapanese } from '../../utils/tts';
+import { InspectText } from '../kanji/KanjiGuide';
 
 const LEVELS = ['All', 'N5', 'N4', 'N3', 'N2', 'N1'];
 const LEVEL_COLORS = {
@@ -195,23 +197,24 @@ export default function GrammarScreen() {
         <div className="flex-shrink-0 pb-4 mb-5 border-b border-white/[0.08]">
           <div className="flex flex-wrap xl:flex-nowrap items-center gap-3 mb-3">
             {/* Search */}
-            <div className="relative flex-1 min-w-[220px]">
-              <Search size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-white/40" />
-              <input
+            <div className="flex-1 min-w-[220px]">
+              <JapaneseInput
+                japanese={false}
                 value={query}
-                onChange={e => setQuery(e.target.value)}
+                onValueChange={setQuery}
                 placeholder="Search grammar patterns, readings, meanings, or examples…"
                 className="w-full rounded-xl bg-white/[0.05] focus:bg-white/[0.08] text-white text-sm placeholder-white/35 outline-none pl-10 pr-10 py-2.5 transition-colors"
+                leading={<Search size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-white/40" />}
+                trailing={query && (
+                  <button
+                    onClick={() => setQuery('')}
+                    className="absolute right-2.5 top-1/2 -translate-y-1/2 icon-btn w-7 h-7 text-white/40 hover:text-white"
+                    aria-label="Clear search"
+                  >
+                    <X size={15} />
+                  </button>
+                )}
               />
-              {query && (
-                <button
-                  onClick={() => setQuery('')}
-                  className="absolute right-2.5 top-1/2 -translate-y-1/2 icon-btn w-7 h-7 text-white/40 hover:text-white"
-                  aria-label="Clear search"
-                >
-                  <X size={15} />
-                </button>
-              )}
             </div>
 
             {/* Level Pills */}
@@ -452,6 +455,13 @@ export default function GrammarScreen() {
                               {translation}
                             </p>
                           )}
+                          <div className="mt-1.5">
+                            <InspectText
+                              text={sentence}
+                              speak={(text) => speakJapanese(text, settings?.speechRate || 1.0)}
+                              className="-ml-2"
+                            />
+                          </div>
                         </div>
                       </div>
                     );

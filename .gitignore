@@ -51,6 +51,8 @@ Thumbs.db
 exported_csv_data/
 jlpt_learning_app/
 /jlpt-prep/
+/JLPT/
+Kanji-Web-Handoff/
 
 # Android build artifacts (if nested)
 .gradle/

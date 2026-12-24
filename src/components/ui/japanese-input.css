@@ -1,0 +1,59 @@
+.kana-input { display: block; flex: 1; min-width: 0; }
+.kana-field { display: block; position: relative; }
+.kana-slot {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 170ms ease 60ms;
+}
+.kana-slot[data-open="true"] {
+  grid-template-rows: 1fr;
+  transition: grid-template-rows 240ms cubic-bezier(.2, .8, .3, 1);
+}
+.kana-clip { display: block; min-height: 0; overflow: hidden; }
+.kana-bar {
+  display: block;
+  margin-bottom: 6px;
+  padding: 5px 7px;
+  color: #f2f6ff;
+  background: #182335;
+  border: 1px solid #476184;
+  border-radius: 13px;
+  box-shadow: inset 0 1px 0 #ffffff12;
+  font-size: .8rem;
+  opacity: 0;
+  transform-origin: center bottom;
+  transition: opacity 130ms ease;
+}
+.kana-slot[data-open="true"] .kana-bar {
+  opacity: 1;
+  animation: kana-expand 270ms ease-out;
+}
+
+@keyframes kana-expand {
+  0% { opacity: 0; transform: scale(.98, .76); }
+  64% { opacity: 1; transform: scale(1); }
+  83% { transform: scale(.998, .97); }
+  100% { transform: scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kana-slot, .kana-slot[data-open="true"], .kana-bar { transition: none; }
+  .kana-slot[data-open="true"] .kana-bar { animation: none; }
+}
+
+.kana-bar-row { display: flex; align-items: center; gap: 6px; min-height: 34px; }
+.kana-toggle {
+  flex: 0 0 40px;
+  min-height: 34px;
+  border-radius: 8px;
+  background: #283b54;
+  color: #e0ecff;
+  font-weight: 700;
+}
+.kana-toggle[aria-pressed="true"] { background: #9ecafe; color: #112338; }
+.kana-idle { padding-inline: 5px; }
+.kana-candidates { display: flex; gap: 3px; flex: 1; min-width: 0; overflow-x: auto; scrollbar-width: thin; }
+.kana-candidates button { flex-shrink: 0; padding: 5px 11px; border-radius: 8px; min-height: 34px; font-size: .98rem; }
+.kana-candidates button:hover, .kana-candidates [aria-selected="true"] { background: #344d6d; color: #fff; }
+.kana-candidates [aria-selected="true"] { box-shadow: inset 0 -2px #a8d1ff; }
+.kana-hint { display: block; padding: 3px 0 0 5px; color: #b8c9df; font-size: .67rem; }

@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { lazy, Suspense, useEffect, useState } from 'react';
 import { Maximize2, Minimize2 } from 'lucide-react';
 import { DataProvider, useData } from './context/DataContext';
 import Navbar from './components/layout/Navbar';
@@ -16,7 +16,9 @@ import CurriculumScreen from './components/screens/CurriculumScreen';
 import TodayScreen from './components/screens/TodayScreen';
 import './studio.css';
 
-const routes=['home','study','vocabulary','grammar','curriculum','tests','results','settings'];
+const BookPracticeScreen = lazy(() => import('./components/screens/BookPracticeScreen'));
+const ReadingScreen = lazy(() => import('./components/screens/ReadingScreen'));
+const routes=['home','study','vocabulary','grammar','curriculum','reading','tests','results','settings'];
 const getRoute=()=>{const raw=window.location.hash.slice(1).replace(/^learn(?=\/|$)/,'curriculum');return routes.includes(raw.split('/')[0])?raw:'home'};
 
 function MainAppContent() {
@@ -76,7 +78,7 @@ function MainAppContent() {
       {/* Main Content Area (offset by sidebar on desktop when visible) */}
       <div className={`studio-frame flex-1 flex flex-col min-h-screen transition-[padding] duration-300 ease-in-out ${sidebarCollapsed||focusMode ? 'lg:pl-0' : 'lg:pl-[280px]'}`}>
         {/* Top App Bar */}
-        {focusMode?<header className="focus-commandbar"><div className="focus-brand"><span>語</span><b>Nihongo</b></div><select aria-label="Navigate study workspace" value={activeRoute} onChange={e=>handleNavigate(e.target.value)}>{[['home','Today'],['curriculum','Learning Path'],['study','Flashcards'],['vocabulary','Vocabulary'],['grammar','Grammar'],['tests','Practice tests'],['results','Analytics'],['settings','Settings']].map(([id,label])=><option value={id} key={id}>{label}</option>)}</select><span className="focus-command-spacer"/><button className="focus-command-button" onClick={()=>setFocusMode(false)} title="Restore menus (F8)"><Minimize2 size={14}/> Restore menus <kbd>F8</kbd></button></header>:<Navbar activeRoute={activeRoute} onNavigate={handleNavigate} onFocus={()=>setFocusMode(true)} />}
+        {focusMode?<header className="focus-commandbar"><div className="focus-brand"><span>語</span><b>Nihongo</b></div><select aria-label="Navigate study workspace" value={activeRoute} onChange={e=>handleNavigate(e.target.value)}>{[['home','Today'],['curriculum','Learning Path'],['study','Flashcards'],['vocabulary','Vocabulary'],['grammar','Grammar'],['reading','Reading'],['tests','Practice tests'],['results','Analytics'],['settings','Settings']].map(([id,label])=><option value={id} key={id}>{label}</option>)}</select><span className="focus-command-spacer"/><button className="focus-command-button" onClick={()=>setFocusMode(false)} title="Restore menus (F8)"><Minimize2 size={14}/> Restore menus <kbd>F8</kbd></button></header>:<Navbar activeRoute={activeRoute} onNavigate={handleNavigate} onFocus={()=>setFocusMode(true)} />}
 
         {/* Page Container */}
         <main key={activeRoute} data-route={activeRoute} className={`studio-main flex-1 w-full ${
@@ -90,8 +92,15 @@ function MainAppContent() {
           {activeRoute === 'study' && <StudyScreen onNavigate={handleNavigate} />}
           {activeRoute === 'vocabulary' && <VocabularyScreen onNavigate={handleNavigate} />}
           {activeRoute === 'grammar' && <GrammarScreen onNavigate={handleNavigate} />}
+          {activeRoute === 'reading' && <Suspense fallback={<p role="status">Loading readings…</p>}>
+            <ReadingScreen slug={section} onNavigate={handleNavigate} />
+          </Suspense>}
           {activeRoute === 'curriculum' && <CurriculumScreen key={section||'lessons'} initialTab={section||'lessons'} onNavigate={handleNavigate} focusMode={focusMode} />}
-          {activeRoute === 'tests' && <TestsScreen onNavigate={handleNavigate} />}
+          {activeRoute === 'tests' && (section === 'books'
+            ? <Suspense fallback={<p role="status">Loading the textbook library…</p>}>
+                <BookPracticeScreen route={route.split('/')} onNavigate={handleNavigate} />
+              </Suspense>
+            : <TestsScreen onNavigate={handleNavigate} />)}
           {activeRoute === 'results' && <ResultsScreen onNavigate={handleNavigate} />}
           {activeRoute === 'settings' && <SettingsScreen onNavigate={handleNavigate} />}
         </main>

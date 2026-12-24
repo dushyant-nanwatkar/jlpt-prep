@@ -23,24 +23,28 @@ function initVoices() {
 
 initVoices();
 
-export function speakJapanese(text, rate = 1.0) {
-  if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
-  if (!text) return;
+export function speakJapanese(text, rate = 1.0, { requireJapaneseVoice = false, onError } = {}) {
+  if (typeof window === 'undefined' || !('speechSynthesis' in window) || !text) return false;
 
   try {
+    const voice = japaneseVoice || window.speechSynthesis.getVoices().find(item => /^ja\b/i.test(item.lang));
+    if (requireJapaneseVoice && !voice) return false;
     window.speechSynthesis.cancel(); // Stop any pending utterance
     const cleanText = text.replace(/[\(\)\[\]\{\}「」『』]/g, '').trim();
     const utterance = new SpeechSynthesisUtterance(cleanText);
     utterance.lang = 'ja-JP';
     utterance.rate = Math.max(0.5, Math.min(2.0, rate));
 
-    if (japaneseVoice) {
-      utterance.voice = japaneseVoice;
-    }
+    if (voice) utterance.voice = voice;
+    if (onError) utterance.onerror = event => {
+      if (!['canceled', 'interrupted'].includes(event.error)) onError(event);
+    };
 
     window.speechSynthesis.speak(utterance);
+    return true;
   } catch (err) {
     console.warn('TTS playback error:', err);
+    return false;
   }
 }
 

@@ -8,6 +8,7 @@ import { useData } from '../../context/DataContext';
 import { buildStudyDeck } from '../../utils/srsEngine';
 import { speakJapanese } from '../../utils/tts';
 import {WordForms,WordExamples,categoryOf,categories,categoryNames} from './VocabDetails';
+import KanjiGuide from '../kanji/KanjiGuide';
 
 const STORAGE_KEY_SHORTCUTS = 'nihongo_anki_keymap_v1';
 
@@ -361,7 +362,6 @@ export default function StudyScreen({ onNavigate }) {
   const srsBadgeClass = !srsInfo || srsInfo.learningState === 'NEW' ? 'srs-new' : srsInfo.learningState === 'LEARNING' ? 'srs-learning' : srsInfo.learningState === 'MASTERED' ? 'srs-mastered' : 'srs-review';
   const srsBadgeLabel = !srsInfo || srsInfo.learningState === 'NEW' ? 'New' : srsInfo.learningState === 'LEARNING' ? 'Learning' : srsInfo.learningState === 'MASTERED' ? 'Mastered' : 'Review';
 
-  const radicals = card.subKanjis || card.radicals || [];
   const relatedWords = card.relatedWords || [];
 
   return (
@@ -522,39 +522,18 @@ export default function StudyScreen({ onNavigate }) {
                   </div>
                 </div>
 
-                {/* Right Column (7 of 12 cols): Radicals, Mnemonic, Compounds */}
+                {/* Right Column (7 of 12 cols): Kanji Guide, Usage Examples, Forms, Related Words */}
                 <div className="lg:col-span-7 flex flex-col space-y-2.5 h-full min-h-0 overflow-y-auto overscroll-contain pr-2" onClick={e=>e.stopPropagation()} onKeyDown={e=>{if(e.key==='Enter'||e.key===' ')e.stopPropagation()}} data-detail="true">
+                  <KanjiGuide
+                    key={card.id}
+                    word={kanjiFace}
+                    reading={furiganaReading}
+                    speak={(text) => speakJapanese(text, settings?.speechRate || 1.0)}
+                  />
                   <div className="rounded-xl border border-white/10 p-3"><div className="section-label mb-2">Usage examples</div><WordExamples word={card} rate={settings?.speechRate}/></div>
                   {card.conjugation&&<div className="rounded-xl border border-white/10 p-3"><WordForms word={card} rate={settings?.speechRate}/></div>}
-                  {/* 1. Radical Breakdown */}
-                  {radicals.length > 0 && (
-                    <div className="p-3 rounded-2xl bg-white/[0.04] border border-white/10">
-                      <div className="section-label mb-1.5 text-primary/80">Kanji Radical Breakdown</div>
-                      <div className="flex flex-wrap gap-1.5">
-                        {radicals.map((r, i) => (
-                          <div
-                            key={i}
-                            className="flex items-center gap-1.5 px-3 py-1 rounded-xl text-xs bg-primary/10 border border-primary/25 text-[#D1E4FF]"
-                          >
-                            <span className="jp font-bold text-sm">{r.kanji}</span>
-                            <span className="text-white/65 text-[11px]">({r.meaning})</span>
-                          </div>
-                        ))}
-                      </div>
-                    </div>
-                  )}
 
-                  {/* 2. Mnemonic / Collective Meaning */}
-                  {card.collectiveMeaning && (
-                    <div className="p-3 rounded-2xl bg-purple-500/[0.06] border border-purple-500/20">
-                      <div className="section-label mb-1 text-tertiary">Mnemonic & Composition</div>
-                      <p className="jp text-xs lg:text-[13px] text-white/85 leading-relaxed">
-                        {card.collectiveMeaning}
-                      </p>
-                    </div>
-                  )}
-
-                  {/* 3. Related Compound Words */}
+                  {/* Related Compound Words */}
                   {relatedWords.length > 0 && (
                     <div className="p-3 rounded-2xl bg-white/[0.03] border border-white/10">
                       <div className="section-label mb-1.5 text-white/50">Related Compound Words</div>
@@ -569,9 +548,6 @@ export default function StudyScreen({ onNavigate }) {
                               {rw.reading && <span className="jp text-[10px] text-primary truncate">{rw.reading}</span>}
                             </div>
                             <div className="text-[11px] text-white/60 truncate mt-0.5">{rw.meaning}</div>
-                            {rw.breakdown && (
-                              <div className="text-[9px] text-white/40 truncate font-mono mt-0.5">{rw.breakdown}</div>
-                            )}
                           </div>
                         ))}
                       </div>

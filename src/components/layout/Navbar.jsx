@@ -1,7 +1,7 @@
 import React from 'react';
 import {
   Menu, SlidersHorizontal, PanelLeftClose, PanelLeftOpen,
-  Home, GraduationCap, BookOpen, Layers, CheckSquare, Maximize2
+  Home, GraduationCap, BookOpen, BookOpenText, Layers, CheckSquare, Maximize2
 } from 'lucide-react';
 import { useData } from '../../context/DataContext';
 
@@ -11,7 +11,8 @@ const PAGE_TITLES = {
   study: { title: 'Anki Studio', sub: 'Spaced repetition flashcards' },
   vocabulary: { title: 'Vocabulary', sub: '3,521 words with radical breakdown' },
   grammar: { title: 'Grammar', sub: 'Grammar patterns and natural examples' },
-  tests: { title: 'Practice Tests', sub: 'JLPT multiple-choice quizzes' },
+  reading: { title: 'Reading', sub: 'Japanese passages and conversations' },
+  tests: { title: 'Practice Tests', sub: 'JLPT practice by level and skill' },
   results: { title: 'Analytics', sub: 'Test history & performance' },
   settings: { title: 'Settings', sub: 'Preferences & data management' },
 };
@@ -22,6 +23,7 @@ const TOP_NAV_ITEMS = [
   { id: 'study',      label: 'Study',   icon: GraduationCap, badge: 'due' },
   { id: 'vocabulary', label: 'Vocab',   icon: BookOpen },
   { id: 'grammar',    label: 'Grammar', icon: Layers },
+  { id: 'reading',    label: 'Reading', icon: BookOpenText },
   { id: 'tests',      label: 'Tests',   icon: CheckSquare },
 ];
 

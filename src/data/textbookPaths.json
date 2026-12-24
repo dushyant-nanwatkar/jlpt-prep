@@ -1,0 +1,492 @@
+[
+  {
+    "id": "genki-1",
+    "title": "Genki I · Textbook",
+    "level": "N5",
+    "method": [
+      "Start with the lesson dialogue and vocabulary, then review its grammar patterns.",
+      "Practise speaking the patterns aloud before starting the chapter quiz.",
+      "Revisit the readings and spelling of words you missed during answer review."
+    ],
+    "units": [
+      {
+        "id": "1",
+        "title": "Lesson 1 · New Friends"
+      },
+      {
+        "id": "2",
+        "title": "Lesson 2 · Shopping"
+      },
+      {
+        "id": "3",
+        "title": "Lesson 3 · Making a Date"
+      },
+      {
+        "id": "4",
+        "title": "Lesson 4 · The First Date"
+      },
+      {
+        "id": "5",
+        "title": "Lesson 5 · A Trip to Okinawa"
+      },
+      {
+        "id": "6",
+        "title": "Lesson 6 · A Day in Robert's Life"
+      },
+      {
+        "id": "7",
+        "title": "Lesson 7 · Family Picture"
+      },
+      {
+        "id": "8",
+        "title": "Lesson 8 · Barbecue"
+      },
+      {
+        "id": "9",
+        "title": "Lesson 9 · Kabuki"
+      },
+      {
+        "id": "10",
+        "title": "Lesson 10 · Winter Vacation Plans"
+      },
+      {
+        "id": "11",
+        "title": "Lesson 11 · After the Vacation"
+      },
+      {
+        "id": "12",
+        "title": "Lesson 12 · Feeling Ill"
+      }
+    ]
+  },
+  {
+    "id": "genki-2",
+    "title": "Genki II · Textbook",
+    "level": "N4",
+    "method": [
+      "Start with the lesson dialogue and vocabulary, then review its grammar patterns.",
+      "Practise speaking the patterns aloud before starting the chapter quiz.",
+      "Revisit the readings and spelling of words you missed during answer review."
+    ],
+    "units": [
+      {
+        "id": "13",
+        "title": "Lesson 13 · Looking for a Part-time Job"
+      },
+      {
+        "id": "14",
+        "title": "Lesson 14 · Valentine's Day"
+      },
+      {
+        "id": "15",
+        "title": "Lesson 15 · A Trip to Nagano"
+      },
+      {
+        "id": "16",
+        "title": "Lesson 16 · Lost and Found"
+      },
+      {
+        "id": "17",
+        "title": "Lesson 17 · Grumble and Gossip"
+      },
+      {
+        "id": "18",
+        "title": "Lesson 18 · John's Part-time Job"
+      },
+      {
+        "id": "19",
+        "title": "Lesson 19 · Meeting the Boss"
+      },
+      {
+        "id": "20",
+        "title": "Lesson 20 · Mary's Shopping"
+      },
+      {
+        "id": "21",
+        "title": "Lesson 21 · Burglar"
+      },
+      {
+        "id": "22",
+        "title": "Lesson 22 · Education in Japan"
+      },
+      {
+        "id": "23",
+        "title": "Lesson 23 · Good-bye"
+      }
+    ]
+  },
+  {
+    "id": "minna-1",
+    "title": "Minna no Nihongo Elementary I",
+    "level": "N5",
+    "method": [
+      "Review the vocabulary, model sentences, and example dialogue for the chapter.",
+      "Follow the order of the book’s drills. Check the form, practise making sentences, then use the pattern in a conversation.",
+      "Take the chapter quiz from memory and review your missed patterns."
+    ],
+    "units": [
+      {
+        "id": "1",
+        "title": "Lesson 1 · Introductions and the copula"
+      },
+      {
+        "id": "2",
+        "title": "Lesson 2 · Pointing to objects"
+      },
+      {
+        "id": "3",
+        "title": "Lesson 3 · Places and prices"
+      },
+      {
+        "id": "4",
+        "title": "Lesson 4 · Time and verb tenses"
+      },
+      {
+        "id": "5",
+        "title": "Lesson 5 · Travel and transport"
+      },
+      {
+        "id": "6",
+        "title": "Lesson 6 · Daily activities and invitations"
+      },
+      {
+        "id": "7",
+        "title": "Lesson 7 · Tools and giving"
+      },
+      {
+        "id": "8",
+        "title": "Lesson 8 · Adjectives"
+      },
+      {
+        "id": "9",
+        "title": "Lesson 9 · Likes and abilities"
+      },
+      {
+        "id": "10",
+        "title": "Lesson 10 · Existence and location"
+      },
+      {
+        "id": "11",
+        "title": "Lesson 11 · Counters and amounts"
+      },
+      {
+        "id": "12",
+        "title": "Lesson 12 · Past descriptions and comparisons"
+      },
+      {
+        "id": "13",
+        "title": "Lesson 13 · Wants and purposes"
+      },
+      {
+        "id": "14",
+        "title": "Lesson 14 · Requests and actions in progress"
+      },
+      {
+        "id": "15",
+        "title": "Lesson 15 · Permission and states"
+      },
+      {
+        "id": "16",
+        "title": "Lesson 16 · Linking actions and descriptions"
+      },
+      {
+        "id": "17",
+        "title": "Lesson 17 · Negative requests and obligations"
+      },
+      {
+        "id": "18",
+        "title": "Lesson 18 · Dictionary form and abilities"
+      },
+      {
+        "id": "19",
+        "title": "Lesson 19 · Experiences and changes"
+      },
+      {
+        "id": "20",
+        "title": "Lesson 20 · Plain forms"
+      },
+      {
+        "id": "21",
+        "title": "Lesson 21 · Thoughts and quotations"
+      },
+      {
+        "id": "22",
+        "title": "Lesson 22 · Modifying nouns"
+      },
+      {
+        "id": "23",
+        "title": "Lesson 23 · Time and predictable conditions"
+      },
+      {
+        "id": "24",
+        "title": "Lesson 24 · Giving, receiving and favors"
+      },
+      {
+        "id": "25",
+        "title": "Lesson 25 · Conditions and concessions"
+      }
+    ]
+  },
+  {
+    "id": "minna-2",
+    "title": "Minna no Nihongo Elementary II · 2nd edition",
+    "level": "N4",
+    "method": [
+      "Review the vocabulary, model sentences, and example dialogue for the chapter.",
+      "Follow the order of the book’s drills. Check the form, practise making sentences, then use the pattern in a conversation.",
+      "Take the chapter quiz from memory and review your missed patterns."
+    ],
+    "units": [
+      {
+        "id": "26",
+        "title": "Lesson 26 · Explanations and requests"
+      },
+      {
+        "id": "27",
+        "title": "Lesson 27 · Potential forms"
+      },
+      {
+        "id": "28",
+        "title": "Lesson 28 · Simultaneous actions and reasons"
+      },
+      {
+        "id": "29",
+        "title": "Lesson 29 · Results and completion"
+      },
+      {
+        "id": "30",
+        "title": "Lesson 30 · Preparation and resulting states"
+      },
+      {
+        "id": "31",
+        "title": "Lesson 31 · Intentions and plans"
+      },
+      {
+        "id": "32",
+        "title": "Lesson 32 · Advice and predictions"
+      },
+      {
+        "id": "33",
+        "title": "Lesson 33 · Commands and signs"
+      },
+      {
+        "id": "34",
+        "title": "Lesson 34 · Methods, sequence and alternatives"
+      },
+      {
+        "id": "35",
+        "title": "Lesson 35 · Conditional forms"
+      },
+      {
+        "id": "36",
+        "title": "Lesson 36 · Goals and change"
+      },
+      {
+        "id": "37",
+        "title": "Lesson 37 · Passive sentences"
+      },
+      {
+        "id": "38",
+        "title": "Lesson 38 · Nominalizing with の"
+      },
+      {
+        "id": "39",
+        "title": "Lesson 39 · Causes and reasons"
+      },
+      {
+        "id": "40",
+        "title": "Lesson 40 · Embedded questions and trying"
+      },
+      {
+        "id": "41",
+        "title": "Lesson 41 · Giving and receiving favors"
+      },
+      {
+        "id": "42",
+        "title": "Lesson 42 · Purpose and use"
+      },
+      {
+        "id": "43",
+        "title": "Lesson 43 · Appearance and direction"
+      },
+      {
+        "id": "44",
+        "title": "Lesson 44 · Excess, ease and difficulty"
+      },
+      {
+        "id": "45",
+        "title": "Lesson 45 · Cases and contrast"
+      },
+      {
+        "id": "46",
+        "title": "Lesson 46 · Timing and expectations"
+      },
+      {
+        "id": "47",
+        "title": "Lesson 47 · Reports and impressions"
+      },
+      {
+        "id": "48",
+        "title": "Lesson 48 · Causative forms"
+      },
+      {
+        "id": "49",
+        "title": "Lesson 49 · Respectful language"
+      },
+      {
+        "id": "50",
+        "title": "Lesson 50 · Humble language"
+      }
+    ]
+  },
+  {
+    "id": "minna-3",
+    "title": "Minna no Nihongo Intermediate I",
+    "level": "N3",
+    "method": [
+      "Study the grammar patterns first, then practise using them in speech.",
+      "Work through the chapters in order, then use each chapter quiz to practise reading and writing.",
+      "Compare your responses with the answer review and retry the missed patterns."
+    ],
+    "units": [
+      {
+        "id": "1",
+        "title": "Lesson 1 · Requests and clarifying reference"
+      },
+      {
+        "id": "2",
+        "title": "Lesson 2 · Clarifying words and instructions"
+      },
+      {
+        "id": "3",
+        "title": "Lesson 3 · Apologies and changes of plan"
+      },
+      {
+        "id": "4",
+        "title": "Lesson 4 · Messages and informal speech"
+      },
+      {
+        "id": "5",
+        "title": "Lesson 5 · Directions and viewpoints"
+      },
+      {
+        "id": "6",
+        "title": "Lesson 6 · Permission and intentions"
+      },
+      {
+        "id": "7",
+        "title": "Lesson 7 · Invitations and polite refusals"
+      },
+      {
+        "id": "8",
+        "title": "Lesson 8 · Describing people and things"
+      },
+      {
+        "id": "9",
+        "title": "Lesson 9 · Comparing and shopping"
+      },
+      {
+        "id": "10",
+        "title": "Lesson 10 · Responding to misunderstandings"
+      },
+      {
+        "id": "11",
+        "title": "Lesson 11 · Making suggestions"
+      },
+      {
+        "id": "12",
+        "title": "Lesson 12 · Explaining and apologizing"
+      }
+    ]
+  },
+  {
+    "id": "500-mon-n3",
+    "title": "Shin Nihongo 500 Mon N3",
+    "level": "N3",
+    "method": [
+      "Follow the four-week sequence and use the weekly drills to revisit missed kanji, vocabulary, and grammar."
+    ],
+    "units": [
+      {
+        "id": "week-1",
+        "title": "Week 1"
+      },
+      {
+        "id": "week-2",
+        "title": "Week 2"
+      },
+      {
+        "id": "week-3",
+        "title": "Week 3"
+      },
+      {
+        "id": "week-4",
+        "title": "Week 4"
+      }
+    ]
+  },
+  {
+    "id": "nihongo-soumatome-n3-bunpou",
+    "title": "Nihongo Soumatome N3-Bunpou",
+    "level": "N3",
+    "method": [
+      "Study one week’s grammar patterns across six short sessions. Try the week’s practice set on day seven, then review your answers."
+    ],
+    "units": [
+      {
+        "id": "week-1",
+        "title": "Week 1 · Grammar and review"
+      },
+      {
+        "id": "week-2",
+        "title": "Week 2 · Grammar and review"
+      },
+      {
+        "id": "week-3",
+        "title": "Week 3 · Grammar and review"
+      },
+      {
+        "id": "week-4",
+        "title": "Week 4 · Grammar and review"
+      },
+      {
+        "id": "week-5",
+        "title": "Week 5 · Grammar and review"
+      },
+      {
+        "id": "week-6",
+        "title": "Week 6 · Grammar and review"
+      }
+    ]
+  },
+  {
+    "id": "shin-kanzen-master-n3-bunpou",
+    "title": "Shin Kanzen Master N3-Bunpou",
+    "level": "N3",
+    "method": [
+      "Work on grammar in individual sentences first, then sentence order, then grammar across a passage. Take both mock tests after the skills sections."
+    ],
+    "units": [
+      {
+        "id": "sentence-forms",
+        "title": "Part 1 · Grammar in a sentence"
+      },
+      {
+        "id": "sentence-order",
+        "title": "Part 2 · Sentence order"
+      },
+      {
+        "id": "passage-grammar",
+        "title": "Part 3 · Grammar in longer text"
+      },
+      {
+        "id": "mock-1",
+        "title": "Grammar mock test 1"
+      },
+      {
+        "id": "mock-2",
+        "title": "Grammar mock test 2"
+      }
+    ]
+  }
+]
