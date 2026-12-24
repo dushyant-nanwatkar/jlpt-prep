@@ -5,6 +5,7 @@ import {
 } from 'lucide-react';
 import { useData } from '../../context/DataContext';
 import { speakJapanese } from '../../utils/tts';
+import { categoryOf, categories, VocabularyList, WordExamples, WordForms } from './VocabDetails';
 
 const LEVELS = ['All', 'N5', 'N4', 'N3'];
 const SRS_STATES = ['All', 'New', 'Learning', 'Review', 'Mastered'];
@@ -28,9 +29,12 @@ const PAGE_BATCH = 120;
 
 export default function VocabularyScreen() {
   const { vocabList, vocabSrsMap, toggleVocabBookmark, settings } = useData();
+  const [view,setView]=useState(()=>{try{return localStorage.getItem('nihongo_vocab_view')==='list'?'list':'blocks'}catch{return 'blocks'}});
+  useEffect(()=>{try{localStorage.setItem('nihongo_vocab_view',view)}catch{}},[view]);
   const [query, setQuery] = useState('');
   const [levelFilter, setLevelFilter] = useState('All');
   const [srsFilter, setSrsFilter] = useState('All');
+  const [categoryFilter, setCategoryFilter] = useState('All');
   const [expandedId, setExpandedId] = useState(null);
   const [showFilters, setShowFilters] = useState(false);
   const [sortBy, setSortBy] = useState('level');
@@ -53,12 +57,12 @@ export default function VocabularyScreen() {
     const ro = new ResizeObserver(measureCols);
     ro.observe(el);
     return () => ro.disconnect();
-  }, []);
+  }, [view]);
 
   useEffect(() => {
     setDisplayLimit(PAGE_BATCH);
     setExpandedId(null);
-  }, [query, levelFilter, srsFilter, sortBy]);
+  }, [query, levelFilter, srsFilter, sortBy, categoryFilter]);
 
   const filtered = useMemo(() => {
     let list = vocabList;
@@ -71,6 +75,7 @@ export default function VocabularyScreen() {
       );
     }
     if (levelFilter !== 'All') list = list.filter(w => w.level === levelFilter);
+    if (categoryFilter !== 'All') list = list.filter(w => categoryOf(w) === categoryFilter);
     if (srsFilter !== 'All') list = list.filter(w => getSrsState(vocabSrsMap[String(w.id)]) === srsFilter);
 
     if (sortBy === 'level') {
@@ -85,7 +90,7 @@ export default function VocabularyScreen() {
     }
 
     return list;
-  }, [vocabList, query, levelFilter, srsFilter, vocabSrsMap, sortBy]);
+  }, [vocabList, query, levelFilter, srsFilter, vocabSrsMap, sortBy, categoryFilter]);
 
   const toggleExpand = useCallback((id) => {
     const rects = new Map();
@@ -162,7 +167,7 @@ export default function VocabularyScreen() {
   const visibleWords = useMemo(() => filtered.slice(0, displayLimit), [filtered, displayLimit]);
 
   return (
-    <div className="relative min-h-screen pb-14">
+    <div className="vocab-workspace relative min-h-screen pb-14">
       {/* Ambient */}
       <div className="ambient-bg" aria-hidden>
         <div className="ambient-orb" style={{ width: 600, height: 600, top: -120, right: -120, background: '#9ECAFE' }} />
@@ -214,12 +219,12 @@ export default function VocabularyScreen() {
           </div>
 
           <div className="flex items-center gap-2 flex-shrink-0 ml-auto lg:ml-0">
-            <span className="section-label px-2">
+            <div className="vocab-view-toggle" role="group" aria-label="Vocabulary view">{[["blocks","Blocks"],["list","List"]].map(([k,label])=><button key={k} aria-pressed={view===k} className={view===k?"active":""} onClick={()=>{setView(k);setExpandedId(null)}}>{label}</button>)}</div><span className="section-label px-2">
               {filtered.length.toLocaleString()} words
             </span>
-            {(query || levelFilter !== 'All' || srsFilter !== 'All') && (
+            {(query || levelFilter !== 'All' || srsFilter !== 'All' || categoryFilter !== 'All') && (
               <button
-                onClick={() => { setQuery(''); setLevelFilter('All'); setSrsFilter('All'); }}
+                onClick={() => { setQuery(''); setLevelFilter('All'); setSrsFilter('All'); setCategoryFilter('All'); }}
                 className="text-xs text-primary hover:underline flex items-center gap-1 px-2"
               >
                 <X size={12} /> Clear
@@ -236,6 +241,7 @@ export default function VocabularyScreen() {
           </div>
         </div>
 
+        {view==='list'&&<div className="flex flex-wrap items-center gap-1.5 mb-3" role="group" aria-label="List word category">{['All',...categories].map(c=><button key={c} aria-pressed={categoryFilter===c} className={'px-3 py-1 rounded-full text-xs font-semibold '+(categoryFilter===c?'bg-primary text-[#002B4C]':'bg-white/5 text-white/60')} onClick={()=>setCategoryFilter(c)}>{c==='All'?'All types':c}</button>)}</div>}
         {/* Extra filters drawer */}
         {showFilters && (
           <div
@@ -260,8 +266,10 @@ export default function VocabularyScreen() {
                   ))}
                 </div>
               </div>
-              <div>
-                <div className="section-label mb-2">Sort by</div>
+                <div>
+                  <div className="section-label mb-2">Part of speech</div>
+                  <div className="flex flex-wrap gap-1.5 mb-3">{['All',...categories].map(c=><button key={c} onClick={()=>setCategoryFilter(c)} className={'px-3 py-1 rounded-full text-xs font-semibold '+(categoryFilter===c?'bg-primary text-[#002B4C]':'bg-white/5 text-white/60')}>{c}</button>)}</div>
+                  <div className="section-label mb-2">Sort by</div>
                 <div className="flex flex-wrap gap-1.5">
                   {[['level', 'Level'], ['mastery', 'Mastery']].map(([val, txt]) => (
                     <button
@@ -282,9 +290,9 @@ export default function VocabularyScreen() {
         )}
 
         {/* ── RESPONSIVE BENTO CARD GRID (3x2 EXPANSION + DENSE REFLOW) ── */}
-        <div
+        <div className="vocab-scroll">{view==='list'?<VocabularyList words={visibleWords} srsMap={vocabSrsMap} onBookmark={toggleVocabBookmark} rate={settings?.speechRate}/>:<div
           ref={gridRef}
-          className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-6 gap-3 grid-flow-dense md:auto-rows-[minmax(148px,auto)]"
+          className="vocab-grid grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-6 gap-3 grid-flow-dense md:auto-rows-[minmax(148px,auto)]"
         >
           {visibleWords.map((word, idx) => {
             const isExpanded = expandedId === word.id;
@@ -532,6 +540,13 @@ export default function VocabularyScreen() {
                       </div>
                     )}
 
+                    {word.conjugation && (
+                      <div className="p-3 rounded-2xl border border-white/10">
+                        <div className="section-label mb-2 text-white/50">Conjugation · {word.sourceKey}</div>
+                        <WordForms word={word} rate={settings?.speechRate} />
+                      </div>
+                    )}
+                    <div className="p-3 rounded-xl border border-white/10"><div className="section-label mb-2">Usage examples</div><WordExamples word={word} rate={settings?.speechRate}/></div>
                     {word.collectiveMeaning && (
                       <div
                         className="p-2.5 rounded-2xl"
@@ -552,10 +567,10 @@ export default function VocabularyScreen() {
                     {relatedWords.length > 0 && (
                       <div>
                         <div className="section-label mb-1.5 text-white/50 flex items-center gap-1">
-                          <Sparkles size={10} className="text-primary" /> Related Words
+                            <Sparkles size={10} className="text-primary" /> Related Words ({relatedWords.length})
                         </div>
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
-                          {relatedWords.slice(0, 4).map((rw, i) => (
+                            {relatedWords.map((rw, i) => (
                             <div
                               key={i}
                               className="p-2 rounded-xl bg-white/[0.03] border border-white/[0.07]"
@@ -583,7 +598,7 @@ export default function VocabularyScreen() {
               </div>
             );
           })}
-        </div>
+        </div>}
 
         {/* Load more / Empty states */}
         {filtered.length > displayLimit && (
@@ -603,7 +618,9 @@ export default function VocabularyScreen() {
             <p className="text-sm">No words match your filters.</p>
           </div>
         )}
-      </div>
+      </div></div>
     </div>
   );
 }
+
+

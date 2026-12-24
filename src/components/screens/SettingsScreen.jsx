@@ -74,7 +74,7 @@ export default function SettingsScreen() {
   };
 
   return (
-    <div className="w-full max-w-3xl mx-auto space-y-6 pb-20 animate-in fade-in duration-300">
+    <div className="settings-workspace w-full max-w-3xl mx-auto space-y-6 pb-20 animate-in fade-in duration-300">
       {/* Settings Header */}
       <div className="acrylic-surface rounded-3xl p-6 sm:p-7 border border-[var(--md-sys-color-outline)] shadow-xl">
         <h2 className="text-xl font-extrabold text-white flex items-center gap-2 mb-1">
@@ -422,3 +422,4 @@ export default function SettingsScreen() {
     </div>
   );
 }
+

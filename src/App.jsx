@@ -1,4 +1,5 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
+import { Maximize2, Minimize2 } from 'lucide-react';
 import { DataProvider, useData } from './context/DataContext';
 import Navbar from './components/layout/Navbar';
 import Sidebar from './components/layout/Sidebar';
@@ -11,14 +12,26 @@ import GrammarScreen from './components/screens/GrammarScreen';
 import TestsScreen from './components/screens/TestsScreen';
 import ResultsScreen from './components/screens/ResultsScreen';
 import SettingsScreen from './components/screens/SettingsScreen';
+import CurriculumScreen from './components/screens/CurriculumScreen';
+import TodayScreen from './components/screens/TodayScreen';
+import './studio.css';
+
+const routes=['home','study','vocabulary','grammar','curriculum','tests','results','settings'];
+const getRoute=()=>{const raw=window.location.hash.slice(1).replace(/^learn(?=\/|$)/,'curriculum');return routes.includes(raw.split('/')[0])?raw:'home'};
 
 function MainAppContent() {
-  const [activeRoute, setActiveRoute] = useState('home');
+  const [route, setRoute] = useState(getRoute);
+  const [focusMode,setFocusMode]=useState(()=>{try{return localStorage.getItem('nihongo_focus_mode')==='true'}catch{return false}});
+  const [activeRoute, section] = route.split('/');
+  useEffect(()=>{const change=()=>setRoute(getRoute());window.addEventListener('hashchange',change);return()=>window.removeEventListener('hashchange',change)},[]);
   const { loading, error, sidebarCollapsed } = useData();
+  useEffect(()=>{try{localStorage.setItem('nihongo_focus_mode',String(focusMode))}catch{}},[focusMode]);
+  useEffect(()=>{const handler=e=>{if(e.key==='F8'&&!/INPUT|TEXTAREA|SELECT/.test(e.target?.tagName)){e.preventDefault();setFocusMode(v=>!v)}};window.addEventListener('keydown',handler);return()=>window.removeEventListener('keydown',handler)},[]);
 
   const handleNavigate = (route) => {
-    setActiveRoute(route);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    setRoute(route);
+    window.location.hash=route.replace(/^curriculum(?=\/|$)/,'learn');
+    window.scrollTo({ top: 0, behavior: 'instant' });
   };
 
   if (loading) {
@@ -56,27 +69,28 @@ function MainAppContent() {
   }
 
   return (
-    <div className="min-h-screen bg-black text-white flex flex-col selection:bg-[var(--md-sys-color-primary)] selection:text-black">
+    <div className={`studio-shell ${focusMode?'studio-focus':''} min-h-screen text-white flex flex-col selection:bg-[var(--md-sys-color-primary)] selection:text-black`}>
       {/* Desktop & Mobile Navigation Sidebar */}
-      <Sidebar activeRoute={activeRoute} onNavigate={handleNavigate} />
+      {!focusMode&&<Sidebar activeRoute={activeRoute} onNavigate={handleNavigate} />}
 
       {/* Main Content Area (offset by sidebar on desktop when visible) */}
-      <div className={`flex-1 flex flex-col min-h-screen transition-[padding] duration-300 ease-in-out ${sidebarCollapsed ? 'lg:pl-0' : 'lg:pl-[280px]'}`}>
+      <div className={`studio-frame flex-1 flex flex-col min-h-screen transition-[padding] duration-300 ease-in-out ${sidebarCollapsed||focusMode ? 'lg:pl-0' : 'lg:pl-[280px]'}`}>
         {/* Top App Bar */}
-        <Navbar activeRoute={activeRoute} onNavigate={handleNavigate} />
+        {focusMode?<header className="focus-commandbar"><div className="focus-brand"><span>語</span><b>Nihongo</b></div><select aria-label="Navigate study workspace" value={activeRoute} onChange={e=>handleNavigate(e.target.value)}>{[['home','Today'],['curriculum','Learning Path'],['study','Flashcards'],['vocabulary','Vocabulary'],['grammar','Grammar'],['tests','Practice tests'],['results','Analytics'],['settings','Settings']].map(([id,label])=><option value={id} key={id}>{label}</option>)}</select><span className="focus-command-spacer"/><button className="focus-command-button" onClick={()=>setFocusMode(false)} title="Restore menus (F8)"><Minimize2 size={14}/> Restore menus <kbd>F8</kbd></button></header>:<Navbar activeRoute={activeRoute} onNavigate={handleNavigate} onFocus={()=>setFocusMode(true)} />}
 
         {/* Page Container */}
-        <main className={`flex-1 w-full ${
+        <main key={activeRoute} data-route={activeRoute} className={`studio-main flex-1 w-full ${
           activeRoute === 'study'
             ? 'px-3 sm:px-5 lg:px-6 pt-2 pb-2 lg:pb-3'
             : activeRoute === 'grammar'
             ? 'px-4 sm:px-6 lg:px-8 pt-3 pb-12'
             : 'px-4 sm:px-6 lg:px-8 pt-6 pb-12'
         }`}>
-          {activeRoute === 'home' && <HomeScreen onNavigate={handleNavigate} />}
+          {activeRoute === 'home' && <TodayScreen onNavigate={handleNavigate} />}
           {activeRoute === 'study' && <StudyScreen onNavigate={handleNavigate} />}
           {activeRoute === 'vocabulary' && <VocabularyScreen onNavigate={handleNavigate} />}
           {activeRoute === 'grammar' && <GrammarScreen onNavigate={handleNavigate} />}
+          {activeRoute === 'curriculum' && <CurriculumScreen key={section||'lessons'} initialTab={section||'lessons'} onNavigate={handleNavigate} focusMode={focusMode} />}
           {activeRoute === 'tests' && <TestsScreen onNavigate={handleNavigate} />}
           {activeRoute === 'results' && <ResultsScreen onNavigate={handleNavigate} />}
           {activeRoute === 'settings' && <SettingsScreen onNavigate={handleNavigate} />}

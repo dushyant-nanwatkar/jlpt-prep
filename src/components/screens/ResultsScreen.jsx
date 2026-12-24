@@ -22,7 +22,7 @@ export default function ResultsScreen({ onNavigate }) {
     : 0;
 
   return (
-    <div className="w-full max-w-4xl mx-auto space-y-6 pb-16 animate-in fade-in duration-300">
+    <div className="results-workspace w-full max-w-4xl mx-auto space-y-6 pb-16 animate-in fade-in duration-300">
       <div className="acrylic-surface rounded-3xl p-6 sm:p-7 border border-[var(--md-sys-color-outline)] shadow-xl">
         <h2 className="text-xl font-extrabold text-white flex items-center gap-2 mb-1">
           <BarChart3 size={22} className="text-[var(--md-sys-color-primary)]" />
@@ -142,3 +142,4 @@ export default function ResultsScreen({ onNavigate }) {
     </div>
   );
 }
+

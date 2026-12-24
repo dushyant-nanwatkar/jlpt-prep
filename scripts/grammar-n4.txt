@@ -1,0 +1,131 @@
+1|Vている / Nの + 間; continuing throughout an interval|電車に乗っている間、本を読みました。|I read a book while riding the train.
+2|Vている / Nの + 間に; bounded event within an interval|寝ている間に雪が降りました。|It snowed while I was asleep.
+3|あまり + negative predicate|最近、あまり運動していません。|I haven't been exercising much lately.
+4|Vた / Nの + 後で|授業が終わった後で、先生に質問します。|I will ask the teacher a question after class.
+5|Conditional verb 〜ば; i-adj 〜ければ|時間があれば、手伝います。|If I have time, I will help.
+6|Plain clause / Nの / な-adjな + 場合は|雨が降った場合は、中止します。|In the event of rain, we will cancel.
+7|N + ばかり; only or disproportionately much|弟はお菓子ばかり食べています。|My brother eats nothing but sweets.
+8|V dictionary / N + だけで; sufficient cause or means|写真を見るだけで、旅行を思い出します。|Just looking at the photos brings back the trip.
+9|Vます-stem + 出す; sudden onset|赤ちゃんが急に泣き出しました。|The baby suddenly started crying.
+10|N + でございます; formal polite copula|こちらが会議室でございます。|This is the meeting room.
+11|N + でも; offer a non-exclusive option|お茶でも飲みませんか。|Would you like some tea or something?
+12|Plain predicate + ではないか; confirmation or judgment|これは以前の話と違うではないか。|Isn't this different from what we heard before?
+13|N + が必要だ|手続きには身分証明書が必要です。|Identification is required for the procedure.
+14|Sound/smell/taste/sensation + がする|外から変な音がします。|A strange sound is coming from outside.
+15|い-adj stem / な-adj stem + がり; person with tendency|弟は寒がりです。|My younger brother is sensitive to cold.
+16|Adjective stem + がる/がっている; observable feelings of others|子供が犬を怖がっています。|The child is showing fear of the dog.
+17|N + がございます; formal ある (not animate いる)|こちらに空席がございます。|There is an available seat here.
+18|Vます-stem + 始める|昨年、日本語を習い始めました。|I started learning Japanese last year.
+19|Plain clause + はずだ; Nの / な-adjな|荷物は今日届くはずです。|The parcel should arrive today.
+20|Plain clause + はずがない; strong denial of expectation|彼がそんなことを言うはずがない。|There is no way he would say that.
+21|V dictionary + 必要がある|書類を提出する必要があります。|It is necessary to submit the documents.
+22|Godan o-row + う; ichidan stem + よう; する→しよう, 来る→来よう|一緒に帰ろう。|Let's go home together.
+23|Respectful equivalent of 行く/来る/いる; いらっしゃいます|部長はもういらっしゃいますか。|Is the department manager here already?
+24|いたす/いたします; humble equivalent of する|私がご案内いたします。|I will guide you.
+25|Plain clause + じゃないか; casual confirmation or exclamation|いい案じゃないか。|Isn't that a good plan?
+26|Plain clause + かどうか; omit だ before か|明日行けるかどうか分かりません。|I don't know whether I can go tomorrow.
+27|Sentence + かしら; soft wondering, often feminine-coded|明日は晴れるかしら。|I wonder if it will be sunny tomorrow.
+28|Plain question + かい; casual yes/no question|もう準備はできたかい。|Are you ready yet?
+29|Plain clause + かもしれない; omit だ after N/な-adj|電車が遅れるかもしれません。|The train might be delayed.
+30|Plain sentence + かな; wondering aloud|何を買おうかな。|I wonder what to buy.
+31|Material + から作る; original material changes substantially|チーズは牛乳から作られます。|Cheese is made from milk.
+32|きっと + conjecture/prediction|きっと明日はうまくいきます。|I'm sure tomorrow will go well.
+33|Time / period + 頃|毎晩十一時頃寝ます。|I go to bed around eleven every night.
+34|Plain V clause + こと; nominalizes activity/fact|外国語を学ぶことは楽しいです。|Learning a foreign language is fun.
+35|V dictionary + ことがある; sometimes happens|週末に仕事をすることがあります。|I sometimes work on weekends.
+36|V dictionary + ことができる|ここで写真を撮ることができます。|You can take photos here.
+37|V dictionary/ない + ことになる; external decision/result|来月、大阪へ転勤することになりました。|It has been decided that I will transfer to Osaka next month.
+38|V dictionary/ない + ことにする; personal decision|毎日復習することにしました。|I decided to review daily.
+39|い-adj minus い + くする|テレビの音を小さくしてください。|Please turn down the TV.
+40|急に + V; sudden change|急に風が強くなりました。|The wind suddenly grew stronger.
+41|Deadline + までに|金曜日までに申し込んでください。|Please apply by Friday.
+42|Vた/ない / Nの / adj + まま; unchanged state|電気をつけたまま寝てしまいました。|I fell asleep with the lights on.
+43|A または B; formal alternatives|電話またはメールでご連絡ください。|Please contact us by phone or email.
+44|N or plain clause + みたいだ; omit だ|あの雲は犬みたいです。|That cloud looks like a dog.
+45|N or plain clause + みたいな + N|夢みたいな話ですね。|It sounds like a dream.
+46|N or plain clause + みたいに + V|鳥みたいに空を飛びたい。|I want to fly through the sky like a bird.
+47|Quantity + も; surprisingly large amount|昨日は十時間も寝ました。|I slept as many as ten hours yesterday.
+48|V dictionary + な; strong prohibition|ここに入るな。|Do not enter here.
+49|N + など; representative examples|机や椅子などを買いました。|I bought things such as desks and chairs.
+50|Vます-stem + ながら; same-subject simultaneous actions|音楽を聞きながら走ります。|I run while listening to music.
+51|なかなか + negative predicate|バスがなかなか来ません。|The bus just won't come.
+52|Vない minus い + ければいけない|早く起きなければいけません。|I have to get up early.
+53|Vない minus い + ければならない|試験を受けなければなりません。|I must take the exam.
+54|N / plain clause + なら; condition based on topic|京都へ行くなら、この地図を持っていって。|If you're going to Kyoto, take this map.
+55|Vます-stem + なさい; directive, adult to child etc.|早く宿題をしなさい。|Do your homework soon.
+56|なさる; respectful する|先生は何をなさっていますか。|What is the teacher doing?
+57|N + に気がつく|財布がないことに気がつきました。|I noticed that my wallet was missing.
+58|N/な-adj + に見える; i-adj く見える|彼は実際より若く見えます。|He looks younger than he really is.
+59|N/な-adj + にする; cause a change|部屋をきれいにしました。|I made the room clean.
+60|Vます-stem + にくい|この靴は歩きにくいです。|These shoes are difficult to walk in.
+61|Group/area + の中で|クラスの中で彼が一番背が高いです。|He is the tallest in the class.
+62|Plain clause + のに; N/な-adj + なのに; unexpected contrast|薬を飲んだのに、まだ頭が痛いです。|Although I took medicine, my head still hurts.
+63|V dictionary + のに + useful/necessary/cost|この辞書は日本語を勉強するのに便利です。|This dictionary is useful for studying Japanese.
+64|Plain clause + のは + focus + だ|私が欲しいのは時間です。|What I want is time.
+65|お + Vます-stem + ください; honorific request|少々お待ちください。|Please wait a moment.
+66|お + Vます-stem + になる; respectful action|先生はもうお帰りになりました。|The teacher has already gone home.
+67|Interval + おきに; once per interval|バスは十五分おきに来ます。|The bus comes every fifteen minutes.
+68|Vます-stem + 終わる|本を読み終わりました。|I finished reading the book.
+69|Ichidan stem + られる; 来る→来られる; potential|私は納豆が食べられます。|I can eat natto.
+70|Plain clause + らしい; hearsay/inference or typical qualities|明日は雪が降るらしいです。|Apparently it will snow tomorrow.
+71|い-adj minus い / な-adj stem + さ|富士山の高さを調べました。|I looked up the height of Mount Fuji.
+72|さっき + past predicate|さっき先生に会いました。|I met the teacher a little while ago.
+73|Causative + passive: させられる/せられる; contracted godan forms possible|毎日長い文章を書かされました。|I was made to write long passages every day.
+74|Godan a-row + せる; ichidan stem + させる; する→させる|先生は生徒に作文を書かせました。|The teacher made the students write an essay.
+75|Causative て-form + ください|私にも説明させてください。|Please let me explain too.
+76|さすが + expected admirable result|さすがプロですね。仕事が早いです。|As expected of a professional, you work quickly.
+77|Plain clause + し; list reasons or qualities|安いし、おいしいし、この店が好きです。|I like this shop because it is cheap and delicious.
+78|そんなに + degree; often negative|そんなに心配しなくてもいいですよ。|You needn't worry that much.
+79|S1。それでも、S2; despite preceding fact|失敗しました。それでも、あきらめません。|I failed. Even so, I won't give up.
+80|Plain clause + そうだ; hearsay, keep だ for N/な-adj|田中さんは来月結婚するそうです。|I hear Tanaka is getting married next month.
+81|Vます-stem / adjective stem + そうだ; appearance, いい→よさそう|このケーキはおいしそうです。|This cake looks delicious.
+82|Appearance そう + な + N / に + V|子供たちは楽しそうに遊んでいます。|The children are playing happily.
+83|Vた + ばかり; perceived recency|日本に来たばかりです。|I just came to Japan.
+84|Vた + ところ; immediately completed action|今、駅に着いたところです。|I have just arrived at the station.
+85|Transitive NをV vs intransitive NがV|窓を閉めましたが、また窓が開きました。|I closed the window, but it opened again.
+86|Vます-stem + たがる; another person's observable desire|子供が外で遊びたがっています。|The child wants to play outside.
+87|V/adj past + ら; condition or sequence|駅に着いたら、連絡してください。|Please contact me when you arrive at the station.
+88|Vた + らどう; suggest action|少し休んだらどうですか。|Why don't you rest a little?
+89|Question + Vた + らいいですか; seek advice|どこで切符を買ったらいいですか。|Where should I buy a ticket?
+90|Vて / i-adj くて / N or na-adj で; link clauses|部屋は広くて明るいです。|The room is spacious and bright.
+91|Vて + あげる; give benefit outward|弟に日本語を教えてあげました。|I taught my younger brother Japanese as a favor.
+92|Person に + Vてほしい; speaker wants someone to act|もう少しゆっくり話してほしいです。|I want you to speak a little more slowly.
+93|Vて + いく; movement away or change onward|これからも日本語を学んでいきます。|I will continue learning Japanese from now on.
+94|Vて + いた; past ongoing or resulting state|昨日の夜は本を読んでいました。|I was reading a book last night.
+95|Vて + いただけませんか; polite request|もう一度説明していただけませんか。|Could you explain it once more?
+96|Vて + くれる; benefit toward speaker/in-group|友達が宿題を手伝ってくれました。|My friend helped me with my homework.
+97|Vて + くる; movement toward or change up to now|コンビニで牛乳を買ってきます。|I'll go buy milk at the convenience store and come back.
+98|Vて + みる; try an action|この服を着てみてもいいですか。|May I try on these clothes?
+99|Beneficiary は agent に + Vてもらう|先生に作文を直してもらいました。|I had my teacher correct my essay.
+100|Vて + おく; prepare or leave a state|出発の前に荷物をまとめておきます。|I will pack my luggage beforehand.
+101|Vて + しまう; completion/regret; ちゃう/じゃう casual|大事な書類をなくしてしまいました。|I unfortunately lost an important document.
+102|Vて + すみません; apology for action|遅れてすみません。|I'm sorry for being late.
+103|Vて + やる; rough/casual benefactive, often downward|犬に水を飲ませてやった。|I gave the dog some water to drink.
+104|Vて + よかった; relief or gladness|無事に帰れてよかったです。|I'm glad you got home safely.
+105|Vている + ところ; action in progress|今、夕食を作っているところです。|I'm in the middle of making dinner.
+106|Vて / i-adj くて / N or na-adj で + も|雨が降っても行きます。|I will go even if it rains.
+107|V dictionary/ない + と; automatic or habitual consequence|このボタンを押すと、ドアが開きます。|When you press this button, the door opens.
+108|Plain clause + と言ってもいい; acceptable characterization|これは成功と言ってもいいでしょう。|You could call this a success.
+109|Name + という + N; or clause modifying a noun|山田さんという人から電話がありました。|There was a call from someone named Yamada.
+110|Plain clause + ということ; nominalized proposition|明日休みだということを知りませんでした。|I didn't know that tomorrow was a day off.
+111|Plain clause + と言われている; commonly said|この町は住みやすいと言われています。|This town is said to be easy to live in.
+112|Plain clause + と聞いた|来週試験があると聞きました。|I heard there is an exam next week.
+113|Plain clause + と思う; N/な-adj + だ|この方法が一番いいと思います。|I think this method is best.
+114|N or plain V + とか; non-exhaustive examples|休日は映画を見るとか、本を読むとかします。|On days off I do things like watch movies and read books.
+115|V dictionary + ところ; about to perform action|今から出かけるところです。|I am just about to go out.
+116|Vます-stem + 続ける|三年間、日本語を勉強し続けました。|I continued studying Japanese for three years.
+117|N/statement + って; colloquial topic or quote|桜ってどんな花ですか。|What kind of flower is sakura?
+118|Passive: godan a-row + れる; ichidan stem + られる; する→される|先生に褒められました。|I was praised by the teacher.
+119|A は…が、B は…; contrastive topics|兄は背が高いですが、私は低いです。|My older brother is tall, but I am short.
+120|Vます-stem + やすい; ease or tendency|この説明は分かりやすいです。|This explanation is easy to understand.
+121|やっと + achieved result; after effort/delay|やっと仕事が終わりました。|I finally finished work.
+122|N + より; comparison standard|昨日より今日は暖かいです。|Today is warmer than yesterday.
+123|V dictionary / Nの + 予定だ|来週、友達と会う予定です。|I plan to meet a friend next week.
+124|Plain clause + ようだ; Nの/な-adjな; inference|外は雨が降っているようです。|It seems to be raining outside.
+125|Nの/plain clause + ような N / ように V; resemblance|鳥のように自由に飛びたい。|I want to fly freely like a bird.
+126|V dictionary/potential/negative + ようになる; change in habit/ability|日本語が読めるようになりました。|I became able to read Japanese.
+127|V dictionary/ない + ようにする; deliberate effort|毎日野菜を食べるようにしています。|I make an effort to eat vegetables every day.
+128|Volitional + と思う; intention|来年、日本に留学しようと思います。|I intend to study in Japan next year.
+129|ぜひ + wish/request; enthusiastic encouragement|ぜひ遊びに来てください。|Please do come and visit.
+130|全然 + negative; not at all|この問題が全然分かりません。|I do not understand this problem at all.
+131|Vます-stem + づらい; difficulty, often subjective|この話は少し言いづらいです。|This is a little difficult to say.

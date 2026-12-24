@@ -128,7 +128,10 @@ export default function HomeScreen({ onNavigate }) {
 
           {/* Action buttons */}
           <div className="mt-5 flex flex-wrap gap-2.5">
-            <button onClick={() => onNavigate('study')} className="btn btn-filled px-5 py-2.5 text-sm">
+            <button onClick={() => onNavigate('curriculum')} className="btn btn-filled px-5 py-2.5 text-sm">
+              <GraduationCap size={15} /> Continue Learning Path
+            </button>
+            <button onClick={() => onNavigate('study')} className="btn btn-tonal px-5 py-2.5 text-sm">
               <Zap size={15} /> Review Cards
             </button>
             <button onClick={() => onNavigate('vocabulary')} className="btn btn-tonal px-5 py-2.5 text-sm">

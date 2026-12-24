@@ -1,0 +1,80 @@
+1|Vてはいけない → Vちゃいけない; Vではいけない → Vじゃいけない (casual)|ここで遊んじゃいけないよ。|You must not play here.
+2|N/な-adj + だ (plain) or です (polite)|今日は休みです。|Today is a day off.
+3|N / plain V + だけ|朝は果物だけ食べます。|I eat only fruit in the morning.
+4|Plain V/い-adj or N/な-adj stem + だろう; conjecture or confirmation|明日は晴れるだろう。|It will probably be sunny tomorrow.
+5|N + で: action location, means, material or cause|自転車で学校へ行きます。|I go to school by bicycle.
+6|S1。 でも、S2: conversational contrast|雨です。でも、出かけます。|It is raining, but I will go out.
+7|Plain clause + でしょう; omit だ after N/な-adj|明日は寒いでしょう。|It will probably be cold tomorrow.
+8|どんな + N|どんな音楽が好きですか。|What kind of music do you like?
+9|どうして + question; ask a reason|どうして遅れたんですか。|Why were you late?
+10|どうやって + V; ask method|どうやって駅に行きますか。|How do you get to the station?
+11|N + が + predicate: subject or focus; clause + が contrasts|誰が窓を開けましたか。|Who opened the window?
+12|Place に N が ある/あります|机の上に時計があります。|There is a clock on the desk.
+13|Desired N + が欲しい|新しい自転車が欲しいです。|I want a new bicycle.
+14|Place に animate N が いる/います|庭に犬がいます。|There is a dog in the garden.
+15|Vた + ほうがいい; Vない + ほうがいい|早く寝たほうがいいですよ。|You should go to bed early.
+16|い-adj + N; replace い with くない/かった/くなかった to inflect|今日は寒くないです。|It is not cold today.
+17|一番 + adjective; group の中で optional|この店が一番安いです。|This shop is the cheapest.
+18|N と一緒に + V|妹と一緒に料理します。|I cook together with my younger sister.
+19|いつも + predicate; habitual frequency|いつも七時に起きます。|I always wake up at seven.
+20|N/な-adj + じゃない (casual) / ではない (neutral)|これは私の傘じゃない。|This is not my umbrella.
+21|Polite sentence + か|明日来ますか。|Will you come tomorrow?
+22|AかBか; alternatives or embedded choice|電車かバスか、どちらで行きますか。|Will you go by train or bus?
+23|Plain/polite clause + から (reason); N + から (origin)|疲れたから、休みます。|I am tired, so I will rest.
+24|Vます-stem + 方|この漢字の読み方を教えてください。|Please teach me how to read this kanji.
+25|Plain/polite clause + けど|安いけど、少し遠いです。|It is cheap, but a little far away.
+26|Clause + けれども; more formal than けど|説明を聞きましたけれども、まだ分かりません。|I heard the explanation, but I still do not understand.
+27|まだ + positive (still) / negative (not yet)|まだ雨が降っています。|It is still raining.
+28|まだ + Vていない/ていません|まだ宿題をしていません。|I have not done my homework yet.
+29|Time/place + まで; endpoint|午後六時まで働きます。|I work until six in the evening.
+30|V dictionary + 前に; N の前に|寝る前に歯を磨きます。|I brush my teeth before sleeping.
+31|Vます-stem + ませんか; invitation|一緒に映画を見ませんか。|Would you like to watch a movie together?
+32|Vます-stem + ましょう; suggestion|そろそろ帰りましょう。|Let's go home soon.
+33|Vます-stem + ましょうか; offer or suggestion|荷物を持ちましょうか。|Shall I carry your luggage?
+34|N + も; replaces は/が/を in many contexts|私も学生です。|I am a student too.
+35|もう + Vた (already), もう + negative (no longer)|もう昼ご飯を食べました。|I have already eaten lunch.
+36|な-adj + な + N; predicate + だ/です|静かな部屋で勉強します。|I study in a quiet room.
+37|Plain sentence + なあ; subjective feeling or reflection|今日は本当に暑いなあ。|It really is hot today.
+38|Vない + で + action|朝ご飯を食べないで出かけました。|I went out without eating breakfast.
+39|Vない + でください|ここに車を止めないでください。|Please do not park here.
+40|Vない minus い + くてもいい|明日は来なくてもいいです。|You do not need to come tomorrow.
+41|Vない minus い + くちゃ (casual obligation)|もう帰らなくちゃ。|I have to go home now.
+42|Vない minus い + くてはいけない|薬を飲まなくてはいけません。|I have to take the medicine.
+43|Vない minus い + くてはならない|時間を守らなくてはなりません。|We must be punctual.
+44|い-adj く / な-adj or N に + なる|春になると暖かくなります。|It gets warm when spring comes.
+45|Plain clause + んです; N/な-adj + なんです|電車が遅れたんです。|The train was delayed, you see.
+46|Sentence + ね; shared feeling or confirmation|きれいな景色ですね。|It is a beautiful view, isn't it?
+47|N + に; target, specific time, existence location|八時に学校に着きます。|I arrive at school at eight.
+48|Vます-stem + に行く|駅前へ買い物しに行きます。|I go shopping near the station.
+49|N + にする; select from options|私は紅茶にします。|I'll have tea.
+50|Destination + に or へ + motion verb|来年、日本へ行きます。|I will go to Japan next year.
+51|N1 の N2; possession or relationship|これは兄の本です。|This is my older brother's book.
+52|Plain clause + のです; N/な-adj + なのです|今日は用事があるのです。|I have something to do today, you see.
+53|V dictionary + のが下手だ|私は絵を描くのが下手です。|I am bad at drawing.
+54|V dictionary + のが上手だ|姉は料理を作るのが上手です。|My older sister is good at cooking.
+55|V dictionary + のが好きだ|私は本を読むのが好きです。|I like reading books.
+56|Group の中で N が一番 + adjective|季節の中で春が一番好きです。|Of the seasons, I like spring best.
+57|Plain clause + ので; N/な-adj + なので|雨が降っているので、家にいます。|I am staying home because it is raining.
+58|N + を + transitive V or motion path|水を飲みます。|I drink water.
+59|N + をください|切符を二枚ください。|Two tickets, please.
+60|S1。しかし、S2; written/formal contrast|試験は難しかった。しかし、合格した。|The exam was difficult. However, I passed.
+61|Vます-stem / adjective stem + すぎる|昨日は食べすぎました。|I ate too much yesterday.
+62|Vた + ことがある|富士山を見たことがあります。|I have seen Mount Fuji.
+63|Vます-stem + たい (inflects like い-adjective)|日本語をもっと話したいです。|I want to speak more Japanese.
+64|Vた + り、Vた + りする; representative activities|日曜日は掃除したり、買い物したりします。|On Sundays I do things like clean and shop.
+65|Transitive Vて + ある; intentional resulting state|窓が開けてあります。|The window has been opened.
+66|Vて + いる; ongoing or resulting state|今、雨が降っています。|It is raining now.
+67|Vて + から + action|手を洗ってから食べます。|I eat after washing my hands.
+68|Vて + ください|ここに名前を書いてください。|Please write your name here.
+69|Vて + はいけない|ここで写真を撮ってはいけません。|You must not take photos here.
+70|Vて + もいいです|この席に座ってもいいですか。|May I sit here?
+71|N と N; N と V (with)|友達と公園を散歩します。|I take a walk in the park with a friend.
+72|Plain clause + とき; N の/な-adj な + とき|子供のとき、よく泳ぎました。|When I was a child, I often swam.
+73|とても + adjective/adverb|この料理はとてもおいしいです。|This dish is very delicious.
+74|V dictionary / Vない + つもりだ|明日は家で勉強するつもりです。|I intend to study at home tomorrow.
+75|N + は + comment; topic or contrast|私はインド出身です。|I am from India.
+76|A は B より + adjective|この駅はあの駅より近いです。|This station is closer than that one.
+77|N + はどうですか; ask opinion or suggest|明日の午後はどうですか。|How about tomorrow afternoon?
+78|N1 や N2; non-exhaustive list|りんごやバナナを買いました。|I bought apples, bananas and the like.
+79|Sentence + よ; inform or emphasize|この道は危ないですよ。|This road is dangerous, you know.
+80|A より B のほうが + adjective|バスより電車のほうが速いです。|Trains are faster than buses.
