@@ -4,8 +4,13 @@ import {
   X, SlidersHorizontal, Sparkles, BookOpen, ChevronUp
 } from 'lucide-react';
 import { useData } from '../../context/DataContext';
+import JapaneseInput from '../ui/JapaneseInput';
 import { speakJapanese } from '../../utils/tts';
 import { categoryOf, categories, VocabularyList, WordExamples, WordForms } from './VocabDetails';
+<<<<<<< HEAD
+=======
+import KanjiGuide from '../kanji/KanjiGuide';
+>>>>>>> 964f8435ec26af7559eb48d4678a110145fbe030
 
 const LEVELS = ['All', 'N5', 'N4', 'N3'];
 const SRS_STATES = ['All', 'New', 'Learning', 'Review', 'Mastered'];
@@ -178,23 +183,24 @@ export default function VocabularyScreen() {
 
         {/* ── TOP SEARCH & FILTER BAR (FULL WIDTH) ── */}
         <div className="flex flex-wrap lg:flex-nowrap items-center gap-2.5 mb-4">
-          <div className="relative flex-1 min-w-[220px]">
-            <Search size={16} className="absolute left-4 top-1/2 -translate-y-1/2 text-white/35" />
-            <input
+          <div className="flex-1 min-w-[220px]">
+            <JapaneseInput
+              japanese={false}
               value={query}
-              onChange={e => setQuery(e.target.value)}
+              onValueChange={setQuery}
               placeholder="Search in Japanese, reading, or meaning…"
               className="input-glass pl-10 pr-10 py-2.5"
+              leading={<Search size={16} className="absolute left-4 top-1/2 -translate-y-1/2 text-white/35" />}
+              trailing={query && (
+                <button
+                  onClick={() => setQuery('')}
+                  className="absolute right-3 top-1/2 -translate-y-1/2 icon-btn w-7 h-7 text-white/35 hover:text-white"
+                  aria-label="Clear search"
+                >
+                  <X size={14} />
+                </button>
+              )}
             />
-            {query && (
-              <button
-                onClick={() => setQuery('')}
-                className="absolute right-3 top-1/2 -translate-y-1/2 icon-btn w-7 h-7 text-white/35 hover:text-white"
-                aria-label="Clear search"
-              >
-                <X size={14} />
-              </button>
-            )}
           </div>
 
           {/* Level filter pills */}
@@ -516,34 +522,19 @@ export default function VocabularyScreen() {
                     )}
                   </div>
 
-                  {/* Right: Radicals, Mnemonic, Related Words */}
-                  <div className="md:col-span-7 space-y-2.5 overflow-y-auto max-h-[260px] pr-1">
-                    {radicals.length > 0 && (
-                      <div>
-                        <div className="section-label mb-1.5 text-primary/80">Radical Breakdown</div>
-                        <div className="flex flex-wrap gap-1.5">
-                          {radicals.map((r, i) => (
-                            <div
-                              key={i}
-                              className="flex items-center gap-1.5 px-2.5 py-1 rounded-xl"
-                              style={{
-                                background: 'rgba(158,202,254,0.08)',
-                                border: '1px solid rgba(158,202,254,0.2)',
-                                color: '#D1E4FF'
-                              }}
-                            >
-                              <span className="jp text-base font-normal">{r.kanji}</span>
-                              <span className="text-[11px] text-white/60">({r.meaning})</span>
-                            </div>
-                          ))}
-                        </div>
-                      </div>
-                    )}
+                  {/* Right: Kanji Guide, Conjugation, Examples, Related Words */}
+                  <div className="md:col-span-7 space-y-2.5 overflow-y-auto max-h-[360px] pr-1">
+                    <KanjiGuide
+                      word={word.word}
+                      reading={word.reading}
+                      speak={(text) => speakJapanese(text, settings?.speechRate || 1.0)}
+                    />
 
                     {word.conjugation && (
                       <div className="p-3 rounded-2xl border border-white/10">
                         <div className="section-label mb-2 text-white/50">Conjugation · {word.sourceKey}</div>
                         <WordForms word={word} rate={settings?.speechRate} />
+<<<<<<< HEAD
                       </div>
                     )}
                     <div className="p-3 rounded-xl border border-white/10"><div className="section-label mb-2">Usage examples</div><WordExamples word={word} rate={settings?.speechRate}/></div>
@@ -561,8 +552,11 @@ export default function VocabularyScreen() {
                         <p className="jp text-xs text-white/85 leading-relaxed">
                           {word.collectiveMeaning}
                         </p>
+=======
+>>>>>>> 964f8435ec26af7559eb48d4678a110145fbe030
                       </div>
                     )}
+                    <div className="p-3 rounded-xl border border-white/10"><div className="section-label mb-2">Usage examples</div><WordExamples word={word} rate={settings?.speechRate}/></div>
 
                     {relatedWords.length > 0 && (
                       <div>
@@ -588,7 +582,7 @@ export default function VocabularyScreen() {
                       </div>
                     )}
 
-                    {radicals.length === 0 && !word.collectiveMeaning && relatedWords.length === 0 && (
+                    {relatedWords.length === 0 && !word.conjugation && (
                       <div className="p-3 rounded-2xl bg-white/[0.02] border border-white/[0.06] text-xs text-white/40 italic">
                         Click Speak to hear pronunciation or Save to bookmark this word for review.
                       </div>

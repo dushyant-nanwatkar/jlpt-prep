@@ -1,0 +1,23 @@
+.book-workspace { max-width: 1260px; }
+.book-series { margin-top: 18px; }
+.book-series h2 { margin-bottom: 10px; font-size: 1.2rem; font-weight: 700; }
+.book-muted, .book-source-note { color: var(--practice-muted, #b2c2d8); font-size: .86rem; }
+.book-source-note { margin-top: 12px; }
+.book-outline-method { margin: 0 0 15px; }
+.book-outline-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 8px;
+  margin: 12px 0;
+}
+.book-outline-list button { width: 100%; justify-content: space-between; text-align: left; }
+.book-outline-list small { color: var(--practice-accent); white-space: nowrap; }
+.book-method { list-style: decimal; padding-left: 1.45em; color: var(--practice-muted, #b2c2d8); }
+.book-method li + li { margin-top: 5px; }
+.textbook-paths { padding: 8px 0 20px; }
+.textbook-paths h2 { font-size: 1.4rem; font-weight: 750; }
+.textbook-paths > p { color: var(--practice-muted, #b2c2d8); margin: 4px 0 12px; }
+.book-path-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 325px), 1fr)); gap: 10px; }
+.book-path-grid article { background: var(--practice-surface, #111c2c); border-color: var(--practice-stroke, #304157); }
+.book-path-grid h3 { font-size: 1.05rem; font-weight: 700; }
+.book-path-grid .practice-button { --practice-stroke: #527aac; }

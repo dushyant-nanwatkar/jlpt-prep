@@ -1,0 +1,118 @@
+function comprehension(context, prompt, answer, distractors, explanation) {
+  return { context, prompt, answer, options: [answer, ...distractors], explanation };
+}
+
+function response(title, prompt, criteria, model, kind = 'Writing') {
+  return { title, prompt, criteria, model, kind };
+}
+
+export const practiceContent = {
+  N5: {
+    reading: [
+      comprehension('さくらとしょかん\n月曜日から金曜日：午前九時から午後六時まで\n土曜日：午前十時から午後四時まで\n日曜日：休み',
+        '土曜日は何時にとしょかんが開きますか。', '午前十時', ['午前九時', '午後四時', '午後六時'], 'The Saturday line gives a 10 a.m. opening time.'),
+      comprehension('山田さんへ\nきょうはスーパーに行きます。冷蔵庫にごはんがあります。先に食べてください。七時ごろ帰ります。\nゆき',
+        'ゆきさんは何時ごろ帰りますか。', '七時ごろ', ['五時ごろ', '六時ごろ', '八時ごろ'], 'The last sentence says Yuki will return around seven.'),
+      comprehension('きのう、マリアさんは友だちと駅の前で会いました。二人でパンを買って、公園で食べました。そのあと、友だちはうちへ帰りました。',
+        '二人はどこでパンを食べましたか。', '公園', ['駅', 'パン屋', 'うち'], '公園で marks the place where they ate.'),
+      comprehension('おべんとう 500円\nおちゃ 100円\nジュース 150円\nおべんとうとおちゃのセット 550円',
+        'おべんとうとおちゃのセットはいくらですか。', '550円', ['500円', '600円', '650円'], 'The final line lists the set price as 550 yen.'),
+    ],
+    listening: [
+      comprehension('すみません、今日は火曜日ですね。テストは今日じゃありません。明日の水曜日です。',
+        'テストはいつですか。', '水曜日', ['火曜日', '木曜日', '金曜日'], 'The speaker corrects the day to Wednesday, tomorrow.'),
+      comprehension('赤いかばんは大きいですね。わたしはその小さい黒いかばんを買います。',
+        '何を買いますか。', '小さい黒いかばん', ['大きい黒いかばん', '小さい赤いかばん', '大きい赤いかばん'], 'The speaker buys the small black bag.'),
+      comprehension('駅の前で待っています。コンビニの中ではありません。コンビニのとなりです。',
+        'どこで待っていますか。', 'コンビニのとなり', ['コンビニの中', '駅の中', 'コンビニのうしろ'], 'となり means next to.'),
+      comprehension('お昼は何を食べますか。わたしはパンを持ってきましたから、飲み物だけ買います。',
+        '何を買いますか。', '飲み物', ['パン', 'おべんとう', 'くだもの'], 'だけ restricts the purchase to a drink.'),
+    ],
+    responses: [
+      response('Introduce yourself', 'Write three or four sentences for a class message board. Include your name, where you live, and something you like.',
+        ['Say your name and where you live.', 'Mention one thing you like.', 'Use a consistent です／ます style.'], 'はじめまして。アニです。プネに住んでいます。日本の音楽が好きです。よろしくお願いします。'),
+      response('Invite a friend', 'Text a friend to invite them to a park on Sunday. Give a time and meeting place.',
+        ['Invite the friend with a question.', 'Include Sunday and a meeting time.', 'Specify where to meet.'], '日曜日に公園へ行きませんか。午前十時に駅の前で会いましょう。'),
+      response('Describe yesterday', 'Write three sentences about what you did yesterday. Say where you went and what you did there.',
+        ['Use past tense.', 'Mark the destination and the location of an action.', 'Keep the events in a clear order.'], 'きのう、友だちと駅の近くの店へ行きました。店でお昼ごはんを食べました。そのあと、うちへ帰りました。'),
+      response('Leave a short note', 'Tell your housemate where the key is and when you will be back.',
+        ['Name the object.', 'Give its exact location.', 'State an approximate or exact return time.'], 'かぎはつくえの上にあります。午後六時ごろ帰ります。'),
+      response('Order at a café', 'Say your order aloud. Ask for one hot coffee and two sandwiches. Type your version to compare it with the model.',
+        ['Say both items.', 'Use a quantity for each item.', 'Make a polite request.'], 'ホットコーヒーを一つと、サンドイッチを二つください。', 'Speaking'),
+      response('Ask for a location', 'Say a question aloud to find the restroom. Thank the person after they answer. Type what you said.',
+        ['Get the person’s attention politely.', 'Use どこ to ask for the location.', 'Thank them.'], 'すみません、トイレはどこですか。……ありがとうございます。', 'Speaking'),
+    ],
+  },
+  N4: {
+    reading: [
+      comprehension('予約していたテニスコートは、雨のため使えなくなりました。明日の練習は体育館で行います。時間はいつもと同じ午後二時です。体育館で使うくつを持ってきてください。',
+        '明日の練習について正しいものはどれですか。', '場所が変わります。', ['始まる時間が変わります。', '練習は中止になりました。', 'くつを持っていく必要はありません。'], 'The location moves indoors. The start time stays the same.'),
+      comprehension('この店では、一度使った商品は返すことができません。まだ使っていない場合は、買った日から一週間以内にレシートと商品を持ってきてください。',
+        'どの場合に商品を返すことができますか。', '買って三日で、使っていない商品とレシートがある。', ['買って三日で、一度使った。', '使っていないが、買って十日たった。', '使っていないが、レシートがない。'], 'The item must be unused, returned within a week, and accompanied by the receipt.'),
+      comprehension('先月から、駅まで自転車で行っています。歩くより早いですが、雨の日は危ないのでバスに乗ります。今日は雨が降りそうなので、帰りは駅に自転車を置いていくつもりです。',
+        'この人は今日、帰りにどうするつもりですか。', '自転車を駅に残す。', ['自転車で帰る。', '自転車を買う。', '雨がやむまで駅で待つ。'], '置いていく means leaving the bicycle at the station.'),
+      comprehension('料理教室のお知らせ\n土曜日の午前：パン（定員になりました）\n土曜日の午後：カレー（あと二人）\n日曜日の午前：うどん（あと四人）\n参加する人は金曜日までにメールを送ってください。',
+        '土曜日しか来られない人で、まだ申し込んでいない人はどうしますか。', '金曜日までにカレーの教室を申し込む。', ['土曜日にパンの教室を申し込む。', '日曜日のうどんの教室に行く。', '土曜日の午後に初めてメールを送る。'], 'The only Saturday session with space is curry. Registration closes Friday.'),
+    ],
+    listening: [
+      comprehension('会議の資料、十枚コピーをお願いできますか。あ、山本さんの分はもうあるので、九枚で大丈夫です。',
+        'コピーは何枚必要ですか。', '九枚', ['八枚', '十枚', '十一枚'], 'The speaker lowers the request to nine because Yamamoto already has a copy.'),
+      comprehension('荷物は金曜日に届く予定でしたが、店から電話が来て、来週の月曜日になると言われました。土曜日から旅行なので、姉に受け取ってもらいます。',
+        '荷物を受け取るのは誰ですか。', '話している人のお姉さん', ['話している人', '店の人', '話している人の妹'], '姉に受け取ってもらいます means the speaker will have their older sister receive it.'),
+      comprehension('この薬は朝と夜、ごはんを食べてから飲んでください。昼は飲まなくていいです。明日の朝から始めてください。',
+        '最初にいつ飲みますか。', '明日の朝ごはんのあと', ['今日の夜ごはんのあと', '明日の朝ごはんのまえ', '明日のお昼ごはんのあと'], 'The speaker says to start tomorrow morning and take it after eating.'),
+      comprehension('映画は七時に始まります。駅から映画館まで十分かかるので、六時四十分に駅で会いませんか。先に切符を買っておきます。',
+        '何時に駅で会いますか。', '六時四十分', ['六時半', '六時五十分', '七時'], 'Seven is the film start time. The station meeting is at 6:40.'),
+    ],
+    responses: [
+      response('Reschedule an appointment', 'Write a polite message to reschedule an appointment. Explain why you cannot come and offer two alternatives.',
+        ['Identify the appointment and explain the problem.', 'Offer two specific alternatives.', 'Make a polite request.'], 'お世話になっております。木曜日の予約ですが、仕事が入ってしまったので、時間を変えていただけませんか。金曜日の午後か、土曜日の午前なら行けます。'),
+      response('Give directions', 'Write directions from a station to a clinic. Give a landmark and an estimated walking time.',
+        ['Give directions in the order someone will follow them.', 'Describe a landmark or the clinic’s position.', 'Say how long the walk takes.'], '駅の東口を出て、銀行の角を右に曲がってください。二つ目の信号を渡ると、左にクリニックがあります。駅から歩いて十分ぐらいです。'),
+      response('Compare two options', 'Recommend either the bus or the train to a friend. Compare the price and travel time.',
+        ['Compare both routes using two criteria.', 'Recommend one route.', 'Explain why your choice fits the trip.'], 'バスのほうが安いですが、電車より二十分長くかかります。明日は早く着かなければならないので、電車で行ったほうがいいと思います。'),
+      response('Explain a change', 'Write to a classmate about a study group whose usual room is unavailable. Give the new location and one instruction.',
+        ['Explain why the usual room is unavailable.', 'Give a clear new location or meeting point.', 'State what the classmate should do.'], 'いつもの教室が使えないので、明日の勉強会は図書館の二階で行います。入口で学生証を見せてから来てください。'),
+      response('Talk to a doctor', 'Say what hurts, when it started, and when it gets worse. Type your response afterward.',
+        ['Name a symptom.', 'Say how long you have had it.', 'Describe one condition that makes it worse.'], '昨日の夜からのどが痛いんです。水を飲むと、もっと痛くなります。熱はありません。', 'Speaking'),
+      response('Ask for an exchange', 'You bought a shirt that is too small. Ask a shop employee to exchange it and explain what size you need.',
+        ['Describe the problem.', 'Ask politely for an exchange.', 'State the size you need.'], 'すみません、昨日買ったシャツなんですが、少し小さいです。Ｌサイズに交換していただけませんか。', 'Speaking'),
+    ],
+  },
+  N3: {
+    reading: [
+      comprehension('駅前の自転車置き場は、これまで誰でも無料で利用できた。しかし、長期間置かれたままの自転車が増えたため、来月から利用の際に登録が必要になる。一日だけ利用する人は、入口の機械で無料の利用券を受け取れば、登録しなくてもよい。',
+        '来月、ある日だけ自転車を置きたい人はどうすればよいか。', '入口で無料の利用券を受け取る。', ['以前と同じように何もせずに置く。', '必ず登録してから利用する。', '一日分の料金を入口で払う。'], 'The last sentence gives an exception for people parking for a single day.'),
+      comprehension('仕事を早く終わらせたいとき、私はすぐに作業を始めていた。ところが、急いで始めるほど途中で確認したいことが増え、かえって時間がかかった。今は、作業の前に五分だけ使って、目的と手順を紙に書くようにしている。',
+        '筆者が今、作業を始める前にすることは何か。', '何のために何をするかを紙に書く。', ['作業の途中で確認する時間を増やす。', '仕事の時間を五分短くする。', '急いで作業を始める。'], '目的と手順 refers to the purpose and sequence of the work.'),
+      comprehension('参加者の皆様へ\n来月の見学会は、申込者が定員を超えた場合、抽選を行います。結果は二十日までに、当選した方にのみメールでお知らせします。参加できなくなった方は、空席を希望者に案内するため、前日までにご連絡ください。',
+        '当選後、参加できなくなった人はどうすればよいか。', '見学会の前日までに連絡する。', ['二十日までメールを待つ。', '参加できない理由を書き、当日に提出する。', '空席を希望する人を自分で探す。'], 'The organizer asks successful applicants to notify them by the day before if they cannot attend.'),
+      comprehension('市は駅前の広場を夜まで使えるようにする案を示した。仕事が終わってから集まれるという意見がある一方、近くに住む人からは音を心配する声も出ている。そこで、正式に決める前に、一か月間だけ利用時間を延ばし、周辺の住民から意見を聞くことになった。',
+        '市がまずすることは何か。', '試しに利用時間を延ばして、住民の意見を聞く。', ['利用時間を今のままにすると発表する。', '近くに住む人だけに広場を開放する。', '今後ずっと利用時間を延ばすことを決める。'], 'The city will run a one-month trial and gather feedback before making a permanent decision.'),
+    ],
+    listening: [
+      comprehension('来週の研修の資料ですが、内容はそのままで結構です。ただ、初めて参加する方にもわかるように、専門用語の説明を最初に入れておいてもらえますか。',
+        '資料をどう直すように頼まれましたか。', '専門用語の説明を最初に加える。', ['専門用語をすべて削除する。', '専門用語の説明を最後に移す。', '資料全体を書き直す。'], 'The existing content stays. An explanation of technical terms goes at the beginning.'),
+      comprehension('新しい図書館を見に行ったんですが、本の数より、勉強する場所が多くて驚きました。席は予約が必要だと思っていましたが、空いていれば自由に使えるそうです。',
+        '話している人は何に驚きましたか。', '勉強する場所が多いこと', ['本の数が多いこと', '席の予約ができないこと', '席がすべて埋まっていたこと'], 'The speaker explicitly contrasts the number of books with the amount of study space.'),
+      comprehension('本日は、午後三時から屋上で写真撮影を行う予定でしたが、強い風が予想されるため、中止ではなく、会場を一階のロビーに変更します。集合時間は当初の予定どおりです。',
+        '参加者はどうすればよいですか。', '予定どおりの時刻に一階のロビーへ行く。', ['午後三時に屋上へ行く。', '撮影が中止になったので帰る。', 'ロビーで新しい集合時刻が発表されるまで待つ。'], 'The venue changes to the lobby on the first floor. The time stays the same.'),
+      comprehension('来月から新しい商品を売る予定でしたよね。商品の準備はできていますが、使い方の説明書に間違いが見つかりました。先に説明書を直して、完成してから発売の日を決め直しましょう。',
+        '次に何をすることになりましたか。', '説明書を修正する。', ['先に発売日を決める。', '商品を作り直す。', '予定どおり来月から売る。'], '先に and 完成してから establish the order: correct the manual first, then set a new date.'),
+    ],
+    responses: [
+      response('Suggest a workplace change', 'Write a proposal to a team lead about a recurring delay. Explain the cause, propose a change, and acknowledge one drawback.',
+        ['Describe the problem and its cause.', 'Make a specific proposal.', 'Acknowledge one drawback and give a mitigation.'], '最近、会議の資料が共有されるのが遅いため、確認に時間がかかっています。前日の午後五時までに共有することを提案します。急な変更には対応しにくくなりますが、変更点だけを当日に知らせれば対応できると思います。'),
+      response('Write a balanced opinion', 'Should public libraries extend their evening hours? Write a short opinion with one benefit, one drawback, and a conclusion.',
+        ['State a clear position.', 'Explain a benefit and a drawback.', 'Connect your conclusion to both points.'], '図書館の開館時間を延ばせば、仕事の後でも利用しやすくなります。一方で、人件費が増えるという問題があります。まずは利用者の多い曜日だけ時間を延ばし、効果を確かめるのがよいと思います。'),
+      response('Summarize an announcement', 'The city opened a free evening class. Demand was high, so it is moving to a larger building next month. The schedule stays the same. Summarize this in Japanese for a friend.',
+        ['State who offers the class and what is changing.', 'Preserve the reason for the change.', 'Mention that the schedule stays the same.'], '市が開いている無料の夜間講座は、希望者が多いため、来月から広い会場に移ります。授業の曜日と時間はこれまでと同じです。'),
+      response('Report a delivery problem', 'Write to a supplier. Two boxes were due on Tuesday, and only one arrived. Ask for the status of the second box and explain your deadline.',
+        ['Identify the expected and actual delivery.', 'Request a specific status or delivery estimate.', 'State the deadline and keep the register professional.'], 'お世話になっております。火曜日に到着予定の二箱のうち、一箱しか届いておりません。残りの一箱の配送状況をご確認いただけますでしょうか。金曜日までに必要なため、到着予定日もお知らせいただけると助かります。'),
+      response('Explain a missed connection', 'Explain to a station employee that a delayed train caused you to miss a reserved connection. Ask what you can do next.',
+        ['Give the reason and its consequence.', 'Say which reservation was affected.', 'Ask about a specific alternative politely.'], '乗っていた電車が遅れたため、予約していた四時の特急に乗れませんでした。この切符で次の特急に乗ることはできますか。', 'Speaking'),
+      response('Negotiate a volunteer shift', 'Tell a coordinator why you cannot work your assigned shift, offer an alternative, and ask what to do if it is unavailable.',
+        ['Explain the conflict clearly.', 'Offer a specific alternative.', 'Ask for a fallback and use polite phrasing.'], '土曜日の午前に予定が入ってしまい、担当の時間に行けそうにありません。午後に変更していただくことはできますか。難しければ、別の日に手伝えることがあるか教えていただけますか。', 'Speaking'),
+    ],
+  },
+};
