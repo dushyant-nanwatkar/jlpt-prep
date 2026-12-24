@@ -5,10 +5,15 @@ import './japanese-input.css';
 
 export default function JapaneseInput({
   as: Field = 'input', japanese = true, value, onValueChange, onEnterWithoutSuggestion,
-  leading, trailing, 'aria-describedby': describedBy, ...props
+  leading, trailing, 'aria-describedby': describedBy, ref, ...props
 }) {
   const { vocabList } = useData();
   const field = useRef(null);
+  const setFieldRef = node => {
+    field.current = node;
+    if (typeof ref === 'function') ref(node);
+    else if (ref) ref.current = node;
+  };
   const bar = useRef(null);
   const pendingCaret = useRef(null);
   const composing = useRef(false);
@@ -129,7 +134,7 @@ export default function JapaneseInput({
       {leading}
       <Field
         {...props}
-        ref={field}
+        ref={setFieldRef}
         value={value}
         aria-describedby={[describedBy, visible ? `${id}-hint` : null].filter(Boolean).join(' ') || undefined}
         onFocus={event => { readSelection(event.currentTarget); setFocused(true); }}

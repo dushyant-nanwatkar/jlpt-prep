@@ -175,6 +175,8 @@ export function TestSession({ questions, level, title, onBack, onFinish }) {
   const startedAt = useRef(Date.now());
   const heading = useRef(null);
   const nextButton = useRef(null);
+  const typedInput = useRef(null);
+  const lastEnterAt = useRef(0);
   const question = questions[index];
   const answer = answers[index] ?? '';
   const checked = checkedAnswers[index];
@@ -186,16 +188,30 @@ export function TestSession({ questions, level, title, onBack, onFinish }) {
     return () => clearInterval(interval);
   }, []);
 
+  useEffect(() => {
+    lastEnterAt.current = 0;
+    if (!question.options) {
+      const id = requestAnimationFrame(() => typedInput.current?.focus({ preventScroll: true }));
+      return () => cancelAnimationFrame(id);
+    }
+  }, [index, question.options]);
+
   function move(next) {
     setIndex(next);
-    heading.current?.focus({ preventScroll: true });
+    if (questions[next]?.options) {
+      heading.current?.focus({ preventScroll: true });
+    }
+  }
+
+  function advanceOrFinish() {
+    if (!answer.trim()) return;
+    if (index + 1 < questions.length) move(index + 1);
+    else onFinish(answers, Math.floor((Date.now() - startedAt.current) / 1000));
   }
 
   function submit(event) {
     event.preventDefault();
-    if (!answer.trim()) return;
-    if (index + 1 < questions.length) move(index + 1);
-    else onFinish(answers, Math.floor((Date.now() - startedAt.current) / 1000));
+    advanceOrFinish();
   }
 
   function setAnswer(value) {
@@ -204,7 +220,23 @@ export function TestSession({ questions, level, title, onBack, onFinish }) {
   }
 
   function checkAnswer() {
+    if (!answer.trim()) return;
     setCheckedAnswers(previous => ({ ...previous, [index]: isCorrect(question, answer) }));
+  }
+
+  function handleTypedEnter() {
+    if (checked !== undefined) {
+      lastEnterAt.current = 0;
+      advanceOrFinish();
+      return;
+    }
+    const now = performance.now();
+    if (now - lastEnterAt.current < 500) {
+      lastEnterAt.current = 0;
+      checkAnswer();
+    } else {
+      lastEnterAt.current = now;
+    }
   }
 
   return <>
@@ -241,8 +273,8 @@ export function TestSession({ questions, level, title, onBack, onFinish }) {
           </fieldset>
         ) : <>
           <label htmlFor="practice-typed" className="practice-label">{numeric ? 'Your answer in digits' : 'Your answer in Japanese'}</label>
-          <JapaneseInput key={'typed-' + index} id="practice-typed" value={answer} onValueChange={setAnswer} japanese={!numeric}
-            onEnterWithoutSuggestion={() => nextButton.current?.focus()}
+          <JapaneseInput key={'typed-' + index} ref={typedInput} id="practice-typed" value={answer} onValueChange={setAnswer} japanese={!numeric}
+            onEnterWithoutSuggestion={handleTypedEnter}
             inputMode={numeric ? 'numeric' : undefined} className="practice-field jp"
             placeholder={numeric ? 'Enter the number…' : 'Type the missing expression…'} autoComplete="off" spellCheck={false} />
         </>}
