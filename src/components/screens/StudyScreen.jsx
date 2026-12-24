@@ -8,10 +8,7 @@ import { useData } from '../../context/DataContext';
 import { buildStudyDeck } from '../../utils/srsEngine';
 import { speakJapanese } from '../../utils/tts';
 import {WordForms,WordExamples,categoryOf,categories,categoryNames} from './VocabDetails';
-<<<<<<< HEAD
-=======
 import KanjiGuide from '../kanji/KanjiGuide';
->>>>>>> 964f8435ec26af7559eb48d4678a110145fbe030
 
 const STORAGE_KEY_SHORTCUTS = 'nihongo_anki_keymap_v1';
 
@@ -525,29 +522,6 @@ export default function StudyScreen({ onNavigate }) {
                   </div>
                 </div>
 
-<<<<<<< HEAD
-                {/* Right Column (7 of 12 cols): Radicals, Mnemonic, Compounds */}
-                <div className="lg:col-span-7 flex flex-col space-y-2.5 h-full min-h-0 overflow-y-auto overscroll-contain pr-2" onClick={e=>e.stopPropagation()} onKeyDown={e=>{if(e.key==='Enter'||e.key===' ')e.stopPropagation()}} data-detail="true">
-                  <div className="rounded-xl border border-white/10 p-3"><div className="section-label mb-2">Usage examples</div><WordExamples word={card} rate={settings?.speechRate}/></div>
-                  {card.conjugation&&<div className="rounded-xl border border-white/10 p-3"><WordForms word={card} rate={settings?.speechRate}/></div>}
-                  {/* 1. Radical Breakdown */}
-                  {radicals.length > 0 && (
-                    <div className="p-3 rounded-2xl bg-white/[0.04] border border-white/10">
-                      <div className="section-label mb-1.5 text-primary/80">Kanji Radical Breakdown</div>
-                      <div className="flex flex-wrap gap-1.5">
-                        {radicals.map((r, i) => (
-                          <div
-                            key={i}
-                            className="flex items-center gap-1.5 px-3 py-1 rounded-xl text-xs bg-primary/10 border border-primary/25 text-[#D1E4FF]"
-                          >
-                            <span className="jp font-bold text-sm">{r.kanji}</span>
-                            <span className="text-white/65 text-[11px]">({r.meaning})</span>
-                          </div>
-                        ))}
-                      </div>
-                    </div>
-                  )}
-=======
                 {/* Right Column (7 of 12 cols): Kanji Guide, Usage Examples, Forms, Related Words */}
                 <div className="lg:col-span-7 flex flex-col space-y-2.5 h-full min-h-0 overflow-y-auto overscroll-contain pr-2" onClick={e=>e.stopPropagation()} onKeyDown={e=>{if(e.key==='Enter'||e.key===' ')e.stopPropagation()}} data-detail="true">
                   <KanjiGuide
@@ -558,7 +532,6 @@ export default function StudyScreen({ onNavigate }) {
                   />
                   <div className="rounded-xl border border-white/10 p-3"><div className="section-label mb-2">Usage examples</div><WordExamples word={card} rate={settings?.speechRate}/></div>
                   {card.conjugation&&<div className="rounded-xl border border-white/10 p-3"><WordForms word={card} rate={settings?.speechRate}/></div>}
->>>>>>> 964f8435ec26af7559eb48d4678a110145fbe030
 
                   {/* Related Compound Words */}
                   {relatedWords.length > 0 && (

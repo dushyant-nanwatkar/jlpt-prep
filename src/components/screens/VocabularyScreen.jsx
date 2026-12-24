@@ -7,10 +7,7 @@ import { useData } from '../../context/DataContext';
 import JapaneseInput from '../ui/JapaneseInput';
 import { speakJapanese } from '../../utils/tts';
 import { categoryOf, categories, VocabularyList, WordExamples, WordForms } from './VocabDetails';
-<<<<<<< HEAD
-=======
 import KanjiGuide from '../kanji/KanjiGuide';
->>>>>>> 964f8435ec26af7559eb48d4678a110145fbe030
 
 const LEVELS = ['All', 'N5', 'N4', 'N3'];
 const SRS_STATES = ['All', 'New', 'Learning', 'Review', 'Mastered'];
@@ -534,26 +531,6 @@ export default function VocabularyScreen() {
                       <div className="p-3 rounded-2xl border border-white/10">
                         <div className="section-label mb-2 text-white/50">Conjugation · {word.sourceKey}</div>
                         <WordForms word={word} rate={settings?.speechRate} />
-<<<<<<< HEAD
-                      </div>
-                    )}
-                    <div className="p-3 rounded-xl border border-white/10"><div className="section-label mb-2">Usage examples</div><WordExamples word={word} rate={settings?.speechRate}/></div>
-                    {word.collectiveMeaning && (
-                      <div
-                        className="p-2.5 rounded-2xl"
-                        style={{
-                          background: 'rgba(215,184,238,0.07)',
-                          border: '1px solid rgba(215,184,238,0.2)'
-                        }}
-                      >
-                        <div className="section-label mb-1 text-tertiary flex items-center gap-1">
-                          <BookOpen size={10} /> Mnemonic & Composition
-                        </div>
-                        <p className="jp text-xs text-white/85 leading-relaxed">
-                          {word.collectiveMeaning}
-                        </p>
-=======
->>>>>>> 964f8435ec26af7559eb48d4678a110145fbe030
                       </div>
                     )}
                     <div className="p-3 rounded-xl border border-white/10"><div className="section-label mb-2">Usage examples</div><WordExamples word={word} rate={settings?.speechRate}/></div>
